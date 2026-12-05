@@ -9,6 +9,7 @@ Mappa interattiva dell'Italia ispirata a SpainOS: un'unica mappa con livelli di 
 | Reddito medio IRPEF per comune (7.890) | MEF, Dipartimento delle Finanze, via [PalermoHub/potere_d-acquisto_reale](https://github.com/PalermoHub/potere_d-acquisto_reale) | anno d'imposta 2024 | CC BY 4.0 |
 | Distributori e prezzi self (~20.800 impianti) | MIMIT Osservaprezzi | ogni giorno | IODL 2.0 |
 | Terremoti M ≥ 2, ultimi 30 giorni | INGV, servizio FDSN | ogni ora | CC BY 4.0 |
+| PNRR per comune (7.895): fondi assegnati, progetti, missioni, progetti principali | [ItaliaDomani](https://www.italiadomani.gov.it/content/sogei-ng/it/it/catalogo-open-data.html), ReGiS | 13/06/2026, **aggiornamento manuale** | CC BY 4.0 |
 | Rinnovabili per comune (7.896): impianti e potenza per fonte | [GSE Atlaimpianti](https://atla.gse.it/atlaimpianti/project/Atlaimpianti_Internet.html), servizio cartografico pubblico | quando il GSE aggiorna (ora: 21/10/2026) | GSE |
 | Centrali elettriche (1.128) | [PyPSA/powerplantmatching](https://github.com/PyPSA/powerplantmatching) | dicembre 2026 | CC BY 4.0 |
 | Punti di ricarica (20.186 stazioni) | PUN via [ondata/rete_ricarica_veicoli_elettrici](https://github.com/ondata/rete_ricarica_veicoli_elettrici) | **settembre 2024** | termini PUN |
@@ -51,3 +52,17 @@ Avvio locale: `cd site && python3 -m http.server 8000` e apri http://localhost:8
 
 1. Colonnine aggiornate: richiesta di accesso ai dati PUN al GSE.
 2. Nuovi livelli: popolazione ISTAT, opere pubbliche (Cantieri Verona → nazionale), treni, qualità dell'aria.
+
+## Aggiornare il PNRR (a mano)
+
+ItaliaDomani rifiuta i download dai server di GitHub, quindi questo livello non è automatico.
+Quando esce una nuova versione nel catalogo (circa ogni 3-4 mesi):
+
+1. scarica dal browser `PNRR_Progetti.csv` e `PNRR_Localizzazione.csv`
+   (https://www.italiadomani.gov.it/content/dam/sogei-ng/opendata/…);
+2. `python3 scripts/pnrr.py ~/Downloads/PNRR_Progetti.csv ~/Downloads/PNRR_Localizzazione.csv`;
+3. commit di `site/data/pnrr.csv`, `site/data/pnrr/` e `site/data/meta.json`.
+
+Note sul metodo: un progetto su più comuni è diviso secondo la percentuale di localizzazione;
+i progetti localizzati solo a livello nazionale o regionale (circa metà dei fondi) non sono sulla mappa;
+gli importi sono finanziamenti assegnati, non spesa effettuata.

@@ -71,11 +71,11 @@ button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid var(-
     <a data-view="economia"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg>Economia<i></i></a>
     <a data-view="energia"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg>Energia<i></i></a>
     <a data-view="trasporti"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="4" y="3" width="11" height="18" rx="2"/><path d="M15 9h2a2 2 0 0 1 2 2v5a1.5 1.5 0 0 0 3 0V8l-3-3M8 7h3"/></svg>Trasporti<i></i></a>
+    <a data-view="opere"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 20h16M6 20V10l6-4 6 4v10M10 20v-5h4v5"/></svg>Opere pubbliche<i></i></a>
     <a data-view="rischi"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M2 12h4l2-6 4 12 3-9 2 3h5"/></svg>Rischi<i></i></a>
     <h4>In arrivo</h4>
     <a class="soon">Società e popolazione<em>presto</em></a>
     <a class="soon">Lavoro<em>presto</em></a>
-    <a class="soon">Opere pubbliche<em>presto</em></a>
     <a class="soon">Mobilità e treni<em>presto</em></a>
     <a class="soon">Sanità<em>presto</em></a>
     <a class="soon">Parlamento<em>presto</em></a>
@@ -123,7 +123,8 @@ button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid var(-
 .ph .x:hover{background:#ffffff10}
 .pb{overflow-y:auto;padding:0 12px 14px;flex:1}
 .lbl{display:flex;align-items:center;gap:7px;font-size:11.5px;color:var(--mut);font-weight:500;margin:10px 2px 8px}
-.views{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:5px}
+.views{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:5px}
+.views button{flex-direction:row}
 .views button{background:var(--pan2);border:1px solid var(--line);border-radius:11px;padding:9px 0 7px;font-size:11px;display:grid;justify-items:center;gap:4px;min-height:58px}
 .views button:hover{border-color:#3a3e46}
 .views button[aria-pressed=true]{background:#eceef1;color:#0b0c0e;border-color:#eceef1}
@@ -156,6 +157,7 @@ button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid var(-
       <button type="button" data-v="economia" aria-pressed="false"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 20V10M10 20V4M16 20v-7"/></svg>Economia</button>
       <button type="button" data-v="energia" aria-pressed="false"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg>Energia</button>
       <button type="button" data-v="trasporti" aria-pressed="false"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="4" y="3" width="11" height="18" rx="2"/><path d="M15 9h2a2 2 0 0 1 2 2v5a1.5 1.5 0 0 0 3 0V8l-3-3"/></svg>Trasporti</button>
+      <button type="button" data-v="opere" aria-pressed="false"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 20h16M6 20V10l6-4 6 4v10M10 20v-5h4v5"/></svg>Opere</button>
       <button type="button" data-v="rischi" aria-pressed="false"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M2 12h4l2-6 4 12 3-9 2 3h5"/></svg>Rischi</button>
     </div>
     <div class="allbtns">
@@ -218,6 +220,16 @@ button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid var(-
 .info .bar u{position:absolute;top:-3px;width:2px;height:12px;background:var(--mut);text-decoration:none}
 .info .x{position:absolute;right:8px;top:8px;width:34px;height:34px;border-radius:9px;display:grid;place-items:center;color:var(--mut)}
 .info .src{font-size:11.5px;color:var(--dim);margin-top:10px}
+.info{max-height:calc(100% - 28px);overflow-y:auto}
+.mbar{display:flex;height:8px;border-radius:3px;overflow:hidden;margin:10px 0 6px;gap:1px}
+.mkeys{display:flex;flex-wrap:wrap;gap:2px 10px;font-size:11.5px;color:var(--mut)}
+.mkeys b{color:var(--ink);font-weight:500}
+.ptop h4{font-size:12px;color:var(--mut);font-weight:500;margin:12px 0 4px}
+.pj{padding:7px 0;border-top:1px solid #ffffff0d}
+.pt{font-size:12.5px;line-height:1.35}
+.pm{font-size:11.5px;color:var(--mut);margin-top:2px}.pm .mono{color:var(--ink)}
+.pa{font-size:11px;color:var(--dim)}
+.sel{width:100%;height:34px;margin:2px 0 8px;background:var(--pan2);color:var(--ink);border:1px solid var(--line);border-radius:8px;padding:0 8px;font:inherit;font-size:13px}
 </style>
 <div class="tip" id="tip" role="status"></div>
 <div class="card info" id="info" aria-live="polite"></div>
@@ -267,6 +279,7 @@ button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid var(-
       <div class="src-i"><h3>Reddito medio per comune</h3><p>Reddito medio IRPEF per contribuente, anno d'imposta 2024 (dichiarazioni 2025), 7.890 comuni. Dati comunali del <a href="https://www.finanze.gov.it/it/statistiche-fiscali/open-data-comunale-principali-variabili-irpef/" target="_blank" rel="noopener">MEF, Dipartimento delle Finanze</a>, ripresi dall'elaborazione aperta <a href="https://github.com/PalermoHub/potere_d-acquisto_reale" target="_blank" rel="noopener">potere d'acquisto reale</a>.</p><p class="meta">Licenza: CC BY 4.0 · È reddito lordo dichiarato, non disponibile. La media nazionale qui (pesata sui comuni) non coincide con quella ufficiale MEF di 25.820 €, che usa un'altra base di calcolo: il dato serve a confrontare i comuni tra loro. Nei comuni piccoli la media è instabile.</p></div>
       <div class="src-i"><h3>Distributori e prezzi dei carburanti</h3><p>Anagrafica degli impianti attivi e prezzi alle 8 dell'<a href="https://www.mimit.gov.it/it/open-data/elenco-dataset/carburanti-prezzi-praticati-e-anagrafica-degli-impianti" target="_blank" rel="noopener">Osservatorio prezzi carburanti del MIMIT</a>, scaricati ogni mattina. Estrazione in mappa: <span class="mono" id="fc-d">…</span>. Per ogni impianto il prezzo self più basso comunicato negli ultimi 30 giorni.</p><p class="meta">Licenza: IODL 2.0</p></div>
       <div class="src-i"><h3>Terremoti degli ultimi 30 giorni</h3><p>Eventi di magnitudo 2 o più degli ultimi 30 giorni nell'area italiana, dal servizio FDSN dell'<a href="https://terremoti.ingv.it/" target="_blank" rel="noopener">INGV</a>, aggiornati ogni ora. Periodo in mappa: <span class="mono" id="ft-d">…</span>. Localizzazioni e magnitudo possono essere riviste dall'INGV.</p><p class="meta">Licenza: CC BY 4.0</p></div>
+      <div class="src-i"><h3>PNRR per comune</h3><p>Progetti del Piano nazionale di ripresa e resilienza e loro localizzazione dal <a href="https://www.italiadomani.gov.it/content/sogei-ng/it/it/catalogo-open-data.html" target="_blank" rel="noopener">catalogo open data di ItaliaDomani</a> (piattaforma ReGiS), osservazione del <span class="mono" id="fp-d">…</span>. Un progetto su più comuni è diviso secondo la percentuale di localizzazione. I progetti localizzati solo a livello nazionale o regionale (circa metà dei fondi) non compaiono sulla mappa. È il finanziamento assegnato, non la spesa effettuata.</p><p class="meta">Licenza: CC BY 4.0 · aggiornato a mano a ogni nuova versione del catalogo</p></div>
       <div class="src-i"><h3>Rinnovabili per comune</h3><p>Numero e potenza degli impianti fotovoltaici, eolici, idroelettrici, geotermici e a bioenergie per comune, dall'<a href="https://atla.gse.it/atlaimpianti/project/Atlaimpianti_Internet.html" target="_blank" rel="noopener">Atlaimpianti del GSE</a> (servizio cartografico pubblico). Include il fotovoltaico sui tetti. Aggiornato al <span class="mono" id="fr-d">…</span>; lo scarichiamo appena il GSE lo aggiorna. Per abitante: popolazione ISTAT del comune.</p><p class="meta">Fonte: GSE · 7.896 comuni</p></div>
       <div class="src-i"><h3>Centrali elettriche</h3><p>Impianti in esercizio dal database <a href="https://github.com/PyPSA/powerplantmatching" target="_blank" rel="noopener">powerplantmatching</a> (PyPSA), che incrocia GEM, JRC, ENTSO-E e OpenStreetMap. Copre gli impianti grandi e medi, uno per uno; i piccoli impianti sono nel livello Rinnovabili per comune.</p><p class="meta">Licenza: CC BY 4.0</p></div>
       <div class="src-i"><h3>Punti di ricarica</h3><p>Stazioni e punti di ricarica della <a href="https://www.piattaformaunicanazionale.it/" target="_blank" rel="noopener">Piattaforma Unica Nazionale</a> (MASE, GSE, RSE), nell'estrazione aperta di <a href="https://github.com/ondata/rete_ricarica_veicoli_elettrici" target="_blank" rel="noopener">onData</a>. <b class="warn">È un'istantanea di settembre 2024</b> con 48.916 punti; oggi la PUN ne conta 82.957 (5/12/2026).</p><p class="meta">Licenza: secondo i termini della PUN, rielaborazione onData</p></div>
@@ -311,8 +324,8 @@ const nf=(v,d=0)=>v==null||isNaN(v)?'–':v.toLocaleString('it-IT',{minimumFract
 const eur=v=>nf(v,3).replace(/,(\d{3})$/,',$1');
 
 /* ---------- caricamento con avanzamento ---------- */
-const FILES={meta:'data/meta.json',topo:'data/italia.topo.json',red:'data/reddito.csv',carb:'data/carburanti.csv',terr:'data/terremoti.csv',cent:'data/centrali.csv',col:'data/colonnine.csv',rin:'data/rinnovabili.csv'};
-const TOTAL=5.45e6; let got=0;
+const FILES={meta:'data/meta.json',topo:'data/italia.topo.json',red:'data/reddito.csv',carb:'data/carburanti.csv',terr:'data/terremoti.csv',cent:'data/centrali.csv',col:'data/colonnine.csv',rin:'data/rinnovabili.csv',pnrr:'data/pnrr.csv'};
+const TOTAL=5.95e6; let got=0;
 async function load(u){
   const r=await fetch(u); if(!r.ok) throw new Error(u+' '+r.status);
   if(!r.body) {const t=await r.text(); got+=t.length; return t;}
@@ -338,22 +351,27 @@ const FUEL={b:'Benzina',g:'Gasolio',gpl:'GPL',met:'Metano'};
 const RIN_T=[100,250,500,750,1000,1500,3000,10000];
 const RIN_C=['#2b1d0e','#4a2a0c','#6e3a0a','#94500a','#b8690c','#d88a14','#eeae2e','#f8cf6a','#fdeeb8'];
 const RIN={tot:'Tutte',sol:'Solare',eol:'Eolico',idro:'Idro'};
+const PN_K=[.15,.3,.5,.75,1,1.5,2,3.5];
+const pnT=()=>{const a=D.pnTot[mis]/D.popPn,st=a>2000?100:a>200?10:1;return PN_K.map(k=>Math.max(st,Math.round(k*a/st)*st));};
+const PN_C=['#0f2a2a','#12403f','#155856','#18716d','#1f8b84','#33a69b','#56c0b1','#8ad8c8','#c7efe4'];
+const MIS={pnrr:'Tutte le missioni',m1:'M1 Digitalizzazione, cultura, turismo',m2:'M2 Transizione ecologica',m3:'M3 Mobilità sostenibile',m4:'M4 Istruzione e ricerca',m5:'M5 Inclusione e coesione',m6:'M6 Salute',m7:'M7 REPowerEU'};
 const SRC={idro:['#3fa7ff','Idroelettrico'],eolico:['#7fe0c6','Eolico'],solare:['#ffd23f','Solare'],geotermico:['#ff6fae','Geotermico'],bio:['#9ccc65','Bioenergie'],gas:['#ff8a3d','Gas naturale'],carbone:['#9a9a9a','Carbone'],petrolio:['#c07a3a','Petrolio'],batterie:['#b494ff','Batterie']};
 const KW=[[22,'#62d0ff','fino a 22 kW'],[50,'#4f8cff','22–50 kW'],[150,'#a571ff','50–150 kW'],[1e9,'#ff4fd8','oltre 150 kW']];
 
 /* ---------- stato ---------- */
 const LAYERS=[
  {id:'reddito',g:'Economia',t:'Reddito medio per comune',c:RED_C[5],icon:'€'},
+ {id:'pnrr',g:'Opere pubbliche',t:'PNRR per comune',c:PN_C[6],icon:'€'},
  {id:'rinnovabili',g:'Energia',t:'Rinnovabili per comune',c:'#eeae2e',icon:'☀'},
  {id:'centrali',g:'Energia',t:'Centrali elettriche',c:'#ff8a3d',icon:'⚡'},
  {id:'carburanti',g:'Energia',t:'Distributori di carburante',c:'#e8c547',icon:'⛽'},
  {id:'colonnine',g:'Trasporti',t:'Punti di ricarica',c:'#4f8cff',icon:'🔌',warn:'set 2024'},
  {id:'terremoti',g:'Rischi',t:'Terremoti (30 giorni)',c:'#ff5a4e',icon:'〰'}];
-const VIEWS={riepilogo:['reddito','terremoti'],economia:['reddito'],energia:['rinnovabili'],trasporti:['colonnine','carburanti'],rischi:['terremoti']};
-const on=new Set(VIEWS.riepilogo); const CHORO=['reddito','rinnovabili']; let rin='tot', fuel='b', D={}, comuni, byCode=new Map(), map;
+const VIEWS={riepilogo:['reddito','terremoti'],economia:['reddito'],energia:['rinnovabili'],opere:['pnrr'],trasporti:['colonnine','carburanti'],rischi:['terremoti']};
+const on=new Set(VIEWS.riepilogo); const CHORO=['reddito','rinnovabili','pnrr']; let mis='pnrr', rin='tot', fuel='b', D={}, comuni, byCode=new Map(), map;
 
 /* ---------- pannello livelli ---------- */
-const ICONS={rinnovabili:'<circle cx="12" cy="12" r="3.5" fill="#0b0c0e"/><path d="M12 4v2.5M12 17.5V20M4 12h2.5M17.5 12H20M6.3 6.3l1.8 1.8M15.9 15.9l1.8 1.8M6.3 17.7l1.8-1.8M15.9 8.1l1.8-1.8" stroke="#0b0c0e" stroke-width="1.8"/>',reddito:'<path d="M15 7a5 5 0 1 0 0 10M6 10.5h7M6 13.5h7" stroke="#0b0c0e" stroke-width="2.2" fill="none" stroke-linecap="round"/>',centrali:'<path d="M13 5 8 13h4l-1 6 5-8h-4z" fill="#0b0c0e"/>',carburanti:'<path d="M7 18V7a1 1 0 0 1 1-1h5a1 1 0 0 1 1 1v11M6 18h9M9 9h3M14 10h1.5a1 1 0 0 1 1 1v4a1 1 0 0 0 2 0V9l-2-2" stroke="#0b0c0e" stroke-width="1.8" fill="none"/>',colonnine:'<path d="M9 5v4M15 5v4M7 9h10v3a5 5 0 0 1-10 0zM12 17v3" stroke="#0b0c0e" stroke-width="1.8" fill="none"/>',terremoti:'<path d="M4 12h3l2-5 3 10 2-7 1.5 2H20" stroke="#0b0c0e" stroke-width="2" fill="none"/>'};
+const ICONS={pnrr:'<path d="M4 19h16M6 19V9l6-4 6 4v10M10 19v-5h4v5" stroke="#0b0c0e" stroke-width="1.9" fill="none"/>',rinnovabili:'<circle cx="12" cy="12" r="3.5" fill="#0b0c0e"/><path d="M12 4v2.5M12 17.5V20M4 12h2.5M17.5 12H20M6.3 6.3l1.8 1.8M15.9 15.9l1.8 1.8M6.3 17.7l1.8-1.8M15.9 8.1l1.8-1.8" stroke="#0b0c0e" stroke-width="1.8"/>',reddito:'<path d="M15 7a5 5 0 1 0 0 10M6 10.5h7M6 13.5h7" stroke="#0b0c0e" stroke-width="2.2" fill="none" stroke-linecap="round"/>',centrali:'<path d="M13 5 8 13h4l-1 6 5-8h-4z" fill="#0b0c0e"/>',carburanti:'<path d="M7 18V7a1 1 0 0 1 1-1h5a1 1 0 0 1 1 1v11M6 18h9M9 9h3M14 10h1.5a1 1 0 0 1 1 1v4a1 1 0 0 0 2 0V9l-2-2" stroke="#0b0c0e" stroke-width="1.8" fill="none"/>',colonnine:'<path d="M9 5v4M15 5v4M7 9h10v3a5 5 0 0 1-10 0zM12 17v3" stroke="#0b0c0e" stroke-width="1.8" fill="none"/>',terremoti:'<path d="M4 12h3l2-5 3 10 2-7 1.5 2H20" stroke="#0b0c0e" stroke-width="2" fill="none"/>'};
 function buildPanel(counts){
   const groups=[...new Set(LAYERS.map(l=>l.g))];
   $('#groups').innerHTML=groups.map(g=>`<div class="grp"><div class="gh"><div class="lbl">${g}</div></div>${LAYERS.filter(l=>l.g===g).map(l=>`
@@ -369,11 +387,11 @@ function syncChecks(){$$('#groups input').forEach(i=>i.checked=on.has(i.dataset.
 function useView(v){on.clear();VIEWS[v].forEach(x=>on.add(x));syncChecks();setView(v);apply();}
 
 /* ---------- visibilità e legende ---------- */
-const MAPL={reddito:['comuni-fill'],rinnovabili:['rin-fill'],centrali:['centrali'],carburanti:['carburanti'],colonnine:['colonnine'],terremoti:['terremoti-halo','terremoti']};
+const MAPL={reddito:['comuni-fill'],rinnovabili:['rin-fill'],pnrr:['pn-fill'],centrali:['centrali'],carburanti:['carburanti'],colonnine:['colonnine'],terremoti:['terremoti-halo','terremoti']};
 function apply(){
   if(!map||!map.getLayer('comuni-fill')) return;
   for(const [k,ls] of Object.entries(MAPL)) ls.forEach(id=>map.setLayoutProperty(id,'visibility',on.has(k)?'visible':'none'));
-  map.setPaintProperty('comuni-base','fill-opacity',on.has('reddito')||on.has('rinnovabili')?0:1);
+  map.setPaintProperty('comuni-base','fill-opacity',CHORO.some(x=>on.has(x))?0:1);
   $('#nact').textContent=on.size; legends();
 }
 function med(a){a=a.filter(x=>x!=null).sort((x,y)=>x-y);return a.length?a[Math.floor(a.length/2)]:null}
@@ -385,6 +403,15 @@ function legends(){
     <div class="ends mono"><span>&lt; 16.000</span><span>20.000</span><span>24.500</span><span>&gt; 28.000</span></div>
     <p>Media dei comuni pesata <b class="mono">${nf(D.kpi.red)} €</b> · mediana dei comuni <b class="mono">${nf(D.kpi.redMed)} €</b> · ${nf(D.red.size)} comuni</p>
     <p>Fonte: MEF · IRPEF su base comunale · anno d'imposta 2024</p></div>`);
+  }
+  if(on.has('pnrr')){
+    const T=D.pnTot[mis];
+    h.push(`<div class="card lg"><h3>Fondi PNRR localizzati <span class="u">· € per abitante</span></h3>
+    <label class="sr" for="mis">Missione</label><select id="mis" class="sel">${Object.entries(MIS).map(([k,t])=>`<option value="${k}" ${k===mis?'selected':''}>${t}</option>`).join('')}</select>
+    <div class="ramp">${PN_C.map(c=>`<i style="background:${c}"></i>`).join('')}</div>
+    <div class="ends mono">${(t=>`<span>&lt; ${nf(t[0])}</span><span>${nf(t[4])} (media)</span><span>&gt; ${nf(t[7])}</span>`)(pnT())}</div>
+    <p>Nei comuni <b class="mono">${nf(T/1e9,1)} mld €</b> · <b class="mono">${nf(T/D.popPn)} €</b> per abitante · ${nf(D.pnN)} localizzazioni di progetto</p>
+    <p>Esclusi i progetti nazionali o regionali senza comune. Fonte: ItaliaDomani · ReGiS · ${D.dP}</p></div>`);
   }
   if(on.has('rinnovabili')){
     const T=D.rinTot;
@@ -422,8 +449,11 @@ function legends(){
   $('#rkb')?.addEventListener('click',()=>openM('rank'));
   $$('[data-fuel]').forEach(b=>b.addEventListener('click',()=>{fuel=b.dataset.fuel;paintFuel();legends();}));
   $$('[data-rin]').forEach(b=>b.addEventListener('click',()=>{rin=b.dataset.rin;paintRin();legends();}));
+  $('#mis')?.addEventListener('change',e=>{mis=e.target.value;paintPn();legends();});
 }
 const rinExpr=()=>['case',['any',['==',['get','pop'],null],['==',['get','pop'],0],['==',['get',rin+'_kw'],null]],'#2a2d33',['==',['get',rin+'_kw'],0],'#1f2126',['step',['/',['*',['get',rin+'_kw'],1000],['get','pop']],RIN_C[0],...RIN_T.flatMap((t,i)=>[t,RIN_C[i+1]])]];
+const pnExpr=()=>['case',['any',['==',['get','pop'],null],['==',['get','pop'],0]],'#2a2d33',['==',['coalesce',['get','p_'+mis],0],0],'#1f2126',['step',['/',['get','p_'+mis],['get','pop']],PN_C[0],...pnT().flatMap((t,i)=>[t,PN_C[i+1]])]];
+function paintPn(){map.setPaintProperty('pn-fill','fill-color',pnExpr());}
 function paintRin(){map.setPaintProperty('rin-fill','fill-color',rinExpr());}
 function paintFuel(){
   const m=D.fuelMed[fuel];
@@ -437,7 +467,7 @@ const CITIES=[['Roma',12.496,41.903],['Milano',9.19,45.464],['Napoli',14.268,40.
 
 function initMap(topo){
   comuni=topojson.feature(topo,topo.objects.comuni);
-  for(const f of comuni.features){const P=f.properties,r=D.red.get(P.c); if(r){P.rv=r.r;P.k=r.k;P.pop=r.pop;} const q=D.rin.get(P.c); if(q)for(const k in RIN){P[k+'_kw']=q[k+'_kw'];P[k+'_n']=q[k+'_n'];} byCode.set(P.c,f);}
+  for(const f of comuni.features){const P=f.properties,r=D.red.get(P.c); if(r){P.rv=r.r;P.k=r.k;P.pop=r.pop;} const q=D.rin.get(P.c); if(q)for(const k in RIN){P[k+'_kw']=q[k+'_kw'];P[k+'_n']=q[k+'_n'];} const z=D.pn.get(P.c); if(z){for(const k in MIS)P['p_'+k]=z[k];P.pn_n=z.n;} byCode.set(P.c,f);}
   const prov=topojson.mesh(topo,topo.objects.prov,(a,b)=>a!==b), reg=topojson.mesh(topo,topo.objects.reg,(a,b)=>a!==b), coast=topojson.mesh(topo,topo.objects.reg,(a,b)=>a===b);
   const pts=(arr,f)=>({type:'FeatureCollection',features:arr.map((d,i)=>({type:'Feature',id:i,geometry:{type:'Point',coordinates:[d.lon,d.lat]},properties:f(d,i)}))});
   map=new maplibregl.Map({container:'map',attributionControl:false,center:[12.4,41.9],zoom:5,minZoom:3,maxZoom:15,maxBounds:[[-2,32],[27,50.5]],dragRotate:false,pitchWithRotate:false,
@@ -456,6 +486,7 @@ function initMap(topo){
     map.addLayer({id:'comuni-fill',type:'fill',source:'comuni',paint:{
       'fill-color':['case',['==',['get','rv'],null],'#2a2d33',['step',['get','rv'],RED_C[0],...RED_T.flatMap((t,i)=>[t,RED_C[i+1]])]],
       'fill-opacity':['case',['boolean',['feature-state','hover'],false],1,.92]}});
+    map.addLayer({id:'pn-fill',type:'fill',source:'comuni',paint:{'fill-color':pnExpr(),'fill-opacity':['case',['boolean',['feature-state','hover'],false],1,.92]}});
     map.addLayer({id:'rin-fill',type:'fill',source:'comuni',paint:{'fill-color':rinExpr(),'fill-opacity':['case',['boolean',['feature-state','hover'],false],1,.92]}});
     map.addLayer({id:'comuni-line',type:'line',source:'comuni',minzoom:6.5,paint:{'line-color':'#0e1013','line-width':['interpolate',['linear'],['zoom'],6.5,.15,10,.8],'line-opacity':.7}});
     map.addLayer({id:'comuni-hover',type:'line',source:'comuni',paint:{'line-color':'#ffffff','line-width':['case',['boolean',['feature-state','hover'],false],1.6,0]}});
@@ -495,14 +526,15 @@ function fit(k,anim=true){
 let hov=null;
 function interact(){
   const tip=$('#tip'), st=$('.stage');
-  const pick=['terremoti','centrali','carburanti','colonnine','comuni-fill','rin-fill'];
+  const FILLS=['comuni-fill','rin-fill','pn-fill'];
+  const pick=['terremoti','centrali','carburanti','colonnine',...FILLS];
   map.on('mousemove',e=>{
     const fs=map.queryRenderedFeatures(e.point,{layers:pick.filter(l=>map.getLayer(l)&&map.getLayoutProperty(l,'visibility')!=='none')});
     const f=fs[0];
     if(hov!=null){map.setFeatureState({source:'comuni',id:hov},{hover:false});hov=null;}
     if(!f){tip.style.display='none';map.getCanvas().style.cursor='';return;}
     map.getCanvas().style.cursor='pointer';
-    if(f.layer.id==='comuni-fill'||f.layer.id==='rin-fill'){hov=f.id;map.setFeatureState({source:'comuni',id:hov},{hover:true});}
+    if(FILLS.includes(f.layer.id)){hov=f.id;map.setFeatureState({source:'comuni',id:hov},{hover:true});}
     tip.innerHTML=tipHtml(f); tip.style.display='block';
     const r=st.getBoundingClientRect(), x=e.point.x+16, y=e.point.y+16;
     tip.style.left=Math.min(x,r.width-tip.offsetWidth-8)+r.left+'px'; tip.style.top=Math.min(y,r.height-tip.offsetHeight-8)+r.top+'px';
@@ -510,7 +542,7 @@ function interact(){
   map.on('mouseout',()=>{tip.style.display='none'});
   map.on('click',e=>{
     const fs=map.queryRenderedFeatures(e.point,{layers:pick.filter(l=>map.getLayer(l)&&map.getLayoutProperty(l,'visibility')!=='none')});
-    const pt=fs.find(f=>f.layer.id!=='comuni-fill'&&f.layer.id!=='rin-fill');
+    const pt=fs.find(f=>!FILLS.includes(f.layer.id));
     if(pt){showInfo(pointHtml(pt));return;}
     const c=map.queryRenderedFeatures(e.point,{layers:['comuni-fill','comuni-base']})[0];
     if(c) showComune(c.properties.c,false); else $('#info').style.display='none';
@@ -519,6 +551,7 @@ function interact(){
 function tipHtml(f){
   const p=f.properties;
   switch(f.layer.id){
+    case 'pn-fill':{const c=byCode.get(p.c)?.properties,v=+(p['p_'+mis]||0);return `<b>${esc(c?.n)}</b><span class="m">${esc(c?.p)} · ${mis==='pnrr'?'PNRR':esc(mis.toUpperCase())}</span><br><span class="mono">${eurM(v)}</span>${p.pop?` <span class="m">· ${nf(v/p.pop)} €/ab · ${nf(+p.pn_n||0)} progetti</span>`:''}`;}
     case 'rin-fill':{const c=byCode.get(p.c)?.properties,kw=+p[rin+'_kw'];return `<b>${esc(c?.n)}</b><span class="m">${esc(c?.p)} · ${RIN[rin].toLowerCase()}</span><br>${p[rin+'_kw']!=null?`<span class="mono">${kw>=1000?nf(kw/1000,1)+' MW':nf(kw)+' kW'}</span> <span class="m">· ${nf(+p[rin+'_n'])} impianti${p.pop?` · ${nf(kw*1000/p.pop)} W/ab`:''}</span>`:'<span class="m">senza dato</span>'}`;}
     case 'comuni-fill':{const c=byCode.get(p.c)?.properties;return `<b>${esc(c?.n)}</b><span class="m">${esc(c?.p)} · ${esc(c?.r)}</span><br>${p.rv!=null?`<span class="mono">${nf(+p.rv)} €</span> <span class="m">reddito medio</span>`:'<span class="m">senza dato</span>'}`;}
     case 'centrali':return `<b>${esc(p.n)}</b><span class="m">${esc(SRC[p.f]?.[1])} · </span><span class="mono">${nf(+p.mw,0)} MW</span>`;
@@ -538,6 +571,10 @@ function pointHtml(f){
     default:return `${x}<h3>Magnitudo ${nf(+p.m,1)} <span style="color:var(--mut);font-weight:400;font-size:13px">${esc(p.mt)}</span></h3><div class="sub">${esc(p.l)}</div><dl><dt>Ora italiana</dt><dd class="mono">${when(p.t)}</dd><dt>Profondità</dt><dd class="mono">${nf(+p.dp,1)} km</dd></dl><div class="src">INGV · CC BY 4.0</div>`;
   }
 }
+const eurM=v=>v>=1e9?nf(v/1e9,2)+' mld €':v>=1e6?nf(v/1e6,1)+' mln €':nf(v)+' €';
+const cap=t=>{t=String(t||'');return t===t.toUpperCase()?t.charAt(0)+t.slice(1).toLowerCase():t};
+const topCache={};
+async function pnTop(rc){if(!topCache[rc])topCache[rc]=fetch('data/pnrr/'+rc+'.json').then(r=>r.ok?r.json():{}).catch(()=>({}));return topCache[rc];}
 function showInfo(h){const i=$('#info');i.innerHTML=h;i.style.display='block';i.querySelector('.x')?.addEventListener('click',()=>i.style.display='none');}
 function showComune(code,fly){
   const f=byCode.get(code); if(!f) return; const p=f.properties, r=D.red.get(code);
@@ -552,8 +589,15 @@ function showComune(code,fly){
   const q=D.rin.get(code);
   if(q){const mw=v=>v>=1000?nf(v/1000,1)+' MW':nf(v)+' kW';
     h+=`<dl style="margin-top:12px;padding-top:10px;border-top:1px solid var(--line)"><dt>Rinnovabili installate</dt><dd class="mono">${mw(q.tot_kw)}</dd>${['sol','eol','idro'].filter(k=>q[k+'_n']).map(k=>`<dt>${RIN[k]}</dt><dd class="mono">${mw(q[k+'_kw'])} · ${nf(q[k+'_n'])}</dd>`).join('')}${r?.pop?`<dt>Per abitante</dt><dd class="mono">${nf(q.tot_kw*1000/r.pop)} W <span style="color:var(--mut)">(Italia ${nf(D.rinTot.tot_kw*1000/D.popTot)})</span></dd>`:''}</dl>`;}
-  h+=`<div class="src">MEF · anno d'imposta 2024 · GSE Atlaimpianti · confini ISTAT 2026</div>`;
+  const z=D.pn.get(code);
+  if(z){h+=`<dl style="margin-top:12px;padding-top:10px;border-top:1px solid var(--line)"><dt>Fondi PNRR</dt><dd class="mono">${eurM(z.pnrr)}</dd><dt>Progetti</dt><dd class="mono">${nf(z.n)}</dd>${r?.pop?`<dt>Per abitante</dt><dd class="mono">${nf(z.pnrr/r.pop)} € <span style="color:var(--mut)">(Italia ${nf(D.pnTot.pnrr/D.popPn)})</span></dd>`:''}</dl>
+    <div class="mbar">${Object.keys(MIS).filter(k=>k!=='pnrr'&&z[k]>0).map(k=>`<i style="flex:${z[k]};background:${PN_C[2+Object.keys(MIS).indexOf(k)%7]}" title="${esc(MIS[k])}: ${eurM(z[k])}"></i>`).join('')}</div>
+    <div class="mkeys">${Object.keys(MIS).filter(k=>k!=='pnrr'&&z[k]>=z.pnrr*.08).map(k=>`<span>${esc(MIS[k].split(' ').slice(1).join(' '))} <b class="mono">${nf(z[k]/z.pnrr*100)}%</b></span>`).join('')}</div>
+    <div class="ptop" id="ptop"><span class="note">Carico i progetti principali…</span></div>`;}
+  h+=`<div class="src">MEF · anno d'imposta 2024 · GSE Atlaimpianti · ItaliaDomani · confini ISTAT 2026</div>`;
   showInfo(h);
+  if(z) pnTop(p.rc).then(t=>{const el=$('#ptop');if(!el)return;const L=(t||{})[code]||[];
+    el.innerHTML=L.length?`<h4>Progetti più grandi</h4>`+L.map(([ti,q,tot,st,m,att])=>`<div class="pj"><div class="pt">${esc(cap(ti))}</div><div class="pm"><span class="mono">${eurM(q)}</span>${tot>q*1.01?` <span>(quota di ${eurM(tot)})</span>`:''} · ${esc(m)} · ${esc(st||'n.d.')}</div><div class="pa">${esc(cap(att))}</div></div>`).join(''):'';});
 }
 function bbox(f){let a=[180,90,-180,-90];const w=c=>typeof c[0]==='number'?(a=[Math.min(a[0],c[0]),Math.min(a[1],c[1]),Math.max(a[2],c[0]),Math.max(a[3],c[1])]):c.forEach(w);w(f.geometry.coordinates);return [[a[0],a[1]],[a[2],a[3]]];}
 
@@ -585,7 +629,7 @@ function openM(id){if(id==='rank')rank();const m=$('#m-'+id);m.classList.add('on
 /* ---------- eventi UI ---------- */
 $$('#views button').forEach(b=>b.addEventListener('click',()=>useView(b.dataset.v)));
 $$('[data-view]').forEach(a=>a.addEventListener('click',()=>{useView(a.dataset.view);$('#side').classList.remove('open');}));
-$('#showall').addEventListener('click',()=>{LAYERS.forEach(l=>on.add(l.id));on.delete('rinnovabili');syncChecks();setView(null);apply();});
+$('#showall').addEventListener('click',()=>{LAYERS.forEach(l=>on.add(l.id));on.delete('rinnovabili');on.delete('pnrr');syncChecks();setView(null);apply();});
 $('#hideall').addEventListener('click',()=>{on.clear();$$('#groups input').forEach(i=>i.checked=false);setView(null);apply();});
 $('#hidep').addEventListener('click',()=>{const p=$('#panel');if(innerWidth<=700)p.classList.toggle('min');else{p.style.display='none';$('#showp').style.display='flex';}});
 $$('#frames button').forEach(b=>b.addEventListener('click',()=>fit(b.dataset.f)));
@@ -609,15 +653,18 @@ $('.ph h2').addEventListener('click',()=>{if(innerWidth<=700)$('#panel').classLi
 /* ---------- avvio ---------- */
 (async()=>{
   try{
-    const [metaT,topo,red,carb,terr,cent,col,rinT]=await Promise.all(Object.values(FILES).map(load));
+    const [metaT,topo,red,carb,terr,cent,col,rinT,pnT]=await Promise.all(Object.values(FILES).map(load));
     const meta=JSON.parse(metaT), dd=(iso,o)=>new Date(iso).toLocaleDateString('it-IT',{timeZone:'Europe/Rome',...o});
     D.dC=dd(meta.carburanti.estrazione+'T12:00:00Z',{day:'numeric',month:'short',year:'numeric'}); D.dCs=dd(meta.carburanti.estrazione+'T12:00:00Z',{day:'numeric',month:'short'});
     D.tRange=dd(meta.terremoti.da,{day:'numeric',month:'short'})+' – '+dd(meta.terremoti.a,{day:'numeric',month:'short',year:'numeric'});
-    $('#fc-d').textContent=D.dC; $('#fr-d') && ($('#fr-d').textContent=new Date(meta.rinnovabili.aggiornato+'T12:00:00Z').toLocaleDateString('it-IT',{day:'numeric',month:'long',year:'numeric'})); $('#ft-d').textContent=D.tRange+', aggiornato alle '+new Date(meta.terremoti.a).toLocaleTimeString('it-IT',{timeZone:'Europe/Rome',hour:'2-digit',minute:'2-digit'});
+    $('#fc-d').textContent=D.dC; $('#fp-d').textContent=new Date(meta.pnrr.estrazione+'T12:00:00Z').toLocaleDateString('it-IT',{day:'numeric',month:'long',year:'numeric'}); $('#fr-d') && ($('#fr-d').textContent=new Date(meta.rinnovabili.aggiornato+'T12:00:00Z').toLocaleDateString('it-IT',{day:'numeric',month:'long',year:'numeric'})); $('#ft-d').textContent=D.tRange+', aggiornato alle '+new Date(meta.terremoti.a).toLocaleTimeString('it-IT',{timeZone:'Europe/Rome',hour:'2-digit',minute:'2-digit'});
     D.red=new Map(csv(red).map(r=>[r.c,{r:+r.reddito,k:+r.contribuenti,pop:num(r.popolazione)}]));
     D.rin=new Map(csv(rinT).map(r=>[r.c,Object.fromEntries(Object.entries(r).map(([k,v])=>[k,k==='c'?v:+v]))]));
     D.rinTot={};for(const q of D.rin.values())for(const k in q)if(k!=='c')D.rinTot[k]=(D.rinTot[k]||0)+q[k];
-    D.popTot=0;for(const [c,r] of D.red)if(r.pop&&D.rin.has(c))D.popTot+=r.pop;
+    D.pn=new Map(csv(pnT).map(r=>[r.c,Object.fromEntries(Object.entries(r).map(([k,v])=>[k,k==='c'?v:+v]))]));
+    D.pnTot={};D.pnN=0;for(const z of D.pn.values()){D.pnN+=z.n;for(const k in MIS)D.pnTot[k]=(D.pnTot[k]||0)+z[k];}
+    D.dP=new Date(meta.pnrr.estrazione+'T12:00:00Z').toLocaleDateString('it-IT',{day:'numeric',month:'short',year:'numeric'});
+    D.popTot=0;D.popPn=0;for(const [c,r] of D.red){if(r.pop&&D.rin.has(c))D.popTot+=r.pop;if(r.pop)D.popPn+=r.pop;}
     D.dR=new Date(meta.rinnovabili.aggiornato+'T12:00:00Z').toLocaleDateString('it-IT',{day:'numeric',month:'short',year:'numeric'});
     D.carb=csv(carb).map(d=>({lat:+d.lat,lon:+d.lon,brand:d.brand,comune:d.comune,prov:d.prov,b:num(d.b),g:num(d.g),gpl:num(d.gpl),met:num(d.met)}));
     D.cent=csv(cent).map(d=>({...d,mw:+d.mw||0,lat:+d.lat,lon:+d.lon}));
@@ -638,7 +685,7 @@ $('.ph h2').addEventListener('click',()=>{if(innerWidth<=700)$('#panel').classLi
     $('#k3').innerHTML=`${eur(D.fuelMed.g)}<small>€/l</small><span class="d">mediana ${D.dCs}</span>`;
     $('#k4').innerHTML=`${tt.length}<span class="d">max M ${nf(D.kpi.tMax.mag,1)}</span>`;
     $('#k5').innerHTML=`${nf(D.rinTot.tot_kw/1e6,1)}<small>GW</small><span class="d">${nf(D.rinTot.sol_n/1e6,2)} M impianti FV</span>`;
-    buildPanel({rinnovabili:nf(D.rin.size),reddito:nf(D.red.size),centrali:nf(D.cent.length),carburanti:nf(D.carb.length),colonnine:nf(D.col.length),terremoti:nf(tt.length)});
+    buildPanel({pnrr:nf(D.pn.size),rinnovabili:nf(D.rin.size),reddito:nf(D.red.size),centrali:nf(D.cent.length),carburanti:nf(D.carb.length),colonnine:nf(D.col.length),terremoti:nf(tt.length)});
     initMap(JSON.parse(topo));
   }catch(err){$('#load').innerHTML=`<div><b>Non riesco a caricare i dati</b>${esc(err.message)}</div>`;}
 })();

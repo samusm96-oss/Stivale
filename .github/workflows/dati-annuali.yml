@@ -1,8 +1,8 @@
-name: Dati periodici (ISTAT, OpenStreetMap)
+name: Dati periodici (ISTAT, OpenStreetMap, orario Trenitalia)
 
 on:
   schedule:
-    - cron: "23 4 1 * *"   # il primo di ogni mese: ISTAT pubblica la popolazione al 1° gennaio una volta l'anno
+    - cron: "23 6 * * 2"   # ogni martedì: orario Trenitalia (aggiornato il lunedì); ISTAT e OpenStreetMap si riscaricano solo quando serve
   workflow_dispatch:
     inputs:
       modo:
@@ -32,8 +32,12 @@ jobs:
         if: github.event.inputs.modo != 'esplora'
         continue-on-error: true
         run: python3 scripts/osm.py
+      - name: Orario Trenitalia (stazioni e rete)
+        if: github.event.inputs.modo != 'esplora'
+        continue-on-error: true
+        run: python3 scripts/treni.py
       - name: Salva
         if: github.event.inputs.modo != 'esplora'
         run: |
-          python3 scripts/salva.py "Dati periodici del $(date -u +%F): ISTAT e OpenStreetMap" \
-            --file popolazione.csv stazioni.csv aeroporti.csv porti.csv ospedali.csv --chiavi popolazione osm
+          python3 scripts/salva.py "Dati periodici del $(date -u +%F): ISTAT, OpenStreetMap, orario Trenitalia" \
+            --file popolazione.csv stazioni.csv aeroporti.csv porti.csv ospedali.csv treni_stazioni.csv treni_rete.json --chiavi popolazione osm treni

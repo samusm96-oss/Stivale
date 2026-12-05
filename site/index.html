@@ -74,11 +74,11 @@ button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid var(-
     <a data-view="trasporti"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="4" y="3" width="11" height="18" rx="2"/><path d="M15 9h2a2 2 0 0 1 2 2v5a1.5 1.5 0 0 0 3 0V8l-3-3M8 7h3"/></svg>Trasporti<i></i></a>
     <a data-view="opere"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 20h16M6 20V10l6-4 6 4v10M10 20v-5h4v5"/></svg>Opere pubbliche<i></i></a>
     <a data-view="servizi"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M10 4h4v6h6v4h-6v6h-4v-6H4v-4h6z"/></svg>Servizi<i></i></a>
+    <a data-view="aria"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 9h11a3 3 0 1 0-3-3M4 13h15a3 3 0 1 1-3 3M4 17h7"/></svg>Aria<i></i></a>
     <a data-view="rischi"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M2 12h4l2-6 4 12 3-9 2 3h5"/></svg>Rischi<i></i></a>
     <h4>In arrivo</h4>
     <a class="soon">Lavoro<em>presto</em></a>
-    <a class="soon">Treni in diretta<em>presto</em></a>
-    <a class="soon">Qualità dell'aria<em>presto</em></a>
+    <a class="soon">Ritardi dei treni<em>presto</em></a>
     <a class="soon">Sanità<em>presto</em></a>
     <a class="soon">Parlamento<em>presto</em></a>
   </nav>
@@ -107,6 +107,8 @@ button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid var(-
     <button class="kpi" data-view="economia"><div class="l">Reddito medio per contribuente</div><div class="v mono" id="k1">…</div></button>
     <button class="kpi" data-view="trasporti"><div class="l">Benzina self</div><div class="v mono" id="k2">…</div></button>
     <button class="kpi" data-view="trasporti"><div class="l">Gasolio self</div><div class="v mono" id="k3">…</div></button>
+    <button class="kpi" data-view="trasporti"><div class="l">Treni Trenitalia al giorno</div><div class="v mono" id="k6">…</div></button>
+    <button class="kpi" data-view="aria"><div class="l">PM10 oltre il limite UE</div><div class="v mono" id="k7">…</div></button>
     <button class="kpi" data-view="rischi"><div class="l">Terremoti 30 giorni</div><div class="v mono" id="k4">…</div></button>
     <button class="kpi" data-view="energia"><div class="l">Potenza rinnovabile installata</div><div class="v mono" id="k5">…</div></button>
     <button class="kpi" data-view="trasporti"><div class="l">Punti di ricarica (PUN)</div><div class="v mono">82.957<span class="d">al 5/12</span></div></button>
@@ -126,7 +128,7 @@ button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid var(-
 .ph .x:hover{background:#ffffff10}
 .pb{overflow-y:auto;padding:0 12px 14px;flex:1}
 .lbl{display:flex;align-items:center;gap:7px;font-size:11.5px;color:var(--mut);font-weight:500;margin:10px 2px 8px}
-.views{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:5px}
+.views{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:5px}
 .views button{flex-direction:row}
 .views button{background:var(--pan2);border:1px solid var(--line);border-radius:11px;padding:9px 0 7px;font-size:11px;display:grid;justify-items:center;gap:4px;min-height:58px}
 .views button:hover{border-color:#3a3e46}
@@ -163,6 +165,7 @@ button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid var(-
       <button type="button" data-v="trasporti" aria-pressed="false"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="4" y="3" width="11" height="18" rx="2"/><path d="M15 9h2a2 2 0 0 1 2 2v5a1.5 1.5 0 0 0 3 0V8l-3-3"/></svg>Trasporti</button>
       <button type="button" data-v="opere" aria-pressed="false"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 20h16M6 20V10l6-4 6 4v10M10 20v-5h4v5"/></svg>Opere</button>
       <button type="button" data-v="servizi" aria-pressed="false"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M10 4h4v6h6v4h-6v6h-4v-6H4v-4h6z"/></svg>Servizi</button>
+      <button type="button" data-v="aria" aria-pressed="false"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 9h11a3 3 0 1 0-3-3M4 13h15a3 3 0 1 1-3 3M4 17h7"/></svg>Aria</button>
       <button type="button" data-v="rischi" aria-pressed="false"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M2 12h4l2-6 4 12 3-9 2 3h5"/></svg>Rischi</button>
     </div>
     <div class="allbtns">
@@ -290,7 +293,9 @@ button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid var(-
       <div class="src-i"><h3>Centrali elettriche</h3><p>Impianti in esercizio dal database <a href="https://github.com/PyPSA/powerplantmatching" target="_blank" rel="noopener">powerplantmatching</a> (PyPSA), che incrocia GEM, JRC, ENTSO-E e OpenStreetMap. Copre gli impianti grandi e medi, uno per uno; i piccoli impianti sono nel livello Rinnovabili per comune.</p><p class="meta">Licenza: CC BY 4.0</p></div>
       <div class="src-i"><h3>Punti di ricarica</h3><p>Stazioni e punti di ricarica della <a href="https://www.piattaformaunicanazionale.it/" target="_blank" rel="noopener">Piattaforma Unica Nazionale</a> (MASE, GSE, RSE), nell'estrazione aperta di <a href="https://github.com/ondata/rete_ricarica_veicoli_elettrici" target="_blank" rel="noopener">onData</a>. <b class="warn">È un'istantanea di settembre 2024</b> con 48.916 punti; oggi la PUN ne conta 82.957 (5/12/2026).</p><p class="meta">Licenza: secondo i termini della PUN, rielaborazione onData</p></div>
       <div class="src-i"><h3>Incendi e anomalie termiche</h3><p>Rilevamenti degli ultimi 7 giorni dei sensori VIIRS sui satelliti Suomi NPP, NOAA-20 e NOAA-21, dal servizio <a href="https://firms.modaps.eosdis.nasa.gov/" target="_blank" rel="noopener">FIRMS della NASA</a>, filtrati sul territorio italiano e scaricati ogni ora. Un punto è un pixel di circa 375 m più caldo dell'ambiente: può essere un incendio boschivo, un rogo agricolo o un impianto industriale.</p><p class="meta">Dati NASA, uso libero con citazione</p></div>
-      <div class="src-i"><h3>Stazioni, aeroporti, porti, ospedali</h3><p>Estratti ogni mese da <a href="https://www.openstreetmap.org/" target="_blank" rel="noopener">OpenStreetMap</a> con Overpass: stazioni ferroviarie (escluse metro e tram), aeroporti con codice IATA, porti e terminal con nome, ospedali con nome. La completezza dipende dalla mappatura volontaria; il pronto soccorso è segnato solo dove mappato.</p><p class="meta">© OpenStreetMap contributors · ODbL</p></div>
+      <div class="src-i"><h3>Treni Trenitalia</h3><p>Orario ufficiale Trenitalia in formato NeTEx pubblicato sul <a href="https://www.cciss.it/nap/mmtis/public/catalog/Dataset" target="_blank" rel="noopener">National Access Point</a> del MIT, convertito in GTFS dal progetto <a href="https://github.com/deryclem/trenitalia-gtfs" target="_blank" rel="noopener">trenitalia-gtfs</a> e aggiornato ogni settimana. Contiamo i treni di un mercoledì feriale per stazione e per tratta (forme del percorso ridotte a una griglia di circa 1 km). Non comprende Trenord, Italo né le ferrovie regionali (Ferrovie Nord, FAL, Circumvesuviana…). Ritardi in tempo reale: non c'è una fonte aperta ufficiale; il sito ViaggiaTreno blocca le richieste automatiche dai server.</p><p class="meta">Licenza: CC BY 4.0</p></div>
+      <div class="src-i"><h3>Qualità dell'aria</h3><p>Misure orarie delle centraline italiane (ARPA e agenzie regionali) trasmesse all'<a href="https://www.eea.europa.eu/en/analysis/maps-and-charts/up-to-date-air-quality-data" target="_blank" rel="noopener">Agenzia europea dell'ambiente</a> come dati up-to-date, scaricate ogni 3 ore dal servizio di download EEA. PM10 e PM2.5: media delle ultime 24 ore; NO₂ e ozono: ultimo valore orario. Le classi usano le linee guida OMS 2021 e i limiti UE. Dati non validati: le agenzie regionali possono correggerli.</p><p class="meta">Fonte: EEA, riuso libero con citazione</p></div>
+      <div class="src-i"><h3>Aeroporti, porti, ospedali</h3><p>Estratti ogni mese da <a href="https://www.openstreetmap.org/" target="_blank" rel="noopener">OpenStreetMap</a> con Overpass: stazioni ferroviarie (escluse metro e tram), aeroporti con codice IATA, porti e terminal con nome, ospedali con nome. La completezza dipende dalla mappatura volontaria; il pronto soccorso è segnato solo dove mappato.</p><p class="meta">© OpenStreetMap contributors · ODbL</p></div>
       <div class="src-i"><h3>Confini amministrativi</h3><p>Comuni, province e regioni ISTAT al 1° gennaio 2026, dal repository <a href="https://github.com/openpolis/geojson-italy" target="_blank" rel="noopener">geojson-italy</a> di Openpolis, semplificati per il web.</p><p class="meta">Licenza: CC BY 4.0 (ISTAT)</p></div>
     </div>
   </div>
@@ -332,8 +337,8 @@ const nf=(v,d=0)=>v==null||isNaN(v)?'–':v.toLocaleString('it-IT',{minimumFract
 const eur=v=>nf(v,3).replace(/,(\d{3})$/,',$1');
 
 /* ---------- caricamento con avanzamento ---------- */
-const FILES={meta:'data/meta.json',topo:'data/italia.topo.json',red:'data/reddito.csv',carb:'data/carburanti.csv',terr:'data/terremoti.csv',cent:'data/centrali.csv',col:'data/colonnine.csv',rin:'data/rinnovabili.csv',pnrr:'data/pnrr.csv',pop:'data/popolazione.csv',inc:'data/incendi.csv',sta:'data/stazioni.csv',aer:'data/aeroporti.csv',por:'data/porti.csv',osp:'data/ospedali.csv'};
-const TOTAL=6.6e6; let got=0;
+const FILES={meta:'data/meta.json',topo:'data/italia.topo.json',red:'data/reddito.csv',carb:'data/carburanti.csv',terr:'data/terremoti.csv',cent:'data/centrali.csv',col:'data/colonnine.csv',rin:'data/rinnovabili.csv',pnrr:'data/pnrr.csv',pop:'data/popolazione.csv',inc:'data/incendi.csv',sta:'data/stazioni.csv',aer:'data/aeroporti.csv',por:'data/porti.csv',osp:'data/ospedali.csv',tst:'data/treni_stazioni.csv',tre:'data/treni_rete.json',aria:'data/aria.csv'};
+const TOTAL=6.9e6; let got=0;
 async function load(u){
   const r=await fetch(u); if(!r.ok) throw new Error(u+' '+r.status);
   if(!r.body) {const t=await r.text(); got+=t.length; return t;}
@@ -356,6 +361,12 @@ const num=v=>v===''||v==null?null:+v;
 const RED_T=[16000,18000,20000,21500,23000,24500,26000,28000];
 const RED_C=['#18264f','#1d3a78','#24509c','#2e69bd','#4685d4','#6aa2e1','#93bdeb','#bfd8f4','#e7f1fc'];
 const FUEL={b:'Benzina',g:'Gasolio',gpl:'GPL',met:'Metano'};
+const ARIA={pm10:{t:'PM10',m:'media 24 ore',T:[15,45,50,100],L:['≤ 15 · sotto la media annua OMS','15–45','45–50 · oltre la soglia giornaliera OMS','50–100 · oltre il limite giornaliero UE','> 100']},
+ pm25:{t:'PM2.5',m:'media 24 ore',T:[5,15,25,50],L:['≤ 5 · sotto la media annua OMS','5–15','15–25 · oltre la soglia giornaliera OMS','25–50','> 50']},
+ no2:{t:'NO₂',m:'ultima ora',T:[25,50,100,200],L:['≤ 25','25–50','50–100','100–200','> 200 · oltre il limite orario UE']},
+ o3:{t:'Ozono',m:'ultima ora',T:[60,100,120,180],L:['≤ 60','60–100','100–120 · oltre la soglia OMS (su 8 ore)','120–180','> 180 · soglia di informazione UE']}};
+const ARIA_C=['#3fd0a0','#c5e86c','#ffd23f','#ff7a3d','#d6336c'];
+let aq='pm10';
 const RIN_T=[100,250,500,750,1000,1500,3000,10000];
 const RIN_C=['#2b1d0e','#4a2a0c','#6e3a0a','#94500a','#b8690c','#d88a14','#eeae2e','#f8cf6a','#fdeeb8'];
 const RIN={tot:'Tutte',sol:'Solare',eol:'Eolico',idro:'Idro'};
@@ -379,18 +390,19 @@ const LAYERS=[
  {id:'rinnovabili',g:'Energia',t:'Rinnovabili per comune',c:'#eeae2e',icon:'☀'},
  {id:'centrali',g:'Energia',t:'Centrali elettriche',c:'#ff8a3d',icon:'⚡'},
  {id:'carburanti',g:'Energia',t:'Distributori di carburante',c:'#e8c547',icon:'⛽'},
- {id:'stazioni',g:'Trasporti',t:'Stazioni ferroviarie',c:'#e8eaee',icon:'🚆'},
+ {id:'treni',g:'Trasporti',t:'Treni Trenitalia al giorno',c:'#e8eaee',icon:'🚆'},
  {id:'aeroporti',g:'Trasporti',t:'Aeroporti',c:'#b494ff',icon:'✈'},
  {id:'porti',g:'Trasporti',t:'Porti e terminal',c:'#4fd1c5',icon:'⚓'},
  {id:'colonnine',g:'Trasporti',t:'Punti di ricarica',c:'#4f8cff',icon:'🔌',warn:'set 2024'},
+ {id:'aria',g:'Ambiente',t:'Qualità dell\'aria (stazioni)',c:'#7ad1ff',icon:'≋'},
  {id:'incendi',g:'Rischi',t:'Incendi e anomalie termiche (7 giorni)',c:'#ff7a1a',icon:'🔥'},
  {id:'ospedali',g:'Servizi',t:'Ospedali',c:'#ff5c8a',icon:'+'},
  {id:'terremoti',g:'Rischi',t:'Terremoti (30 giorni)',c:'#ff5a4e',icon:'〰'}];
-const VIEWS={riepilogo:['reddito','terremoti'],economia:['reddito'],energia:['rinnovabili'],opere:['pnrr'],societa:['popolazione'],trasporti:['stazioni','aeroporti','porti'],rischi:['terremoti','incendi'],servizi:['ospedali']};
+const VIEWS={riepilogo:['reddito','terremoti'],economia:['reddito'],energia:['rinnovabili'],opere:['pnrr'],societa:['popolazione'],trasporti:['treni','aeroporti','porti'],aria:['aria'],rischi:['terremoti','incendi'],servizi:['ospedali']};
 const on=new Set(VIEWS.riepilogo); const CHORO=['reddito','rinnovabili','pnrr','popolazione']; let pom='eta', mis='pnrr', rin='tot', fuel='b', D={}, comuni, byCode=new Map(), map;
 
 /* ---------- pannello livelli ---------- */
-const ICONS={stazioni:'<rect x="7" y="4" width="10" height="12" rx="2" stroke="#0b0c0e" stroke-width="1.8" fill="none"/><path d="M7 11h10M9 19l-1.5 2M15 19l1.5 2M9.5 14h.01M14.5 14h.01" stroke="#0b0c0e" stroke-width="1.8"/>',aeroporti:'<path d="M21 15.5 13.5 11V5.5a1.5 1.5 0 0 0-3 0V11L3 15.5v2l7.5-2.3V19L8.5 20.5V22l3.5-1 3.5 1v-1.5L13.5 19v-3.8l7.5 2.3z" fill="#0b0c0e"/>',porti:'<circle cx="12" cy="5" r="2" stroke="#0b0c0e" stroke-width="1.8" fill="none"/><path d="M12 7v14M5 13a7 7 0 0 0 14 0M8 10h8" stroke="#0b0c0e" stroke-width="1.8" fill="none"/>',incendi:'<path d="M12 3c1 3.5 5 5.5 5 10a5 5 0 0 1-10 0c0-2.5 1.5-4 2.5-5 .3 1.6 1 2.5 2 3 .5-2.5.5-5.5.5-8z" fill="#0b0c0e"/>',ospedali:'<path d="M10 5h4v5h5v4h-5v5h-4v-5H5v-4h5z" fill="#0b0c0e"/>',popolazione:'<circle cx="9" cy="9" r="3" fill="#0b0c0e"/><circle cx="16" cy="10" r="2.4" fill="#0b0c0e"/><path d="M3.5 18c.6-3 2.8-4.5 5.5-4.5s4.9 1.5 5.5 4.5M14 14.2c2.6-.4 4.7.9 5.3 3.8" stroke="#0b0c0e" stroke-width="1.8" fill="none"/>',pnrr:'<path d="M4 19h16M6 19V9l6-4 6 4v10M10 19v-5h4v5" stroke="#0b0c0e" stroke-width="1.9" fill="none"/>',rinnovabili:'<circle cx="12" cy="12" r="3.5" fill="#0b0c0e"/><path d="M12 4v2.5M12 17.5V20M4 12h2.5M17.5 12H20M6.3 6.3l1.8 1.8M15.9 15.9l1.8 1.8M6.3 17.7l1.8-1.8M15.9 8.1l1.8-1.8" stroke="#0b0c0e" stroke-width="1.8"/>',reddito:'<path d="M15 7a5 5 0 1 0 0 10M6 10.5h7M6 13.5h7" stroke="#0b0c0e" stroke-width="2.2" fill="none" stroke-linecap="round"/>',centrali:'<path d="M13 5 8 13h4l-1 6 5-8h-4z" fill="#0b0c0e"/>',carburanti:'<path d="M7 18V7a1 1 0 0 1 1-1h5a1 1 0 0 1 1 1v11M6 18h9M9 9h3M14 10h1.5a1 1 0 0 1 1 1v4a1 1 0 0 0 2 0V9l-2-2" stroke="#0b0c0e" stroke-width="1.8" fill="none"/>',colonnine:'<path d="M9 5v4M15 5v4M7 9h10v3a5 5 0 0 1-10 0zM12 17v3" stroke="#0b0c0e" stroke-width="1.8" fill="none"/>',terremoti:'<path d="M4 12h3l2-5 3 10 2-7 1.5 2H20" stroke="#0b0c0e" stroke-width="2" fill="none"/>'};
+const ICONS={aria:'<path d="M4 9h11a3 3 0 1 0-3-3M4 13h15a3 3 0 1 1-3 3M4 17h7" stroke="#0b0c0e" stroke-width="1.9" fill="none" stroke-linecap="round"/>',treni:'<rect x="7" y="4" width="10" height="12" rx="2" stroke="#0b0c0e" stroke-width="1.8" fill="none"/><path d="M7 11h10M9 19l-1.5 2M15 19l1.5 2M9.5 14h.01M14.5 14h.01" stroke="#0b0c0e" stroke-width="1.8"/>',aeroporti:'<path d="M21 15.5 13.5 11V5.5a1.5 1.5 0 0 0-3 0V11L3 15.5v2l7.5-2.3V19L8.5 20.5V22l3.5-1 3.5 1v-1.5L13.5 19v-3.8l7.5 2.3z" fill="#0b0c0e"/>',porti:'<circle cx="12" cy="5" r="2" stroke="#0b0c0e" stroke-width="1.8" fill="none"/><path d="M12 7v14M5 13a7 7 0 0 0 14 0M8 10h8" stroke="#0b0c0e" stroke-width="1.8" fill="none"/>',incendi:'<path d="M12 3c1 3.5 5 5.5 5 10a5 5 0 0 1-10 0c0-2.5 1.5-4 2.5-5 .3 1.6 1 2.5 2 3 .5-2.5.5-5.5.5-8z" fill="#0b0c0e"/>',ospedali:'<path d="M10 5h4v5h5v4h-5v5h-4v-5H5v-4h5z" fill="#0b0c0e"/>',popolazione:'<circle cx="9" cy="9" r="3" fill="#0b0c0e"/><circle cx="16" cy="10" r="2.4" fill="#0b0c0e"/><path d="M3.5 18c.6-3 2.8-4.5 5.5-4.5s4.9 1.5 5.5 4.5M14 14.2c2.6-.4 4.7.9 5.3 3.8" stroke="#0b0c0e" stroke-width="1.8" fill="none"/>',pnrr:'<path d="M4 19h16M6 19V9l6-4 6 4v10M10 19v-5h4v5" stroke="#0b0c0e" stroke-width="1.9" fill="none"/>',rinnovabili:'<circle cx="12" cy="12" r="3.5" fill="#0b0c0e"/><path d="M12 4v2.5M12 17.5V20M4 12h2.5M17.5 12H20M6.3 6.3l1.8 1.8M15.9 15.9l1.8 1.8M6.3 17.7l1.8-1.8M15.9 8.1l1.8-1.8" stroke="#0b0c0e" stroke-width="1.8"/>',reddito:'<path d="M15 7a5 5 0 1 0 0 10M6 10.5h7M6 13.5h7" stroke="#0b0c0e" stroke-width="2.2" fill="none" stroke-linecap="round"/>',centrali:'<path d="M13 5 8 13h4l-1 6 5-8h-4z" fill="#0b0c0e"/>',carburanti:'<path d="M7 18V7a1 1 0 0 1 1-1h5a1 1 0 0 1 1 1v11M6 18h9M9 9h3M14 10h1.5a1 1 0 0 1 1 1v4a1 1 0 0 0 2 0V9l-2-2" stroke="#0b0c0e" stroke-width="1.8" fill="none"/>',colonnine:'<path d="M9 5v4M15 5v4M7 9h10v3a5 5 0 0 1-10 0zM12 17v3" stroke="#0b0c0e" stroke-width="1.8" fill="none"/>',terremoti:'<path d="M4 12h3l2-5 3 10 2-7 1.5 2H20" stroke="#0b0c0e" stroke-width="2" fill="none"/>'};
 function buildPanel(counts){
   const groups=[...new Set(LAYERS.map(l=>l.g))];
   $('#groups').innerHTML=groups.map(g=>`<div class="grp"><div class="gh"><div class="lbl">${g}</div></div>${LAYERS.filter(l=>l.g===g).map(l=>`
@@ -406,7 +418,7 @@ function syncChecks(){$$('#groups input').forEach(i=>i.checked=on.has(i.dataset.
 function useView(v){on.clear();VIEWS[v].forEach(x=>on.add(x));syncChecks();setView(v);apply();}
 
 /* ---------- visibilità e legende ---------- */
-const MAPL={stazioni:['stazioni'],aeroporti:['aeroporti'],porti:['porti'],incendi:['incendi'],ospedali:['ospedali'],popolazione:['po-fill'],reddito:['comuni-fill'],rinnovabili:['rin-fill'],pnrr:['pn-fill'],centrali:['centrali'],carburanti:['carburanti'],colonnine:['colonnine'],terremoti:['terremoti-halo','terremoti']};
+const MAPL={treni:['treni-rete','treni'],aria:['aria'],aeroporti:['aeroporti'],porti:['porti'],incendi:['incendi'],ospedali:['ospedali'],popolazione:['po-fill'],reddito:['comuni-fill'],rinnovabili:['rin-fill'],pnrr:['pn-fill'],centrali:['centrali'],carburanti:['carburanti'],colonnine:['colonnine'],terremoti:['terremoti-halo','terremoti']};
 function apply(){
   if(!map||!map.getLayer('comuni-fill')) return;
   for(const [k,ls] of Object.entries(MAPL)) ls.forEach(id=>map.setLayoutProperty(id,'visibility',on.has(k)?'visible':'none'));
@@ -467,6 +479,21 @@ function legends(){
     h.push(`<div class="card lg"><h3>Stazioni di ricarica <span class="u">· potenza massima</span></h3><div class="keys">${KW.map(([,c,t])=>`<span><i style="background:${c}"></i>${t}</span>`).join('')}</div>
     <p><b class="warn">Istantanea PUN di settembre 2024</b>: ${nf(D.col.length)} stazioni, ${nf(D.colPts)} punti. Oggi la PUN ne conta 82.957.</p></div>`);
   }
+  if(on.has('treni')){
+    h.push(`<div class="card lg"><h3>Treni Trenitalia <span class="u">· in un mercoledì</span></h3>
+    <div class="keys"><span><i style="background:#e8eaee"></i>stazione, area ∝ treni al giorno</span><span><i style="background:#ff4d4d"></i>con Frecce</span></div>
+    <div class="ramp" style="margin-top:8px;background:linear-gradient(90deg,#5a616d,#9aa3b2,#f0f2f5)"></div><div class="ends mono"><span>1 treno</span><span>linee: treni al giorno</span><span>400+</span></div>
+    <p><b class="mono">${nf(D.trMeta.treni)}</b> treni il ${D.trDay} · ${nf(D.tst.length)} stazioni servite. Esclusi Trenord, Italo e ferrovie regionali.</p>
+    <p>Fonte: Trenitalia, orario NeTEx (NAP) via trenitalia-gtfs · CC BY 4.0</p></div>`);
+  }
+  if(on.has('aria')){
+    const A=ARIA[aq],v=D.aria.filter(x=>x[aq]!=null);
+    h.push(`<div class="card lg"><h3>Qualità dell'aria <span class="u">· ${A.t}, ${A.m}, µg/m³</span></h3>
+    <div class="seg" role="group" aria-label="Inquinante">${Object.entries(ARIA).map(([k,a])=>`<button type="button" data-aq="${k}" aria-pressed="${k===aq}">${a.t}</button>`).join('')}</div>
+    <div class="keys" style="flex-direction:column;align-items:flex-start;gap:3px">${A.L.map((l,i)=>`<span><i style="background:${ARIA_C[i]}"></i>${l} <span class="mono" style="color:var(--mut)">${v.filter(x=>cls(x[aq],A.T)===i).length}</span></span>`).join('')}</div>
+    <p>${nf(v.length)} stazioni con dati · aggiornato alle ${D.aqT}. Dati non ancora validati dalle ARPA.</p>
+    <p>Fonte: Agenzia europea dell'ambiente (EEA), dati up-to-date</p></div>`);
+  }
   if(on.has('stazioni')||on.has('aeroporti')||on.has('porti')){
     h.push(`<div class="card lg"><h3>Trasporti <span class="u">· OpenStreetMap</span></h3><div class="keys">${on.has('stazioni')?`<span><i style="background:#e8eaee"></i>Stazioni <span class="mono" style="color:var(--mut)">${nf(D.sta.length)}</span></span>`:''}${on.has('aeroporti')?`<span><i style="background:#b494ff"></i>Aeroporti con codice IATA <span class="mono" style="color:var(--mut)">${nf(D.aer.length)}</span></span>`:''}${on.has('porti')?`<span><i style="background:#4fd1c5"></i>Porti e terminal <span class="mono" style="color:var(--mut)">${nf(D.por.length)}</span></span>`:''}</div>
     <p>Fonte: © OpenStreetMap contributors (ODbL) · aggiornato il ${D.dOsm}</p></div>`);
@@ -492,9 +519,13 @@ function legends(){
   $$('[data-fuel]').forEach(b=>b.addEventListener('click',()=>{fuel=b.dataset.fuel;paintFuel();legends();}));
   $$('[data-rin]').forEach(b=>b.addEventListener('click',()=>{rin=b.dataset.rin;paintRin();legends();}));
   $('#mis')?.addEventListener('change',e=>{mis=e.target.value;paintPn();legends();});
+  $$('[data-aq]').forEach(b=>b.addEventListener('click',()=>{aq=b.dataset.aq;paintAq();legends();}));
   $('#pom')?.addEventListener('change',e=>{pom=e.target.value;paintPo();legends();});
 }
 const rinExpr=()=>['case',['any',['==',['get','pop'],null],['==',['get','pop'],0],['==',['get',rin+'_kw'],null]],'#2a2d33',['==',['get',rin+'_kw'],0],'#1f2126',['step',['/',['*',['get',rin+'_kw'],1000],['get','pop']],RIN_C[0],...RIN_T.flatMap((t,i)=>[t,RIN_C[i+1]])]];
+const cls=(v,T)=>v==null?-1:T.filter(t=>v>t).length;
+const aqExpr=()=>['case',['==',['get',aq],null],'rgba(0,0,0,0)',['step',['get',aq],ARIA_C[0],...ARIA[aq].T.flatMap((t,i)=>[t+.0001,ARIA_C[i+1]])]];
+function paintAq(){map.setPaintProperty('aria','circle-color',aqExpr());map.setPaintProperty('aria','circle-stroke-color',['case',['==',['get',aq],null],'rgba(0,0,0,0)','#0b0c0e']);}
 const poExpr=()=>{const M=POP[pom];return ['case',['==',['get','po_'+pom],null],'#2a2d33',['step',['get','po_'+pom],M.C[0],...M.T.flatMap((t,i)=>[t,M.C[i+1]])]];};
 function paintPo(){map.setPaintProperty('po-fill','fill-color',poExpr());}
 const pnExpr=()=>['case',['any',['==',['get','pop'],null],['==',['get','pop'],0]],'#2a2d33',['==',['coalesce',['get','p_'+mis],0],0],'#1f2126',['step',['/',['get','p_'+mis],['get','pop']],PN_C[0],...pnT().flatMap((t,i)=>[t,PN_C[i+1]])]];
@@ -550,12 +581,18 @@ function initMap(topo){
       'circle-radius':['interpolate',['linear'],['zoom'],4,1.1,8,2.6,13,7],'circle-opacity':.9,
       'circle-stroke-color':'#0b0c0e','circle-stroke-width':['interpolate',['linear'],['zoom'],7,0,10,1]}});
     map.addSource('incendi',{type:'geojson',data:pts(D.inc,d=>({h:d.age,f:d.frp,t:d.t,c:d.conf}))});
-    map.addSource('stazioni',{type:'geojson',data:pts(D.sta,d=>({n:d.name,o:d.operator}))});
+    map.addSource('treni',{type:'geojson',data:pts(D.tst,d=>({n:d.nome,t:d.treni,av:d.av,ic:d.ic,r:d.reg}))});
+    map.addSource('treni-rete',{type:'geojson',data:{type:'FeatureCollection',features:D.tre.map(([a,b,c,d,n])=>({type:'Feature',geometry:{type:'LineString',coordinates:[[a,b],[c,d]]},properties:{n}}))}});
+    map.addSource('aria',{type:'geojson',data:pts(D.aria,d=>({s:d.staz,c:d.comune,p:d.prov,ti:d.tipo,ar:d.area,pm10:d.pm10,pm25:d.pm25,no2:d.no2,o3:d.o3,t:d.t}))});
     map.addSource('aeroporti',{type:'geojson',data:pts(D.aer,d=>({n:d.name,i:d.iata,o:d.icao}))});
     map.addSource('porti',{type:'geojson',data:pts(D.por,d=>({n:d.name,o:d.operator}))});
     map.addSource('ospedali',{type:'geojson',data:pts(D.osp,d=>({n:d.name,o:d.operator,e:d.emergency,b:d.beds}))});
     map.addLayer({id:'ospedali',type:'circle',source:'ospedali',paint:{'circle-color':['case',['==',['get','e'],'yes'],'#ff5c8a','#8a4a5e'],'circle-radius':['interpolate',['linear'],['zoom'],4,1.6,8,3.5,13,7],'circle-stroke-color':'#0b0c0e','circle-stroke-width':.8}});
-    map.addLayer({id:'stazioni',type:'circle',source:'stazioni',paint:{'circle-color':'#e8eaee','circle-radius':['interpolate',['linear'],['zoom'],4,1,8,2.6,13,6],'circle-stroke-color':'#0b0c0e','circle-stroke-width':['interpolate',['linear'],['zoom'],6,0,9,1]}});
+    map.addLayer({id:'treni-rete',type:'line',source:'treni-rete',layout:{'line-cap':'round'},paint:{'line-color':['interpolate',['linear'],['get','n'],1,'#5a616d',40,'#9aa3b2',200,'#f0f2f5'],
+      'line-width':['interpolate',['linear'],['zoom'],4,['interpolate',['linear'],['get','n'],1,.7,100,2.2,400,3.6],9,['interpolate',['linear'],['get','n'],1,1.4,100,4.5,400,9]]}});
+    map.addLayer({id:'treni',type:'circle',source:'treni',paint:{'circle-color':['case',['>',['get','av'],0],'#ff4d4d','#e8eaee'],
+      'circle-radius':['interpolate',['linear'],['zoom'],4,['max',1,['*',.18,['sqrt',['get','t']]]],9,['max',2.5,['*',.6,['sqrt',['get','t']]]]],'circle-stroke-color':'#0b0c0e','circle-stroke-width':.8}});
+    map.addLayer({id:'aria',type:'circle',source:'aria',paint:{'circle-color':aqExpr(),'circle-radius':['interpolate',['linear'],['zoom'],4,3.5,9,8],'circle-stroke-color':'#0b0c0e','circle-stroke-width':1}});
     map.addLayer({id:'porti',type:'circle',source:'porti',paint:{'circle-color':'#4fd1c5','circle-radius':['interpolate',['linear'],['zoom'],4,2.5,9,6],'circle-stroke-color':'#0b0c0e','circle-stroke-width':1}});
     map.addLayer({id:'aeroporti',type:'circle',source:'aeroporti',paint:{'circle-color':'#b494ff','circle-radius':['interpolate',['linear'],['zoom'],4,4,9,9],'circle-stroke-color':'#0b0c0e','circle-stroke-width':1.2}});
     map.addLayer({id:'incendi',type:'circle',source:'incendi',paint:{'circle-color':['case',['<',['get','h'],24],'#ffe14d',['<',['get','h'],72],'#ff7a1a','#9a3b1e'],
@@ -584,7 +621,7 @@ let hov=null;
 function interact(){
   const tip=$('#tip'), st=$('.stage');
   const FILLS=['comuni-fill','rin-fill','pn-fill','po-fill'];
-  const pick=['terremoti','incendi','aeroporti','porti','stazioni','ospedali','centrali','carburanti','colonnine',...FILLS];
+  const pick=['terremoti','incendi','aria','aeroporti','porti','treni','ospedali','centrali','carburanti','colonnine',...FILLS];
   map.on('mousemove',e=>{
     const fs=map.queryRenderedFeatures(e.point,{layers:pick.filter(l=>map.getLayer(l)&&map.getLayoutProperty(l,'visibility')!=='none')});
     const f=fs[0];
@@ -610,7 +647,8 @@ function tipHtml(f){
   switch(f.layer.id){
     case 'po-fill':{const c=byCode.get(p.c)?.properties,v=p['po_'+pom],M=POP[pom];return `<b>${esc(c?.n)}</b><span class="m">${esc(c?.p)} · ${nf(+p.pop||0)} residenti</span><br>${v!=null?`<span class="mono">${pom==='var'&&v>0?'+':''}${nf(+v,pom==='vec'?0:1)}${pom==='eta'?' anni':pom==='vec'?'':' %'}</span> <span class="m">${esc(M.t.toLowerCase())}</span>`:'<span class="m">senza dato</span>'}`;}
     case 'incendi':return `<b>Rilevamento satellitare</b><span class="m">${when(p.t)} · potenza radiativa </span><span class="mono">${nf(+p.f||0,1)} MW</span>`;
-    case 'stazioni':return `<b>${esc(p.n)}</b><span class="m">Stazione${p.o?' · '+esc(p.o):''}</span>`;
+    case 'treni':return `<b>${esc(p.n)}</b><span class="m">Stazione · </span><span class="mono">${nf(+p.t)}</span> <span class="m">treni al giorno${+p.av?` · ${nf(+p.av)} Frecce`:''}</span>`;
+    case 'aria':{const v=p[aq];return `<b>${esc(p.c||p.s)}</b><span class="m">${esc(ARIA[aq].t)} · </span>${v!=null&&v!==''?`<span class="mono">${nf(+v,1)} µg/m³</span>`:'<span class="m">non misurato qui</span>'}<br><span class="m">stazione ${esc(p.ti)} ${esc(p.ar)} · ${when(p.t)}</span>`;}
     case 'aeroporti':return `<b>${esc(p.n)}</b><span class="m">Aeroporto · </span><span class="mono">${esc(p.i)}</span>`;
     case 'porti':return `<b>${esc(p.n)}</b><span class="m">Porto o terminal${p.o?' · '+esc(p.o):''}</span>`;
     case 'ospedali':return `<b>${esc(p.n)}</b><span class="m">${p.e==='yes'?'Pronto soccorso indicato':'Ospedale'}${p.o?' · '+esc(p.o):''}</span>`;
@@ -631,6 +669,8 @@ function pointHtml(f){
     case 'carburanti':{const r=k=>p[k]!=null&&p[k]!==''?`<dt>${FUEL[k]}</dt><dd class="mono">${eur(+p[k])} €${D.fuelMed[k]?` <span style="color:${+p[k]<=D.fuelMed[k]?'var(--down)':'var(--up)'}">${+p[k]<=D.fuelMed[k]?'−':'+'}${nf(Math.abs(+p[k]-D.fuelMed[k])*100,1)} cent</span>`:''}</dd>`:'';
       return `${x}<h3>${esc(p.br||'Impianto')}</h3><div class="sub">${esc(p.c)}${p.p?` (${esc(p.p)})`:''} · self, scarto dalla mediana nazionale</div><dl>${r('b')}${r('g')}${r('gpl')}${r('met')}</dl><div class="src">MIMIT · prezzi comunicati, estrazione ${D.dC} · IODL 2.0</div>`;}
     case 'incendi':return `${x}<h3>Rilevamento satellitare</h3><div class="sub">${when(p.t)} (ora italiana)</div><dl><dt>Potenza radiativa</dt><dd class="mono">${nf(+p.f||0,1)} MW</dd><dt>Affidabilità</dt><dd>${p.c==='h'?'alta':p.c==='l'?'bassa':'nominale'}</dd></dl><p class="note" style="margin:8px 0 0">Può essere un incendio, un rogo agricolo o una fonte di calore industriale.</p><div class="src">NASA FIRMS · VIIRS</div>`;
+    case 'treni':return `${x}<h3>${esc(p.n)}</h3><div class="sub">Stazione · treni Trenitalia in un mercoledì</div><dl><dt>Treni al giorno</dt><dd class="mono">${nf(+p.t)}</dd><dt>Frecce</dt><dd class="mono">${nf(+p.av)}</dd><dt>Intercity e notte</dt><dd class="mono">${nf(+p.ic)}</dd><dt>Regionali</dt><dd class="mono">${nf(+p.r)}</dd></dl><div class="src">Trenitalia · orario NeTEx (NAP) · CC BY 4.0</div>`;
+    case 'aria':return `${x}<h3>${esc(p.c||p.s)}${p.p?` <span style="color:var(--mut);font-weight:400;font-size:13px">${esc(p.p)}</span>`:''}</h3><div class="sub">Stazione ${esc(p.s)} · ${esc(p.ti)} · ${esc(p.ar)}</div><dl>${Object.entries(ARIA).map(([k,a])=>p[k]!=null&&p[k]!==''?`<dt>${a.t} <span style="color:var(--dim)">${a.m}</span></dt><dd class="mono"><i style="display:inline-block;width:8px;height:8px;border-radius:50%;background:${ARIA_C[cls(+p[k],a.T)]};margin-right:6px"></i>${nf(+p[k],1)}</dd>`:'').join('')}</dl><div class="src">EEA · dati up-to-date non validati · ${when(p.t)}</div>`;
     case 'stazioni':case 'aeroporti':case 'porti':case 'ospedali':return `${x}<h3>${esc(p.n)}</h3><div class="sub">${{stazioni:'Stazione ferroviaria',aeroporti:'Aeroporto',porti:'Porto o terminal',ospedali:p.e==='yes'?'Ospedale con pronto soccorso indicato':'Ospedale'}[f.layer.id]}</div><dl>${p.i?`<dt>IATA / ICAO</dt><dd class="mono">${esc(p.i)} / ${esc(p.o)}</dd>`:p.o?`<dt>Gestore</dt><dd>${esc(p.o)}</dd>`:''}${p.b?`<dt>Posti letto</dt><dd class="mono">${esc(p.b)}</dd>`:''}</dl><div class="src">© OpenStreetMap contributors · ODbL</div>`;
     case 'colonnine':return `${x}<h3>${esc(p.c)}</h3><div class="sub">${esc(p.n)}</div><dl><dt>Punti di ricarica</dt><dd class="mono">${esc(p.e)}</dd><dt>Potenza massima</dt><dd class="mono">${esc(p.kw)} kW</dd></dl><div class="src">PUN · istantanea settembre 2024 (onData)</div>`;
     default:return `${x}<h3>Magnitudo ${nf(+p.m,1)} <span style="color:var(--mut);font-weight:400;font-size:13px">${esc(p.mt)}</span></h3><div class="sub">${esc(p.l)}</div><dl><dt>Ora italiana</dt><dd class="mono">${when(p.t)}</dd><dt>Profondità</dt><dd class="mono">${nf(+p.dp,1)} km</dd></dl><div class="src">INGV · CC BY 4.0</div>`;
@@ -720,13 +760,17 @@ $('.ph h2').addEventListener('click',()=>{if(innerWidth<=700)$('#panel').classLi
 /* ---------- avvio ---------- */
 (async()=>{
   try{
-    const [metaT,topo,red,carb,terr,cent,col,rinT,pnT,poT,incT,staT,aerT,porT,ospT]=await Promise.all(Object.values(FILES).map(load));
+    const [metaT,topo,red,carb,terr,cent,col,rinT,pnT,poT,incT,staT,aerT,porT,ospT,tstT,treT,ariaT]=await Promise.all(Object.values(FILES).map(load));
     const meta=JSON.parse(metaT), dd=(iso,o)=>new Date(iso).toLocaleDateString('it-IT',{timeZone:'Europe/Rome',...o});
     D.dC=dd(meta.carburanti.estrazione+'T12:00:00Z',{day:'numeric',month:'short',year:'numeric'}); D.dCs=dd(meta.carburanti.estrazione+'T12:00:00Z',{day:'numeric',month:'short'});
     D.tRange=dd(meta.terremoti.da,{day:'numeric',month:'short'})+' – '+dd(meta.terremoti.a,{day:'numeric',month:'short',year:'numeric'});
     $('#fc-d').textContent=D.dC; $('#fpo-d').textContent=new Date(meta.popolazione.al+'T12:00:00Z').toLocaleDateString('it-IT',{day:'numeric',month:'long',year:'numeric'}); $('#fp-d').textContent=new Date(meta.pnrr.estrazione+'T12:00:00Z').toLocaleDateString('it-IT',{day:'numeric',month:'long',year:'numeric'}); $('#fr-d') && ($('#fr-d').textContent=new Date(meta.rinnovabili.aggiornato+'T12:00:00Z').toLocaleDateString('it-IT',{day:'numeric',month:'long',year:'numeric'})); $('#ft-d').textContent=D.tRange+', aggiornato alle '+new Date(meta.terremoti.a).toLocaleTimeString('it-IT',{timeZone:'Europe/Rome',hour:'2-digit',minute:'2-digit'});
     D.red=new Map(csv(red).map(r=>[r.c,{r:+r.reddito,k:+r.contribuenti}]));
     const P=t=>csv(t).map(d=>({...d,lat:+d.lat,lon:+d.lon}));
+    D.tst=P(tstT).map(d=>({...d,treni:+d.treni,av:+d.av,ic:+d.ic,reg:+d.reg}));D.tre=JSON.parse(treT);D.trMeta=meta.treni;
+    D.trDay=new Date(meta.treni.giorno+'T12:00:00Z').toLocaleDateString('it-IT',{weekday:'long',day:'numeric',month:'long'});
+    D.aria=P(ariaT).map(d=>({...d,pm10:num(d.pm10),pm25:num(d.pm25),no2:num(d.no2),o3:num(d.o3)}));
+    D.aqT=new Date(meta.aria.a).toLocaleString('it-IT',{timeZone:'Europe/Rome',day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'});
     D.sta=P(staT);D.aer=P(aerT);D.por=P(porT);D.osp=P(ospT).filter(o=>!/^\d+$/.test(o.name));
     {const now=Date.parse(meta.incendi.a);D.inc=P(incT).map(d=>({...d,frp:num(d.frp),age:(now-Date.parse(d.t.replace('Z',':00Z')))/36e5}));}
     D.dOsm=new Date(meta.osm.aggiornato+'T12:00:00Z').toLocaleDateString('it-IT',{day:'numeric',month:'long',year:'numeric'});
@@ -755,13 +799,15 @@ $('.ph h2').addEventListener('click',()=>{if(innerWidth<=700)$('#panel').classLi
     D.redSorted=[...D.red.entries()].sort((a,b)=>b[1].r-a[1].r).map(e=>e[0]);
     const mwT=D.cent.reduce((s,c)=>s+c.mw,0), mwR=['idro','eolico','solare','geotermico','bio'].reduce((s,k)=>s+(D.mwBy[k]||0),0);
     D.kpi={red:S/K,redMed:med([...D.red.values()].map(r=>r.r)),tMax:tt.reduce((m,e)=>e.mag>m.mag?e:m)};
+    $('#k6').innerHTML=`${nf(D.trMeta.treni)}<span class="d">${nf(D.tst.length)} stazioni</span>`;
+    {const v=D.aria.filter(x=>x.pm10!=null);$('#k7').innerHTML=`${v.filter(x=>x.pm10>50).length}<small>stazioni</small><span class="d">su ${v.length} · ${D.aqT}</span>`;}
     $('#k0').innerHTML=`${nf(D.poNaz.pop/1e6,2)}<small>M</small><span class="d">età media ${nf(D.poNaz.eta,1)}</span>`;
     $('#k1').innerHTML=`${nf(D.kpi.red)}<small>€/anno</small><span class="d">IRPEF 2024</span>`;
     $('#k2').innerHTML=`${eur(D.fuelMed.b)}<small>€/l</small><span class="d">mediana ${D.dCs}</span>`;
     $('#k3').innerHTML=`${eur(D.fuelMed.g)}<small>€/l</small><span class="d">mediana ${D.dCs}</span>`;
     $('#k4').innerHTML=`${tt.length}<span class="d">max M ${nf(D.kpi.tMax.mag,1)}</span>`;
     $('#k5').innerHTML=`${nf(D.rinTot.tot_kw/1e6,1)}<small>GW</small><span class="d">${nf(D.rinTot.sol_n/1e6,2)} M impianti FV</span>`;
-    buildPanel({stazioni:nf(D.sta.length),aeroporti:nf(D.aer.length),porti:nf(D.por.length),incendi:nf(D.inc.length),ospedali:nf(D.osp.length),popolazione:nf(D.po.size),pnrr:nf(D.pn.size),rinnovabili:nf(D.rin.size),reddito:nf(D.red.size),centrali:nf(D.cent.length),carburanti:nf(D.carb.length),colonnine:nf(D.col.length),terremoti:nf(tt.length)});
+    buildPanel({treni:nf(D.tst.length),aria:nf(D.aria.length),aeroporti:nf(D.aer.length),porti:nf(D.por.length),incendi:nf(D.inc.length),ospedali:nf(D.osp.length),popolazione:nf(D.po.size),pnrr:nf(D.pn.size),rinnovabili:nf(D.rin.size),reddito:nf(D.red.size),centrali:nf(D.cent.length),carburanti:nf(D.carb.length),colonnine:nf(D.col.length),terremoti:nf(tt.length)});
     initMap(JSON.parse(topo));
   }catch(err){$('#load').innerHTML=`<div><b>Non riesco a caricare i dati</b>${esc(err.message)}</div>`;}
 })();

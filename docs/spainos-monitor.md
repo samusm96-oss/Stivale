@@ -37,8 +37,8 @@ punti di ricarica PUN (2024), terremoti INGV 30 giorni, incendi e anomalie termi
 stazioni ferroviarie, aeroporti, porti e ospedali (OpenStreetMap, ogni mese).
 
 Prossimi candidati (fonti italiane aperte, in ordine di valore/fattibilità):
-1. Qualità dell'aria in diretta (EEA, stazioni ARPA) e stazioni.
-2. Treni: stazioni RFI e, se possibile, ritardi in diretta.
+1. ~~Qualità dell'aria (EEA, ogni 3 ore)~~ fatto il 6/12.
+2. ~~Treni: stazioni e rete Trenitalia per treni al giorno~~ fatto il 6/12; ritardi in diretta senza fonte aperta (ViaggiaTreno blocca i server).
 3. ~~Incendi attivi (NASA FIRMS)~~ fatto il 5/12; allerte GDACS.
 4. Aree protette (EUAP/Natura 2000) e zone a rischio idrogeologico (ISPRA IdroGEO).
 5. ~~Aeroporti, porti, stazioni, ospedali (OpenStreetMap)~~ fatto il 5/12; autovelox, scuole, farmacie.

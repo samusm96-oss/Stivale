@@ -41,10 +41,14 @@ def overpass(q):
     raise RuntimeError(last)
 
 
-def main(which):
+def main(which, forza=False):
     meta_p = OUT / "meta.json"
     meta = json.loads(meta_p.read_text()) if meta_p.exists() else {}
     osm = meta.setdefault("osm", {})
+    ult = osm.get("aggiornato")
+    if ult and not forza and (datetime.now(timezone.utc).date() - datetime.strptime(ult, "%Y-%m-%d").date()).days < 28:
+        print(f"OpenStreetMap aggiornato il {ult}: riscarico dopo 28 giorni")
+        return
     for k in which:
         q, tags = LIVELLI[k]
         print(k)
@@ -81,4 +85,5 @@ def main(which):
 
 
 if __name__ == "__main__":
-    main(sys.argv[1:] or list(LIVELLI))
+    args = [a for a in sys.argv[1:] if a != "--forza"]
+    main(args or list(LIVELLI), forza="--forza" in sys.argv)

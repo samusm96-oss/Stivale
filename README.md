@@ -14,6 +14,8 @@ Mappa interattiva dell'Italia ispirata a SpainOS: un'unica mappa con livelli di 
 | Rinnovabili per comune (7.896): impianti e potenza per fonte | [GSE Atlaimpianti](https://atla.gse.it/atlaimpianti/project/Atlaimpianti_Internet.html), servizio cartografico pubblico | quando il GSE aggiorna (ora: 21/10/2026) | GSE |
 | Centrali elettriche (1.128) | [PyPSA/powerplantmatching](https://github.com/PyPSA/powerplantmatching) | dicembre 2026 | CC BY 4.0 |
 | Punti di ricarica (20.186 stazioni) | PUN via [ondata/rete_ricarica_veicoli_elettrici](https://github.com/ondata/rete_ricarica_veicoli_elettrici) | **settembre 2024** | termini PUN |
+| Treni Trenitalia: stazioni e rete per treni al giorno | Orario NeTEx Trenitalia (NAP MIT) via [trenitalia-gtfs](https://github.com/deryclem/trenitalia-gtfs) | ogni settimana | CC BY 4.0 |
+| Qualità dell'aria: PM10, PM2.5, NO2, O3 per stazione | EEA, dati up-to-date (servizio di download) | ogni 3 ore | EEA |
 | Incendi e anomalie termiche, ultimi 7 giorni | NASA FIRMS, VIIRS | ogni ora | uso libero con citazione |
 | Stazioni, aeroporti, porti, ospedali | OpenStreetMap (Overpass) | ogni mese | ODbL |
 | Confini comuni, province, regioni | ISTAT 1/1/2026 via [openpolis/geojson-italy](https://github.com/openpolis/geojson-italy) | 2026 | CC BY 4.0 |
@@ -69,3 +71,11 @@ Quando esce una nuova versione nel catalogo (circa ogni 3-4 mesi):
 Note sul metodo: un progetto su più comuni è diviso secondo la percentuale di localizzazione;
 i progetti localizzati solo a livello nazionale o regionale (circa metà dei fondi) non sono sulla mappa;
 gli importi sono finanziamenti assegnati, non spesa effettuata.
+
+## Treni in tempo reale: perché non ci sono (ancora)
+
+- Trenitalia pubblica in modo ufficiale solo l'orario (NeTEx sul National Access Point del MIT), non i ritardi.
+- ViaggiaTreno ha un'interfaccia JSON pubblica ma non documentata e risponde 403 alle richieste dai server
+  di GitHub: non la aggiriamo.
+- Esistono feed GTFS-Realtime di terze parti ricostruiti da ViaggiaTreno: non sono fonti ufficiali.
+- La strada pulita è una richiesta formale (accesso civico / FOIA) a Trenitalia o RFI per un feed GTFS-RT aperto.

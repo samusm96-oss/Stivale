@@ -130,7 +130,7 @@ t,lat,lon,depth,mag,mt,luogo
 2026-11-14T10:34Z,40.593,10.030,10.0,2.4,ML,Costa Sarda Nuorese (Nuoro)
 2026-11-14T08:32Z,42.602,16.562,10.0,2.7,ML,Adriatico Centrale [Mare]
 2026-11-14T08:06Z,38.714,14.153,9.4,2.2,ML,Tirreno Meridionale [Mare]
-2026-11-14T04:38Z,43.261,10.813,9.4,2.3,ML,7 km SW Pomarance (PI)
+2026-11-14T04:38Z,43.261,10.812,9.4,2.3,ML,7 km SW Pomarance (PI)
 2026-11-13T23:35Z,38.371,15.245,117.2,2.7,ML,Costa Siciliana nord-orientale (Messina)
 2026-11-13T20:31Z,38.821,14.173,7.2,2.3,ML,Tirreno Meridionale [Mare]
 2026-11-13T20:27Z,44.099,12.552,41.6,2.1,ML,"Costa Romagnola meridionale (Rimini, Forli-Cesena)"
@@ -211,8 +211,3 @@ t,lat,lon,depth,mag,mt,luogo
 2026-11-05T20:55Z,42.914,12.870,10.3,2.0,ML,5 km NW Sellano (PG)
 2026-11-05T17:53Z,38.076,14.287,4.2,2.8,ML,Costa Siciliana nord-orientale (Messina)
 2026-11-05T16:18Z,44.780,10.632,9.2,2.3,ML,3 km NE Cadelbosco di Sopra (RE)
-2026-11-05T05:11Z,44.437,9.736,2.7,2.5,ML,3 km E Albareto (PR)
-2026-11-05T04:28Z,38.391,15.111,115.9,2.1,ML,Isole Eolie (Messina)
-2026-11-05T03:10Z,44.375,7.283,13.4,2.0,ML,5 km S Pradleves (CN)
-2026-11-05T02:02Z,37.059,15.133,16.7,2.5,ML,3 km SW Floridia (SR)
-2026-11-05T01:36Z,38.530,14.843,116.1,2.0,ML,Isole Eolie (Messina)

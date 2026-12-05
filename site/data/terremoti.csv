@@ -1,4 +1,8 @@
 t,lat,lon,depth,mag,mt,luogo
+2026-12-05T17:13Z,42.434,13.377,10.7,2.5,ML,7 km E Pizzoli (AQ)
+2026-12-05T15:41Z,38.668,15.394,236.5,3.3,ML,Tirreno Meridionale [Mare]
+2026-12-05T14:51Z,38.541,14.534,8.5,2.3,ML,Isole Eolie (Messina)
+2026-12-05T14:45Z,38.513,14.515,4.3,2.3,ML,Isole Eolie (Messina)
 2026-12-05T11:21Z,38.623,13.472,31.0,2.8,ML,Tirreno Meridionale [Mare]
 2026-12-05T06:46Z,38.758,14.139,10.0,2.1,ML,Tirreno Meridionale [Mare]
 2026-12-04T13:57Z,44.124,11.024,10.1,2.0,ML,3 km NE Sambuca Pistoiese (PT)
@@ -209,5 +213,3 @@ t,lat,lon,depth,mag,mt,luogo
 2026-11-06T12:41Z,38.055,14.273,11.1,2.3,ML,Costa Siciliana nord-orientale (Messina)
 2026-11-06T00:51Z,38.470,15.509,128.9,2.7,ML,Tirreno Meridionale [Mare]
 2026-11-05T20:55Z,42.914,12.870,10.3,2.0,ML,5 km NW Sellano (PG)
-2026-11-05T17:53Z,38.076,14.287,4.2,2.8,ML,Costa Siciliana nord-orientale (Messina)
-2026-11-05T16:18Z,44.780,10.632,9.2,2.3,ML,3 km NE Cadelbosco di Sopra (RE)

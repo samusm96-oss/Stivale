@@ -4,11 +4,11 @@
   "impianti": 20788
  },
  "terremoti": {
-  "da": "2026-11-05T14:33:04Z",
-  "a": "2026-12-05T14:33:04Z",
-  "eventi": 212
+  "da": "2026-11-05T17:57:08Z",
+  "a": "2026-12-05T17:57:08Z",
+  "eventi": 214
  },
- "generato": "2026-12-05T14:33:07Z",
+ "generato": "2026-12-05T17:57:12Z",
  "rinnovabili": {
   "aggiornato": "2026-10-21",
   "comuni": 7896
@@ -23,5 +23,9 @@
   "confronto": "2019-01-01",
   "comuni": 7896,
   "residenti": 58942828
+ },
+ "incendi": {
+  "a": "2026-12-05T17:57:11Z",
+  "rilevamenti": 314
  }
 }

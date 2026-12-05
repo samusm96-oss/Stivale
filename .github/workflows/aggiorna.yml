@@ -30,17 +30,14 @@ jobs:
         if: github.event_name != 'push'
         run: python3 scripts/update_live.py
 
-      - name: Salva nel repository quando arrivano nuovi carburanti o rinnovabili
+      - name: Salva nel repository i dati nuovi (carburanti, rinnovabili, incendi, terremoti)
         if: github.event_name != 'push'
         run: |
           if git diff --quiet -- site/data/carburanti.csv site/data/rinnovabili.csv && [ -z "$(git ls-files --others --exclude-standard site/data)" ]; then
             echo "Carburanti e rinnovabili invariati: pubblico senza commit"
           else
-            git config user.name "github-actions[bot]"
-            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            git add site/data
-            git commit -m "Dati del $(date -u +%F): carburanti MIMIT, rinnovabili GSE, terremoti INGV"
-            git push
+            python3 scripts/salva.py "Dati del $(date -u +%F): carburanti MIMIT, rinnovabili GSE, incendi NASA, terremoti INGV" \
+              --file carburanti.csv rinnovabili.csv incendi.csv terremoti.csv --chiavi carburanti rinnovabili incendi terremoti generato
           fi
 
       - uses: actions/configure-pages@v6

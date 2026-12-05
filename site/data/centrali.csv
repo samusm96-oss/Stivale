@@ -1,0 +1,1129 @@
+nome,fonte,tecnologia,mw,anno,lat,lon
+Roncovalgrande,idro,Pumped Storage,1000.0,1970,46.0694,8.7324
+Presenzano,idro,Pumped Storage,985.0,1970,41.3854,14.0929
+Edolo,idro,Pumped Storage,950.0,1970,46.1721,10.3442
+Santa Massenza,idro,Pumped Storage,377.0,1951,46.0659,10.9805
+Fadalto,idro,Pumped Storage,220.0,1970,46.0692,12.3299
+Bargi Italy,idro,Pumped Storage,281.0,1970,44.1167,11.043
+Gargnano,idro,Pumped Storage,137.0,1964,45.7039,10.6863
+Anapo,idro,Pumped Storage,500.0,1970,37.1101,15.1493
+San Fiorano,idro,Pumped Storage,268.0,1970,46.0442,10.3521
+Taloro,idro,Pumped Storage,240.0,1970,40.1278,9.1409
+San Giacomo Sul Vomano,idro,Pumped Storage,490.0,1970,42.5607,13.5641
+Capriati,idro,Pumped Storage,113.0,1966,41.4763,14.1282
+Provvidenza,idro,Pumped Storage,139.0,1962,42.5113,13.4104
+Avise,idro,Run-Of-River,127.0,1954,45.7056,7.1452
+Cardano,idro,Run-Of-River,121.0,1929,46.4949,11.3959
+Galleto,idro,Run-Of-River,295.0,1929,42.5527,12.699
+Naturno,idro,Reservoir,175.0,1963,46.6519,10.993
+Valpelline,idro,Reservoir,130.0,1958,45.8257,7.3324
+Timpagrande,idro,Reservoir,214.0,1927,39.1755,16.7803
+Riva Del Garda,idro,Pumped Storage,117.0,1925,45.8833,10.8382
+Entracque Chro,idro,Pumped Storage,1189.0,1982,44.2299,7.3908
+Lanzada,idro,Run-Of-River,350.0,1955,46.2685,9.876
+Taio Santa Giustina,idro,Run-Of-River,161.0,1951,46.393,11.0122
+Sondrio,idro,Run-Of-River,144.0,1960,46.173,9.8876
+Montorio,idro,Run-Of-River,110.0,1954,42.5858,13.7089
+Pont Ventoux,idro,Pumped Storage,150.0,1970,45.1506,7.0176
+Grosio,idro,Run-Of-River,737.0,1960,46.292,10.266
+Soverzene,idro,Reservoir,214.0,1951,46.2009,12.3023
+Mucone,idro,Run-Of-River,169.0,1970,39.4716,16.4056
+Venaus,idro,Reservoir,230.0,1967,45.1617,7.0091
+Rosone Ceresole,idro,Reservoir,135.0,1931,45.4361,7.4198
+San Floriano,idro,Run-Of-River,180.0,1956,46.0285,12.3016
+Termoli,gas,CCGT,844.2,2006,41.9369,15.0004
+Sparanise,gas,CCGT,760.0,2007,41.1783,14.1129
+Altomonte,gas,CCGT,808.0,2006,39.7118,16.215
+Cassano Adda,gas,CCGT,956.0,1960,45.5115,9.5098
+Aprilia,gas,CCGT,800.0,2012,41.5616,12.6337
+Marghera Levante,gas,CCGT,1546.0,1964,45.4458,12.2552
+Torbole,idro,Run-Of-River,110.0,1963,45.8816,10.8815
+Somplago,idro,Run-Of-River,220.0,1958,46.3419,13.0678
+Seled Glorenza,idro,Reservoir,101.0,1949,46.6738,10.5757
+Mese,idro,Run-Of-River,280.0,1927,46.3051,9.3783
+Isola Spluga,idro,Reservoir,43.0,1954,46.4436,9.3358
+Cimego,idro,Run-Of-River,335.0,1953,45.9228,10.6281
+Venina,idro,Pumped Storage,327.0,1923,46.1614,9.9252
+Gissi,gas,CCGT,840.0,2004,42.0502,14.5639
+Verzuolo,gas,CCGT,140.0,2002,44.5947,7.4858
+Bussi,gas,CCGT,122.0,1994,42.2002,13.8398
+Guadalami,idro,Pumped Storage,80.0,1961,37.9555,13.2793
+Cedegolo,idro,Reservoir,72.0,1950,46.0622,10.3512
+Voghera,gas,CCGT,400.0,2005,45.0296,8.9723
+Torviscosa,gas,CCGT,867.0,2006,45.817,13.2891
+Simeri Crichi,gas,CCGT,885.0,2008,38.8759,16.6569
+Rizziconi,gas,CCGT,768.0,2008,38.4453,15.99
+Pietrafitta,gas,CCGT,365.0,1980,42.9954,12.1995
+Porto Corsini,gas,CCGT,718.0,2002,44.4836,12.2652
+Moncalieri,gas,CCGT,780.0,2005,44.993,7.6755
+Leini,gas,CCGT,380.0,2007,45.163,7.7505
+La Casella,gas,CCGT,1524.0,2002,45.0904,9.4805
+Ravenna,gas,CCGT,773.0,2000,44.4485,12.2375
+Candela,gas,CCGT,401.0,2005,41.2014,15.4762
+Chivasso,gas,CCGT,1123.0,2004,45.1856,7.9016
+Jesi,gas,CCGT,140.0,2001,43.5537,13.285
+San Quirico,gas,CCGT,137.0,1996,44.9247,10.303
+Napoli Levante,gas,CCGT,400.0,2008,40.8339,14.3006
+Lucca Paper Mill,gas,Steam Turbine,150.0,1996,43.8234,10.6019
+Torrite,idro,Reservoir,67.0,1950,44.1264,10.3934
+San Bernardo,idro,Reservoir,34.0,1928,46.3454,9.3505
+Lasa,idro,Reservoir,64.0,1954,46.6109,10.7083
+Isollaz,idro,Reservoir,32.0,1928,45.692,7.7146
+Isola Serafini,idro,Run-Of-River,90.0,1962,45.0936,9.9046
+Teglia,idro,Reservoir,30.0,1935,44.3399,9.8882
+Farneta,idro,Reservoir,30.0,1928,44.3619,10.5813
+Crevola Diveria,idro,Reservoir,45.0,1924,46.1614,8.3065
+Crego,idro,Run-Of-River,41.0,1919,46.2467,8.332
+Chiavenna,idro,Reservoir,60.0,1949,46.3128,9.3963
+Carona,idro,Run-Of-River,48.0,1924,46.0221,9.7911
+Ardenno,idro,Reservoir,56.0,1968,46.1556,9.6439
+Ala,idro,Run-Of-River,38.0,1952,45.7566,10.9893
+Acquoria,idro,Reservoir,49.0,1902,41.9645,12.7889
+Vizzola,idro,Run-Of-River,32.0,1939,45.6265,8.6829
+Esterle,idro,Run-Of-River,23.0,1914,45.6535,9.4833
+Nove,idro,Reservoir,154.0,1924,46.0365,12.3037
+Modugno,gas,CCGT,800.0,2010,41.1025,16.756
+Bertonico Turano Lodigliano,gas,CCGT,800.0,2011,45.2268,9.6377
+Sermide,gas,CCGT,1151.0,1981,45.0265,11.2522
+Sulcis,carbone,Steam Turbine,590.0,1986,39.1976,8.4015
+Castrum Solar Farm,solare,PV,136.0,2009,42.373,11.5886
+Codrongianos,petrolio,CCGT,100.0,1969,40.6529,8.7125
+Roselectra,gas,CCGT,400.0,2007,43.3813,10.4485
+Fiume Santo,carbone,Steam Turbine,640.0,1992,40.8464,8.3072
+Chiaramonte Gulfi Ragusa Solar Farm,solare,PV,4.0,,36.922,14.7214
+Valle Secolo Geothermal,geotermico,Steam Turbine,120.0,1981,43.236,10.8679
+Sarroch,gas,Steam Turbine,636.0,1970,39.0777,9.0162
+Porto Viro,gas,CCGT,125.0,1995,45.0178,12.2408
+Tavazzano,gas,CCGT,2270.0,1992,45.3325,9.4364
+Turbigo,gas,CCGT,1285.0,2008,45.5205,8.7413
+Milazzo,gas,CCGT,200.0,1999,38.2006,15.2674
+Piacenza,gas,CCGT,806.0,2006,45.0543,9.7086
+Ostiglia,gas,CCGT,2058.0,2003,45.0603,11.1374
+Larino,gas,Steam Turbine,248.0,1992,41.8195,14.966
+Cte Tamarete,gas,CCGT,104.0,2013,42.3232,14.3776
+Azotati,gas,CCGT,239.0,1993,45.4511,12.2239
+Livorno Ferraris,gas,CCGT,805.0,1996,45.2817,8.0849
+Vado Ligure,gas,CCGT,800.0,2007,44.2755,8.4305
+Teverola,gas,CCGT,404.0,1997,41.0092,14.2286
+Santa Barbara,gas,CCGT,392.0,2006,43.565,11.4777
+Livorno,gas,CCGT,203.0,1965,43.584,10.3381
+Brindisi Nord,gas,CCGT,1283.0,1967,40.6441,17.9808
+Pont Saint Martin,idro,Reservoir,45.0,1920,45.5998,7.8019
+Vinadio,idro,Run-Of-River,60.0,,44.3047,7.2001
+Villa,idro,Reservoir,40.0,1962,45.4408,7.2079
+Verampio,idro,Reservoir,54.0,1913,46.2424,8.3237
+Varzo,idro,Run-Of-River,48.0,,46.2058,8.2312
+Val Noana,idro,Reservoir,55.0,1958,46.1309,11.7698
+Troina,idro,Reservoir,30.0,1953,37.7575,14.6136
+Telessio,idro,Pumped Storage,38.0,1960,45.4832,7.3725
+Stazzona,idro,Reservoir,46.0,1938,46.1794,10.1259
+Sospirolo,idro,Run-Of-River,40.0,1970,46.1436,12.0822
+Sonico,idro,Reservoir,60.0,1928,46.169,10.3497
+Signayes,idro,Run-Of-River,41.0,1951,45.7535,7.3171
+Satriano,idro,Run-Of-River,39.0,,38.6725,16.5073
+Sampeyre,idro,Reservoir,37.0,1939,44.5747,7.1945
+Salisano,idro,Run-Of-River,25.0,1940,42.2522,12.7403
+Saint Clair,idro,Run-Of-River,31.0,1950,45.741,7.6202
+Regoledo,idro,Reservoir,34.0,1941,46.1292,9.5479
+Quero,idro,Reservoir,30.0,1960,45.908,11.9407
+Quart,idro,Run-Of-River,39.0,1958,45.7399,7.4455
+Pracomune,idro,Pumped Storage,42.0,1968,46.5514,10.9186
+Pieve Vergonte,idro,Run-Of-River,48.0,2002,46.0171,8.2737
+Pelos,idro,Reservoir,32.0,1970,46.4882,12.4529
+Pallanzeno,idro,Reservoir,40.0,1926,46.0476,8.2584
+Palazzo,idro,Run-Of-River,46.0,1970,39.8399,15.891
+Morasco,idro,Reservoir,42.0,1957,46.4279,8.391
+Montjovet,idro,Run-Of-River,50.0,1914,45.7201,7.6673
+Montelungo,idro,Reservoir,35.0,1953,41.4337,13.9316
+Monastero,idro,Run-Of-River,56.0,1961,46.1544,9.4408
+Maso Corona,idro,Reservoir,43.0,1958,45.7695,11.0114
+Lovero,idro,Reservoir,58.0,1948,46.2363,10.2149
+Dossi,idro,Reservoir,45.0,1927,46.0301,9.984
+Covalou,idro,Run-Of-River,41.0,1926,45.774,7.5949
+Contrasto,idro,Run-Of-River,35.0,1966,37.6513,14.8067
+Cencenighe,idro,Reservoir,27.0,,46.3474,11.9727
+Lamarmora,gas,Steam Turbine,139.0,1978,45.5203,10.2189
+Emmezeta Solar Park Rovigo,solare,PV,70.0,2010,45.0367,11.5706
+Assemini,petrolio,Steam Turbine,180.0,1992,39.2278,8.9965
+Castrocucco,idro,Reservoir,83.0,1970,39.9896,15.8081
+Castelbello,idro,Run-Of-River,87.0,1949,46.6227,10.9152
+Cassino,idro,Run-Of-River,48.0,1954,41.5532,13.8394
+Caoria,idro,Reservoir,39.0,1947,46.2041,11.6623
+Caneva,idro,Reservoir,36.0,1927,45.967,12.4416
+Campo,idro,Reservoir,37.0,1936,46.2086,9.4609
+Cadarese,idro,Reservoir,68.0,1929,46.2921,8.3038
+Bussolengo,idro,Run-Of-River,50.0,1944,45.4786,10.8424
+Bussento,idro,Reservoir,60.0,1954,40.1305,15.5105
+Brunico,idro,Reservoir,42.0,1958,46.7879,11.9707
+Brossasco,idro,Reservoir,36.0,,44.5679,7.353
+Bressanone,idro,Reservoir,90.0,1941,46.717,11.6677
+Bordogna,idro,Run-Of-River,51.0,1932,45.9512,9.7129
+Bolognano,idro,Run-Of-River,31.0,1912,42.2475,13.9547
+Boazzo,idro,Reservoir,95.0,1959,45.9956,10.523
+Belviso,idro,Reservoir,62.0,1947,46.1529,10.0852
+Terni,gas,CCGT,95.0,2000,42.554,12.6176
+Baschi,idro,Reservoir,86.0,1963,42.6565,12.2359
+Arsie,idro,Reservoir,34.0,1955,45.9809,11.7739
+Andonno,idro,Reservoir,65.0,1965,44.2946,7.4463
+Ampezzo,idro,Reservoir,62.0,1948,46.427,12.7856
+Albi,idro,Reservoir,38.0,1980,39.0425,16.6045
+Agri,idro,Reservoir,41.0,1963,40.2653,16.1577
+Bergkristall Stieber,idro,Run-Of-River,11.0,2007,46.8275,11.1691
+Sistema Alto Flumendosa Bau Muggeris Sa Teula,idro,Reservoir,46.0,1949,39.9622,9.5056
+Meduno,idro,Reservoir,10.0,1970,46.2181,12.7981
+Istrago,idro,Run-Of-River,7.0,1953,46.1105,12.8804
+Farigliano,idro,Run-Of-River,5.0,1942,44.5095,7.9122
+Cogolo,idro,Run-Of-River,98.0,1927,46.3629,10.673
+Ceprano,idro,Run-Of-River,10.0,1929,41.5457,13.5147
+Centrale Rusca,idro,Run-Of-River,6.5,1901,45.5292,9.5338
+Centrale Di Airole,idro,Run-Of-River,8.8,1948,43.8698,7.5492
+Cavilla,idro,Reservoir,24.0,1953,45.9197,11.7309
+Castel Madama,idro,Run-Of-River,8.0,1915,41.9735,12.8685
+Castel Giubileo,idro,Run-Of-River,17.0,1951,41.8947,12.4839
+Braulio,idro,Run-Of-River,18.0,1986,46.4684,10.3721
+Bolgiano,gas,CCGT,62.0,2015,45.4163,9.2833
+St Anton,idro,Reservoir,90.0,1951,46.5146,11.3581
+Santa Luce Wind Farm,eolico,Onshore,23.0,2012,43.4711,10.5641
+Porto Torres Eni Solar Farm,solare,PV,31.0,2020,40.837,8.34
+Francofonte Wind Farm,eolico,Onshore,72.0,2007,37.2415,14.8292
+Fiume Santo Wind Farm,eolico,Onshore,16.0,2018,40.8332,8.2914
+Castelmauro Wind Farm,eolico,Onshore,32.0,2022,41.7961,14.6434
+Casoni Di Romagna Wind Farm,eolico,Onshore,13.0,2009,44.2494,11.4273
+Bonorva Wind Farm,eolico,Onshore,74.0,2011,40.3958,8.8073
+Biolevano,bio,CCGT,20.0,2012,45.2213,8.7053
+Alfonsine Solar Park,solare,PV,55.0,2010,44.5712,11.9884
+Poggi Alti Wind Farm,eolico,Onshore,20.0,2006,42.7353,11.3957
+Piombino Wind Farm,eolico,Onshore,20.0,2019,42.9564,10.5712
+Nurri Wind Farm,eolico,Onshore,22.0,2004,39.7236,9.1851
+Nuova Altanurra Wind Farm,eolico,Onshore,12.0,2002,40.8383,8.2947
+Garessio Wind Farm,eolico,Onshore,12.0,,44.1783,8.0531
+Frigento Wind Farm,eolico,Onshore,14.0,,41.0113,15.0997
+Centrale Formazza Ponte Valtoggia Der Morasco,idro,Reservoir,91.0,1941,46.3802,8.4236
+Rocchetta,idro,Reservoir,3.0,1940,44.3262,9.8479
+Edison Angelo Bertini Paderno,idro,Run-Of-River,11.0,1898,45.6648,9.4833
+Centrale Malga Mare Careser,idro,Reservoir,12.0,1931,46.4147,10.6816
+Centrale Belforte Salto,idro,Reservoir,10.5,1954,43.1454,13.2033
+Barcis,idro,Run-Of-River,25.0,1970,46.1597,12.6594
+Barca Cle,idro,Run-Of-River,8.0,,40.2333,15.2333
+Balsorano,idro,Run-Of-River,15.0,,41.8098,13.5598
+Aventino,idro,Run-Of-River,8.0,,42.004,14.1568
+Ascoli Porta Romana,idro,Run-Of-River,16.0,1970,42.8548,13.5749
+Albano,idro,Run-Of-River,14.0,,46.1316,9.2808
+Alanno,idro,Run-Of-River,22.0,1970,42.2954,13.9711
+Agordo,idro,Run-Of-River,24.0,,46.2856,12.0375
+Acceglio,idro,Run-Of-River,19.0,,44.4746,6.9909
+Centrale Di Bevera,idro,Run-Of-River,5.1,1970,43.8221,7.5793
+Centrale Di Aymavilles,idro,Run-Of-River,8.6,1970,45.7104,7.2538
+Casuzze,idro,Reservoir,18.4,1970,37.9958,13.284
+Castelletto,idro,Run-Of-River,17.0,1970,45.9694,12.3589
+Casteldelf,idro,Reservoir,28.0,1970,44.5896,7.0698
+Caroso Borzonasca,idro,Reservoir,18.0,1970,44.4246,9.3952
+Canterno,idro,Reservoir,11.0,,43.4758,12.6287
+Campliccioli,idro,Reservoir,8.0,1970,46.0604,8.1146
+Calore,idro,Run-Of-River,9.0,,41.1833,14.4667
+Calice,idro,Run-Of-River,23.0,,46.1165,8.2931
+Cairo Montenotte,idro,Reservoir,7.0,1970,44.3938,8.2787
+Caffaro,idro,Run-Of-River,46.0,,45.8208,10.5271
+Boffetto,idro,Run-Of-River,10.0,1970,46.1596,9.935
+Battiggio,idro,Run-Of-River,20.0,,45.984,8.1461
+Bardonetto Pont,idro,Run-Of-River,14.6,,45.4063,7.4878
+Bardonecchia,idro,Reservoir,23.0,1970,45.0783,6.7032
+Coscile,idro,Run-Of-River,10.0,,39.8096,16.1633
+Corfino,idro,Run-Of-River,15.0,1970,44.132,10.411
+Corenno,idro,Run-Of-River,26.0,1970,46.076,9.3046
+Comunanza,idro,Reservoir,16.5,,42.9573,13.4123
+Comunacqua,idro,Run-Of-River,8.0,,41.863,13.2501
+Cividate,idro,Run-Of-River,38.0,,45.9425,10.2775
+Chievo,idro,Run-Of-River,29.0,,45.45,10.9333
+Chatillon,idro,Run-Of-River,29.0,1970,45.7517,7.6175
+Champagne,idro,Run-Of-River,70.0,1970,45.7018,7.2079
+Centrale Uvini Monte Su Rei,idro,Reservoir,14.4,1970,39.5997,9.2571
+Centrale Santu Miali,idro,Reservoir,27.5,1970,39.5366,8.9545
+Centrale Di Rezzalasco,idro,Run-Of-River,10.0,,46.3488,10.3551
+Centrale Di Prestone,idro,Reservoir,23.5,1970,46.3927,9.3534
+Centrale Di Faubourg,idro,Run-Of-River,10.6,1970,45.7169,6.9451
+Centrale Di Casteldoria,idro,Reservoir,5.0,1970,40.8898,8.8939
+Centrale Di Canistro,idro,Reservoir,8.0,,41.9408,13.4029
+Gerosa,idro,Run-Of-River,14.0,1970,42.9573,13.4123
+Gallicano,idro,Run-Of-River,25.0,,44.0573,10.4452
+Furlo,idro,Reservoir,13.0,,43.684,12.6441
+Fucine,idro,Run-Of-River,13.0,,45.2391,7.3754
+Forno Zoldo,idro,Run-Of-River,10.0,1970,46.3456,12.1864
+Fondovalle,idro,Run-Of-River,9.0,,46.3769,8.4257
+Fenestrelle,idro,Run-Of-River,17.0,,45.0359,7.0494
+Fedio,idro,Run-Of-River,10.0,1970,44.3155,7.2987
+Farfa,idro,Run-Of-River,20.0,1970,42.2089,12.7292
+Edison Zappello Up Altoadda,idro,Pumped Storage,12.9,,46.1593,9.9303
+Edison Publino Up Altoadda,idro,Reservoir,2.1,,46.1502,9.8185
+Edison Ganda,idro,Reservoir,60.0,,46.1712,10.0614
+Edison Armisa Up Altoadda,idro,Reservoir,14.6,,46.1764,9.9821
+Dezzo Di Scalve Derivazione Dezzo,idro,Run-Of-River,3.1,1970,45.9831,10.1001
+Darfo,idro,Run-Of-River,9.0,,45.8938,10.1857
+Curon,idro,Run-Of-River,13.0,,46.8083,10.5427
+Malga Ciapela,idro,Reservoir,20.0,1970,46.4339,11.9768
+Maen Perreres,idro,Reservoir,43.0,1970,45.8739,7.6156
+Maen Cignana,idro,Reservoir,22.0,1970,45.8681,7.6147
+Ligonchio Ozola,idro,Run-Of-River,11.0,1970,44.3163,10.3414
+Levane,idro,Run-Of-River,18.0,1970,43.5521,11.5884
+Le Piane,idro,Run-Of-River,10.0,,44.1423,11.1638
+Lazzaro,idro,Run-Of-River,10.0,1970,43.6908,12.8127
+Lappago,idro,Reservoir,29.8,,46.8909,11.8602
+Isola Palanzano,idro,Run-Of-River,12.0,,44.4373,10.1945
+Hone,idro,Run-Of-River,29.0,1970,45.6136,7.7385
+Grosotto Boscaccia,idro,Run-Of-River,15.2,,46.283,10.2598
+Grigno,idro,Run-Of-River,14.0,,46.016,11.6369
+Gressoney,idro,Reservoir,12.0,1970,45.8297,7.8232
+Gravedona,idro,Run-Of-River,12.7,,46.1464,9.3009
+Gordona,idro,Run-Of-River,14.6,,46.2923,9.3653
+Goglio Devero,idro,Run-Of-River,20.0,1970,46.2609,8.3202
+Paisco,idro,Run-Of-River,7.0,,46.031,10.3459
+Ozieri Monte Lerno,idro,Reservoir,5.0,1970,40.586,9.0012
+Orte,idro,Run-Of-River,18.0,,42.5171,12.5231
+Nus,idro,Run-Of-River,48.0,1970,45.7395,7.4459
+Nembia,idro,Run-Of-River,14.0,,46.0766,10.9085
+Nazzano,idro,Run-Of-River,20.0,,42.2311,12.5963
+Muzzone Coghinas,idro,Reservoir,22.0,1970,40.7198,9.101
+Muschioso,idro,Run-Of-River,8.0,,44.2956,10.5702
+Morino,idro,Run-Of-River,11.0,,41.8644,13.457
+Moline,idro,Reservoir,19.0,1970,46.0586,11.7866
+Molare,idro,Reservoir,6.0,,44.6139,8.6063
+Mazzunno,idro,Run-Of-River,16.4,,45.9013,10.1358
+Marlengo,idro,Run-Of-River,38.0,1970,46.6526,11.1455
+Mantelera,idro,Run-Of-River,9.0,,45.9296,10.3087
+Mandela,idro,Run-Of-River,5.0,,42.0255,12.9963
+Mallero,idro,Run-Of-River,16.0,,46.169,9.8691
+Premesa,idro,Run-Of-River,8.0,,46.5666,11.561
+Predazzo,idro,Run-Of-River,26.0,,46.3088,11.5997
+Prati Vizze,idro,Run-Of-River,25.0,,46.85,11.3833
+Poschiavino Le,idro,Run-Of-River,10.0,,46.2039,10.1339
+Pontecorvo,idro,Run-Of-River,18.0,,41.3829,13.6869
+Ponte Marm,idro,Run-Of-River,30.0,,46.3769,8.4257
+Ponte Malon,idro,Run-Of-River,8.0,1970,46.5556,12.4381
+Ponte Annibale,idro,Run-Of-River,8.0,,41.0997,14.2201
+Pietraporzio,idro,Run-Of-River,13.0,,44.3437,7.0353
+Piedimulera,idro,Run-Of-River,7.0,,46.0241,8.259
+Pian Della Rocca,idro,Run-Of-River,23.0,1970,43.9789,10.5457
+Pescara,idro,Run-Of-River,10.0,,42.2137,13.9135
+La Penna,idro,Reservoir,25.0,,43.5014,11.7392
+Pedesina,idro,Run-Of-River,12.0,,46.0819,9.5494
+Paterno Le,idro,Run-Of-River,12.0,,40.2333,15.2333
+Pantano Avio,idro,Reservoir,13.0,1970,46.1782,10.3292
+Spigno Monferrato,idro,Reservoir,12.8,,44.5396,8.3389
+Sperando,idro,Run-Of-River,8.0,1970,44.0277,10.7651
+Sorio Nuova,idro,Run-Of-River,14.0,,45.4421,12.3401
+Silvestro,idro,Run-Of-River,19.0,1970,46.1493,11.7892
+Sendren,idro,Run-Of-River,10.0,1970,45.7751,7.8266
+Saviner,idro,Run-Of-River,13.0,,46.4339,11.9768
+Sarentino,idro,Run-Of-River,20.0,,46.6435,11.3558
+Sanfront,idro,Run-Of-River,14.0,,44.647,7.321
+Salsominore,idro,Run-Of-River,15.0,,44.6439,9.4966
+Salbertrand Chiomonte,idro,Run-Of-River,15.0,1970,45.1217,6.9798
+Sagittario Nuovo,idro,Run-Of-River,20.0,1970,41.9938,13.8039
+Rovesca,idro,Reservoir,43.0,1970,46.0604,8.1146
+Rio Riva,idro,Run-Of-River,18.0,,46.9203,11.9545
+Rio Pusteria,idro,Run-Of-River,21.0,,46.8333,11.6167
+Resio,idro,Run-Of-River,12.0,,45.9257,10.2509
+Quincinetto,idro,Run-Of-River,21.0,1970,45.563,7.8073
+Zevio,idro,Run-Of-River,16.0,,45.3721,11.1293
+Volturno,idro,Run-Of-River,23.0,,41.6258,14.089
+Vobarno,idro,Reservoir,28.0,,45.6401,10.5035
+Verres,idro,Run-Of-River,12.3,1970,45.6666,7.6891
+Venamartello,idro,Run-Of-River,20.0,1970,42.7699,13.4102
+Vaprio Adda,idro,Run-Of-River,20.0,,45.5769,9.5352
+Tusciano,idro,Run-Of-River,9.0,1970,40.6572,15.023
+Triano,idro,Run-Of-River,24.0,1970,42.3609,14.138
+Torrent,idro,Run-Of-River,14.5,1970,45.683,8.7087
+Tornavento,idro,Run-Of-River,7.0,,45.5968,8.7547
+Tirso,idro,Run-Of-River,20.0,,40.0327,8.8967
+Tanagro,idro,Run-Of-River,18.0,,40.5436,15.4489
+Suviana,idro,Reservoir,27.0,1970,44.1705,11.0888
+Suio,idro,Run-Of-River,7.0,,41.2408,13.9328
+Storo,idro,Run-Of-River,19.0,,45.8492,10.5802
+Stanga,idro,Run-Of-River,29.0,1970,46.1111,12.1003
+Zuino,idro,Run-Of-River,23.0,1970,45.7122,7.8828
+Chiotas Entracque,idro,Pumped Storage,1064.0,1970,44.1776,7.4165
+Valburga,idro,Reservoir,47.0,1959,46.5276,10.9546
+Pancrazio,idro,Reservoir,42.0,1957,46.5647,11.0558
+Cotilia Salto,idro,Run-Of-River,48.0,1942,42.3725,12.9686
+Capodiponte Castellano,idro,Run-Of-River,23.0,,42.8159,13.5048
+Campo Moro,idro,Reservoir,37.0,1965,46.3003,9.9343
+Sarmato,gas,CCGT,180.0,1998,45.0522,9.5072
+Tor Di Valle,gas,CCGT,223.0,1997,41.8117,12.4228
+Carlino Solar,solare,PV,13.2,2017,45.7956,13.2034
+San Floro Solar Farm,solare,PV,24.0,,38.847,16.4789
+Borgo San Michele Solar,solare,PV,8.4,2017,41.4561,12.982
+Borgo San Lazzaro Solar,solare,PV,21.7,2013,40.5712,15.1004
+Bellavista It Solar,solare,PV,7.2,2017,41.6227,12.6628
+Banna Solar,solare,PV,13.7,2017,44.9468,7.8723
+Assemini Solar Farm,solare,PV,26.0,2018,39.201,8.993
+Archimede Solar,solare,Csp,4.7,2010,37.133,15.217
+Archimede,gas,CCGT,743.0,2010,37.14,15.2159
+Librandello Solar,solare,PV,12.0,2017,37.01,14.6379
+Lanuvio Solar Farm,solare,PV,23.0,,41.658,12.6601
+Isab Energy Priolo,gas,CCGT,512.0,1998,37.1266,15.2175
+Guiglia Modena Solar Farm,solare,PV,6.2,,44.5385,10.936
+Gamascia Solar,solare,PV,9.7,2010,40.156,18.149
+Fosca Solar,solare,PV,9.9,2017,40.3123,17.9975
+Fiume Santo Solar Farm,solare,PV,28.0,,40.825,8.321
+Fattoria Bancina Solar,solare,PV,14.3,2017,37.2192,13.7202
+Erika Solar,solare,PV,19.4,2017,37.6894,12.7236
+Deliceto Solar,solare,PV,11.9,2017,41.2157,15.4862
+De Stern Solar,solare,PV,15.9,2017,44.8748,10.4112
+Cozzi Battaglia Solar,solare,PV,10.5,2017,37.2877,15.1083
+Contrada Francavilla Solar,solare,PV,8.0,2018,41.2034,14.7671
+Cellino San Marco Solar Farm,solare,PV,43.0,2010,40.5171,17.932
+Catania Solar Farm,solare,PV,30.7,,37.5024,15.0874
+Castellaneta Edpr Wind Farm,eolico,Onshore,16.0,2013,40.6304,16.9347
+Saint Lucia Solar,solare,PV,3.1,2017,39.3713,8.9239
+Rinaldone Solar,solare,PV,54.9,2017,42.4646,12.0966
+Resinma Solar,solare,PV,13.6,2017,36.9123,14.4798
+Pozzilli Isernia Solar Farm,solare,PV,3.0,,41.6495,14.2081
+Porto Empedocle,petrolio,Steam Turbine,45.0,,37.2876,13.5212
+Pietrafitta Solar,solare,PV,14.1,2017,41.451,15.4694
+Panevino Solar,solare,PV,6.5,2017,41.5426,12.7425
+Novi Ligure Alessandria Solar Farm,solare,PV,4.6,,44.835,8.745
+Nardo Lecce Solar Farm,solare,PV,18.8,,40.1522,18.2261
+Monteferrante Wind Farm,eolico,Onshore,25.0,2002,41.9468,14.3885
+Monte Di Eboli Solar Farm,solare,PV,24.0,2011,40.6301,15.027
+Montalto Cassiopea Solar Farm,solare,PV,24.0,,42.6384,12.6743
+Mesagne Solar,solare,PV,18.5,2017,40.4907,17.8468
+Mesagne Ita Solar,solare,PV,5.0,2011,40.5423,17.9046
+Mesagne Greenhouses Solar,solare,PV,9.4,2011,40.599,17.791
+Macchiareddu,bio,,22.8,2020,39.2236,8.9851
+Vaglio Basilicata Solar,solare,PV,12.0,2017,40.6454,15.952
+Troia Solar Farm,solare,PV,103.0,2020,41.3598,15.3712
+Torrevaldaliga Sud,gas,CCGT,1140.0,2004,42.1241,11.7624
+Termini Imerese,gas,Steam Turbine,1080.0,2004,37.968,13.7508
+Suvereto Livorno Solar Farm,solare,PV,6.1,,42.7902,10.3403
+Sisen Solar,solare,PV,10.6,2017,41.5604,15.6922
+Sesto San Giovanni,gas,CCGT,111.0,1994,45.5417,9.2539
+Serre Uta Solar,solare,PV,8.4,2017,39.2847,8.9016
+Serenissima Solar Farm,solare,PV,48.0,2011,44.945,11.656
+Sant Alberto Solar Farm,solare,PV,52.0,,44.5099,12.1634
+Portoscuso,batterie,,175.2,1973,39.21,8.4
+Scandale,gas,CCGT,814.0,2010,39.1022,17.0325
+Montalto Alessandro Volta,gas,CCGT,3446.0,1992,42.3572,11.5373
+Servola,gas,CCGT,230.0,2000,45.6195,13.783
+San Severo Enplus,gas,CCGT,421.0,2011,41.6262,15.4226
+Rosignano,gas,CCGT,536.0,1997,43.3813,10.4485
+Novel,gas,CCGT,100.0,2004,45.457,8.6496
+Melfi Chp,gas,CCGT,74.0,1997,41.0762,15.6839
+Ferrera Erbognone Refinery,gas,CCGT,1006.0,2004,45.0996,8.8663
+Ferrara,gas,CCGT,762.0,2004,44.8641,11.5944
+Enipower Mantova,gas,CCGT,780.0,2005,45.1503,10.8349
+Cassino,gas,CCGT,106.0,1997,41.4764,13.7532
+Actv,gas,Steam Turbine,50.0,2004,45.297,8.41
+Duino Mill,gas,CCGT,120.0,2009,45.793,13.583
+Rossano,gas,Steam Turbine,224.0,1995,39.6218,16.6084
+Nera Montoro,idro,Reservoir,28.0,1916,42.4984,12.4813
+Montalto Di Castro Plenitude Solar Farm,solare,PV,37.0,,42.3406,11.6195
+Ottana,batterie,,201.3,,40.23,9.04
+Acate Ragusa Solar Farm,solare,PV,10.1,,36.922,14.7214
+Accadia Wind Farm,eolico,Onshore,10.8,2002,41.1729,15.3061
+Acerra,petrolio,,68.0,2008,40.9744,14.3766
+Acerra Waste To Energy,bio,,107.5,2009,40.9791,14.3828
+Acquaspruzza Wind Farm,eolico,Onshore,38.0,2008,41.5873,14.41
+Agrigento Solar Farm,solare,PV,67.9,,37.3123,13.5747
+Agrigento Wind Farm,eolico,Onshore,67.0,2007,37.3123,13.5746
+Aidone Solar Farm,solare,PV,30.0,2023,37.4335,14.5292
+Albareto Wind Farm,eolico,Onshore,20.0,2019,44.4466,9.7
+Alberona Fortore Wind Farm,eolico,Onshore,26.0,2008,41.4734,15.2176
+Alberona Ivpc Wind Farm,eolico,Onshore,33.0,1999,41.3922,15.1168
+Alcamo Wind Farm,eolico,Onshore,32.0,2011,38.0059,13.0557
+Alcamo Wind Farm,eolico,Onshore,14.0,,37.5739,13.0085
+Alcantara Wind Farm,eolico,Onshore,68.0,,42.6384,12.6743
+Alessandria Solar Farm,solare,PV,100.2,,44.835,8.745
+Alia Sclafani Bagn Wind Farm,eolico,Onshore,26.0,,37.7673,13.7399
+Alife Caserta Solar Farm,solare,PV,72.0,,41.2035,14.1169
+Altamura Bari Solar Farm,solare,PV,21.3,,41.1258,16.862
+Alto Garda,gas,CCGT,55.0,2008,45.8869,10.8533
+Altomonte Cosenza Solar Farm,solare,PV,15.1,,39.5967,16.3331
+Alzo Solar Farm,solare,PV,37.7,,42.43,11.944
+Amaroni Wind Farm,eolico,Onshore,22.0,2012,38.781,16.4332
+Anagni Frosinone Solar Farm,solare,PV,57.9,,41.6286,13.5759
+Andali Wind Farm,eolico,Onshore,36.0,2019,39.0134,16.7684
+Andretta Bisaccia Wind Farm,eolico,Onshore,70.0,2005,40.9407,15.3274
+Andromeda Solar Farm,solare,PV,51.0,2009,42.3997,11.5746
+Andromeda Wind Farm,eolico,Onshore,26.0,,41.8165,15.0161
+Anemos Wind Farm,eolico,Onshore,50.0,,37.6506,14.6659
+Anglona Wind Farm,eolico,Onshore,30.0,,40.7838,8.7437
+Anzi Wind Farm,eolico,Onshore,16.0,,40.5166,15.9246
+Apecchio Wind Farm,eolico,Onshore,10.0,2016,43.5586,12.421
+Apricena Wind Farm,eolico,Onshore,12.0,2024,41.782,15.418
+Aprilia Latina Solar Farm,solare,PV,39.8,,41.4595,13.0126
+Aquilonia Ivpc Wind Farm,eolico,Onshore,12.0,2024,40.9871,15.4742
+Arcevia Ancona Solar Farm,solare,PV,1.0,,43.4801,13.2188
+Ardea Roma Solar Farm,solare,PV,2.9,,41.8933,12.4829
+Ariano Irpino Wind Farm,eolico,Onshore,94.0,2012,41.1499,15.0908
+Ariano Nel Polesine Rovigo Solar Farm,solare,PV,2.0,,44.9772,12.2742
+Arkema Marghera,gas,Steam Turbine,6.0,2013,45.4502,12.2259
+Ascoli Satriano Foggia Solar Farm,solare,PV,4.9,,41.5028,15.4529
+Ascoli Satriano Wind Farm,eolico,Onshore,74.6,2010,41.2018,15.5572
+Assisi Perugia Solar Farm,solare,PV,1.5,,43.107,12.403
+Atessa Fiat Sevel,gas,Steam Turbine,34.0,2008,42.1474,14.4592
+Augusta Refinery,gas,CCGT,44.0,,37.2204,15.1778
+Augusta Siracusa Solar Farm,solare,PV,23.4,,37.0646,15.2907
+Avezzano Burgo,gas,CCGT,88.0,1999,41.9956,13.4386
+Avigliano Wind Farm,eolico,Onshore,15.0,,40.7551,15.7176
+Bagaladi Wind Farm,eolico,Onshore,28.0,2013,38.0332,15.7511
+Bagnaria Arsa Udine Solar Farm,solare,PV,5.0,,46.0635,13.2358
+Bagnore Geothermal,geotermico,Steam Turbine,59.0,1998,42.8416,11.5588
+Banzi Edpr Wind Farm,eolico,Onshore,30.0,,40.8997,16.0152
+Banzi Inergia Wind Farm,eolico,Onshore,22.0,2018,40.8833,16.0686
+Banzi Tre Titoli Wind Farm,eolico,Onshore,16.0,2021,40.8616,16.0138
+Barilla,gas,CCGT,15.0,2008,44.824,10.376
+Barletta Wind Farm,eolico,Onshore,10.0,2008,41.3215,16.2869
+Baselice Enel Wind Farm,eolico,Onshore,36.0,,41.3933,14.9722
+Baselice Ivpc Wind Farm,eolico,Onshore,27.0,,41.3784,14.897
+Baselice Wind Farm,eolico,Onshore,44.0,2011,40.8423,14.2563
+Basilicata Wind Farm,eolico,Onshore,49.0,2015,41.0435,15.6832
+Bastia Perugia Solar Farm,solare,PV,29.2,,43.107,12.403
+Battipaglia Salerno Solar Farm,solare,PV,11.2,,40.4194,15.3108
+Bellante Teramo Solar Farm,solare,PV,9.9,,42.6581,13.6979
+Bellavello Wind Farm,eolico,Onshore,68.0,2019,41.0456,15.7908
+Bellpower Solar,solare,PV,18.5,2017,40.3608,17.8218
+Bene Vagienna Cuneo Solar Farm,solare,PV,4.6,,44.4581,7.5581
+Benevento Solar Farm,solare,PV,9.3,,41.2476,14.7057
+Biccari Forotre Wind Farm,eolico,Onshore,44.0,2009,41.3968,15.2222
+Biomass Crotone,bio,,27.0,2001,39.1102,17.0978
+Biomasse Italia,bio,,46.0,2003,39.263,17.0517
+Biopower Sardegna,petrolio,,37.0,2009,40.2394,9.0197
+Bisaccia Cubico Wind Farm,eolico,Onshore,76.0,2012,40.9949,15.3212
+Bisaccia Ivpc Wind Farm,eolico,Onshore,20.0,2000,41.0121,15.3748
+Bitti Nuoro Solar Farm,solare,PV,5.0,,40.264,9.1272
+Bologna,bio,,22.0,1973,44.5232,11.4306
+Bonassisi Solar,solare,PV,13.9,2017,41.3869,15.7771
+Borgo Sabotino Solar,solare,PV,14.2,2018,41.439,12.8418
+Borgo Trento,gas,CCGT,31.5,1994,45.4485,10.9807
+Borgo Virgilio Mantova Solar Farm,solare,PV,2.2,,45.1693,10.6708
+Bortigiadas Wind Farm,eolico,Onshore,18.0,,40.8923,9.0429
+Bosco Le Piane Wind Farm,eolico,Onshore,39.0,2018,40.6844,15.9181
+Bovino Wind Farm,eolico,Onshore,10.0,2012,41.2499,15.3412
+Bozzolo Mantova Solar Farm,solare,PV,1.0,,45.1693,10.6708
+Bra Cuneo Solar Farm,solare,PV,2.6,,44.4581,7.5581
+Brescello Reggio Nell Emilia Solar Farm,solare,PV,7.8,,44.6087,10.5948
+Brescia Waste To Energy,bio,,85.0,1998,45.5115,10.2099
+Briatico Vibo Valentia Solar Farm,solare,PV,9.8,,38.6267,16.0987
+Brienza Wind Farm,eolico,Onshore,18.0,,40.4846,15.5897
+Brindisi Solar Farm,solare,PV,70.7,,40.6359,17.6884
+Budduso Ala Dei Sardi Wind Farm,eolico,Onshore,138.0,2011,40.6121,9.2222
+Budrio Bologna Solar Farm,solare,PV,1.7,,44.4939,11.3426
+Buseto Palizzolo Wind Farm,eolico,Onshore,22.0,2016,38.0237,12.684
+Busto Arsizio Varese Solar Farm,solare,PV,2.1,,45.8397,8.7541
+Caccamo Wind Farm,eolico,Onshore,14.0,2010,37.9254,13.6588
+Calabria San Floro Wind Farm,eolico,Onshore,15.0,2009,38.848,16.479
+Calabria Wind Farm,eolico,Onshore,13.0,2008,38.9281,16.4931
+Calangianus Sassari Solar Farm,solare,PV,2.1,,40.7233,8.561
+Calderara Di Reno Bologna Solar Farm,solare,PV,4.3,,44.4939,11.3426
+Callari Wind Farm,eolico,Onshore,36.0,2009,37.1868,14.7834
+Caltanissetta Solar Farm,solare,PV,18.9,,37.4899,14.0632
+Caltavuturo Wind Farm,eolico,Onshore,47.6,2006,37.7962,13.9296
+Calusia,idro,Reservoir,51.0,1932,39.1846,16.8335
+Calvello Wind Farm,eolico,Onshore,41.0,2007,40.476,15.8486
+Campagna Wind Farm,eolico,Onshore,20.0,2012,40.6614,15.1294
+Campania Baywa Wind Farm,eolico,Onshore,48.0,2019,41.2105,14.6351
+Campania Baywa Wind Farm,eolico,Onshore,92.5,2015,41.0608,15.4728
+Campi Bisenzio Firenze Solar Farm,solare,PV,5.6,,43.7699,11.2556
+Campidano Alerion Wind Farm,eolico,Onshore,70.0,2008,39.4833,8.8994
+Campidano Edf Wind Farm,eolico,Onshore,70.0,2008,39.5341,8.6002
+Campli Teramo Solar Farm,solare,PV,26.0,,42.6581,13.6979
+Campomaggiore Wind Farm,eolico,Onshore,10.0,2007,40.5734,16.0735
+Camposcala Solar Farm,solare,PV,55.0,2025,42.4211,12.1005
+Canaro Rovigo Solar Farm,solare,PV,60.6,,44.9772,12.2742
+Cancellara Wind Farm,eolico,Onshore,40.0,2015,40.7136,15.8929
+Candela Wind Farm,eolico,Onshore,39.0,2009,41.1379,15.5147
+Cappella Cantone Cremona Solar Farm,solare,PV,1.3,,45.2209,10.037
+Capriati Volturno Caserta Solar Farm,solare,PV,1.6,,41.2035,14.1169
+Caraffa Di Catanzaro Solar Farm,solare,PV,1.9,,38.83,16.4316
+Carapelle Wind Farm,eolico,Onshore,13.0,2012,41.2036,15.3834
+Carboli Geothermal,geotermico,Steam Turbine,40.0,1998,43.2322,10.884
+Carlentini Wind Farm,eolico,Onshore,48.0,,37.2165,15.0186
+Carlentini Wind Farm,eolico,Onshore,14.0,2008,37.1805,14.9642
+Carlino Solar,solare,PV,37.2,2017,45.7874,13.1478
+Carluva Wind Farm,eolico,Onshore,46.0,2005,40.0325,18.1837
+Carpi Modena Solar Farm,solare,PV,11.7,,44.5385,10.936
+Carpinaccio Wind Farm,eolico,Onshore,14.0,2012,44.1601,11.3814
+Carpinone Wind Farm,eolico,Onshore,24.0,2010,41.6017,14.3821
+Casalbore Wind Farm,eolico,Onshore,43.8,2023,41.2628,14.9985
+Casalpusterlengo Lodi Solar Farm,solare,PV,14.2,,45.2613,9.4917
+Casciana Terme Lari Pisa Solar Farm,solare,PV,2.0,,43.7159,10.4019
+Casella Genova Solar Farm,solare,PV,1.8,,44.4073,8.9339
+Caserma Solar Farm,solare,PV,22.0,2012,40.928,16.958
+Cassano Adda Milano Solar Farm,solare,PV,1.0,,45.4642,9.1896
+Cassano Allo Ionio Cosenza Solar Farm,solare,PV,37.9,,39.5967,16.3331
+Cassano Spinola,gas,Steam Turbine,50.0,2003,44.7605,8.8553
+Cassino Chp,gas,CCGT,,,41.4902,13.8335
+Castel Di Lucio Wind Farm,eolico,Onshore,23.0,2010,37.8801,14.2965
+Castel Maggiore Bologna Solar Farm,solare,PV,1.7,,44.4939,11.3426
+Castelfidardo Ancona Solar Farm,solare,PV,42.1,,43.4801,13.2188
+Castelgrande Wind Farm,eolico,Onshore,30.0,2019,40.7821,15.4983
+Castellaneta Bkw Wind Farm,eolico,Onshore,56.0,2013,40.6304,16.9347
+Castellanza Chp,gas,CCGT,73.6,2023,45.6049,8.8926
+Castelmassa,gas,CCGT,54.0,1994,45.0213,11.3116
+Castelnuovo Della Daunia Wind Farm,eolico,Onshore,12.0,2009,41.5687,15.1451
+Castelnuovo Di Conza Wind Farm,eolico,Onshore,20.0,2007,40.8238,15.3272
+Castelnuovo Rangone Modena Solar Farm,solare,PV,2.1,,44.5385,10.936
+Castelvetere Wind Farm,eolico,Onshore,13.2,,41.4378,14.9401
+Castiglione Delle Stiviere Mantova Solar Farm,solare,PV,8.8,,45.1693,10.6708
+Castiglione Messer Marino Ampliamento Wind Farm,eolico,Onshore,56.0,2004,41.876,14.4265
+Castignano Ascoli Piceno Solar Farm,solare,PV,3.0,,42.8834,13.5396
+Castronuovo Di Sicilia Palermo Solar Farm,solare,PV,3.9,,38.1112,13.3524
+Catania Solar Farm,solare,PV,21.7,,37.5024,15.0874
+Cattolica Eraclea Wind Farm,eolico,Onshore,40.0,2011,37.5507,14.1421
+Cavarzere Venezia Solar Farm,solare,PV,2.7,,45.4372,12.3346
+Cavriglia Arezzo Solar Farm,solare,PV,32.7,,43.5172,11.7639
+Celano Solar Farm,solare,PV,20.0,2015,42.054,13.509
+Cepagatti Pescara Solar Farm,solare,PV,27.7,,42.3103,13.9576
+Cerignola Alerion Wind Farm,eolico,Onshore,11.0,2022,41.2648,15.8997
+Cervere Cuneo Solar Farm,solare,PV,1.5,,44.4581,7.5581
+Ceva Cuneo Solar Farm,solare,PV,2.3,,44.4581,7.5581
+Chiappaporazzito Solar,solare,PV,2.6,2024,37.0164,14.5071
+Chiusdino Geothermal,geotermico,Steam Turbine,17.0,2011,43.1553,11.0863
+Cigliano Vercelli Solar Farm,solare,PV,18.6,,45.5554,8.3463
+Ciorlano Wind Farm,eolico,Onshore,20.0,2008,41.4502,14.1583
+Circello Wind Farm,eolico,Onshore,27.0,2017,41.3575,14.8091
+Ciro Wind Farm,eolico,Onshore,26.0,2017,39.3817,17.0614
+Cisano Bergamasco Bergamo Solar Farm,solare,PV,1.2,,45.7567,9.7542
+Cividate Camuno Brescia Solar Farm,solare,PV,3.3,,45.7796,10.4259
+Cocullo Wind Farm,eolico,Onshore,31.0,,42.0363,13.7971
+Codroipo Solar Farm,solare,PV,23.5,2025,45.9673,12.9526
+Colle Sannita Wind Farm,eolico,Onshore,29.0,,41.3518,14.9773
+Cologno Monzese,gas,CCGT,50.0,1998,45.5336,9.2631
+Conselice Factory,petrolio,,51.0,2008,44.5351,11.8608
+Contrada Coniglia Wind Farm,eolico,Onshore,18.0,,37.8885,12.5749
+Contrada Corvo Cozzo Miturro Wind Farm,eolico,Onshore,38.0,,37.7601,13.8997
+Conza Wind Farm,eolico,Onshore,34.0,,40.8745,15.3112
+Cornia Geothermal,geotermico,Steam Turbine,17.0,1994,43.1674,10.8053
+Costa Grande Wind Farm,eolico,Onshore,15.0,,41.0804,15.3788
+Cotignola Ravenna Solar Farm,solare,PV,19.2,,44.3641,12.059
+Cozzo Vallefondi Wind Farm,eolico,Onshore,10.0,,37.8102,13.7952
+Crevola Toce,idro,Reservoir,30.0,1925,46.1594,8.3074
+Crotone Solar Farm,solare,PV,3.3,,39.1874,16.8783
+Csp Bilancia Sicily Ms Lfr Solar,solare,CSP,4.0,,37.8429,13.5206
+Csp Sicily Partanna Ms Lfr Solar,solare,CSP,4.3,2021,37.702,12.863
+Csp Solinpar Sicily Stromboli Ms Lfr Solar,solare,CSP,4.0,,37.917,12.589
+Cucchinadorza,idro,Reservoir,42.0,1961,40.1272,9.1413
+Cuneo Solar Farm,solare,PV,43.2,,44.4581,7.5581
+Cutro Wind Farm,eolico,Onshore,46.0,2012,38.9998,17.0035
+Deliceto Aren Wind Farm,eolico,Onshore,26.0,2016,41.0001,15.0002
+Deliceto Fortore Wind Farm,eolico,Onshore,23.0,2012,41.223,15.3858
+Deliceto Rwe Wind Farm,eolico,Onshore,23.0,2012,41.1532,15.3288
+Discaria Malagrotta,bio,,46.0,2008,41.8579,12.3523
+Duccotto Solar,solare,PV,14.2,2017,37.907,13.3148
+Eboli Salerno Solar Farm,solare,PV,53.8,,40.4194,15.3108
+Ecoenergia Campania Wind Farm,eolico,Onshore,15.0,,41.0512,15.4239
+Elimi Wind Farm,eolico,Onshore,38.0,2022,37.7832,12.7163
+Energia Alternativa Wind Farm,eolico,Onshore,24.0,2012,40.1207,9.013
+Energia Verde Wind Farm,eolico,Onshore,21.0,2007,39.3424,9.3593
+Enersol Solar Farm Italy,solare,PV,48.0,2011,41.9186,12.4733
+Ennese Wind Farm,eolico,Onshore,70.0,2008,37.4524,14.7115
+Erchie Wind Farm,eolico,Onshore,30.0,2012,40.4358,17.6974
+Faeto Erg Wind Farm,eolico,Onshore,24.0,,41.3201,15.1472
+Faeto San Vito Ciuccia Wind Farm,eolico,Onshore,14.0,2002,41.3246,15.18
+Faeto Tozzi Wind Farm,eolico,Onshore,14.0,2009,41.3066,15.1584
+Falconara,petrolio,Steam Turbine,100.0,2001,43.6411,13.3796
+Farinello Geothermal,geotermico,Steam Turbine,60.0,1995,43.2388,10.9047
+Fattoria Narbone Solar,solare,PV,15.4,2023,37.2356,13.7423
+Fenix Solar Farm,solare,PV,305.0,,37.5731,14.8015
+Fermo Solar Farm,solare,PV,18.7,,43.0923,13.6388
+Ferrara Solar Farm,solare,PV,42.8,,44.7668,11.8279
+Ferrero Cogeneration,gas,CCGT,50.0,2006,44.703,8.027
+Fiscaglia Ferrara Solar Farm,solare,PV,9.2,,44.7668,11.8279
+Fiumicio Airport,gas,CCGT,24.6,2013,41.7995,12.2625
+Fiurme Santo Wind Farm,eolico,Onshore,30.0,2023,40.8312,8.3781
+Florinas Wind Farm,eolico,Onshore,20.0,2004,40.6422,8.6638
+Foggia Fg Solar Farm,solare,PV,39.0,,41.4753,15.6137
+Foggia Solar Farm,solare,PV,89.4,,41.5028,15.4529
+Foiano Val Fortore Erg Spa Wind Farm,eolico,Onshore,18.0,,41.3673,14.9791
+Foiano Val Fortore Wind Farm,eolico,Onshore,15.0,,41.3584,15.0579
+Fondi Latina Solar Farm,solare,PV,2.5,,41.4595,13.0126
+Forenza Ivpc Wind Farm,eolico,Onshore,39.0,2001,40.8564,15.8651
+Forli Cesena Solar Farm,solare,PV,6.2,,44.0227,12.0141
+Fossa Del Lupo Wind Farm,eolico,Onshore,98.0,2011,38.7487,16.4848
+Franciosa Wind Farm,eolico,Onshore,90.0,2007,41.1035,15.4618
+Fulgatore Wind Farm,eolico,Onshore,44.0,2023,38.017,12.5404
+Furci Chieti Solar Farm,solare,PV,2.0,,42.1027,14.4159
+Gambettola Solar,solare,PV,12.5,2017,44.1047,12.3635
+Ganda Teglio,idro,Reservoir,60.0,1955,46.1405,10.1237
+Gela Biorefinery,petrolio,Steam Turbine,210.0,1962,37.0546,14.2769
+Gela Caltanissetta Solar Farm,solare,PV,15.4,,37.4899,14.0632
+Genova Sampierdarena,gas,Steam Turbine,30.0,1990,44.4287,8.8847
+Genzano Di Lucania Wind Farm,eolico,Onshore,16.0,,40.8491,16.0325
+Giarratana Wind Farm,eolico,Onshore,46.0,2009,37.1018,14.7941
+Giave Sassari Solar Farm,solare,PV,21.9,,40.7233,8.561
+Ginestra Degli Schiavoni Wind Farm,eolico,Onshore,58.0,2012,41.2831,15.0566
+Ginosa Taranto Solar Farm,solare,PV,107.3,,40.5488,17.0806
+Giugliano Coser Solar Farm,solare,PV,21.4,2013,40.937,14.068
+Giuliano Di Roma Frosinone Solar Farm,solare,PV,2.5,,41.6286,13.5759
+Giunchetto Wind Farm,eolico,Onshore,30.0,2010,37.7016,14.3824
+Goglio Agaro,idro,Run-Of-River,26.0,,46.2952,8.2675
+Gorizia Chp,gas,CCGT,70.0,2023,45.9402,13.6197
+Gravina Di Puglia Wind Farm,eolico,Onshore,72.0,2013,40.8197,16.4228
+Greci Erg Wind Farm,eolico,Onshore,38.8,2023,41.2546,15.1702
+Greci Ivpc Wind Farm,eolico,Onshore,11.0,2008,41.2762,15.1901
+Green Vicari Wind Farm,eolico,Onshore,38.0,2008,37.8201,13.5685
+Grosseto Solar Farm,solare,PV,9.4,,42.7751,11.2878
+Grottole Wind Farm,eolico,Onshore,54.0,,40.6011,16.3815
+Guanzate Como Solar Farm,solare,PV,1.1,,45.9395,9.1494
+Guardionara Wind Farm,eolico,Onshore,25.0,,39.5371,9.1982
+Hera Casalegno,gas,CCGT,86.0,2009,44.37,11.7013
+Iardino Wind Farm,eolico,Onshore,14.0,2005,41.0713,14.4641
+Imola Bologna Solar Farm,solare,PV,16.9,,44.4939,11.3426
+Isili Sud Sardegna Solar Farm,solare,PV,66.1,,40.7801,8.5258
+Isola Di Capo Rizzuto Wind Farm,eolico,Onshore,136.0,2009,38.9516,17.065
+Isso Bergamo Solar Farm,solare,PV,11.0,,45.7567,9.7542
+Italy Solar Farm,solare,PV,43.6,,42.1943,12.0504
+Italy Solar Farm,solare,PV,93.1,,37.6948,14.2667
+La Francesca Solar Farm,solare,PV,24.0,,41.1291,14.7796
+La Spezia,gas,CCGT,682.0,2000,44.1122,9.8842
+La Sugarella Solar Farm,solare,PV,24.0,2011,42.3918,11.7167
+Lacedonia Alerion Wind Farm,eolico,Onshore,57.0,2008,41.0492,15.423
+Lacedonia Erg Wind Farm,eolico,Onshore,52.0,,41.0492,15.4009
+Lago Arancio Wind Farm,eolico,Onshore,44.0,,42.6384,12.6743
+Lagoni Rossi Geothermal,geotermico,Steam Turbine,20.0,1981,43.1664,10.785
+Laives Leifers Bolzano Solar Farm,solare,PV,14.2,,46.656,11.2302
+Lamacarvotta Taranto Wind Farm,eolico,Onshore,32.0,2012,40.6737,16.822
+Lamezia Terme Catanzaro Solar Farm,solare,PV,36.7,,38.83,16.4316
+Lana,idro,Reservoir,132.0,1953,46.6127,11.1452
+Lanciano Chieti Solar Farm,solare,PV,29.3,,42.1027,14.4159
+Landolina Solar,solare,PV,9.7,2022,36.776,14.689
+Laterza Cva Wind Farm,eolico,Onshore,22.0,2012,40.6844,16.7467
+Laterza Edpr Wind Farm,eolico,Onshore,14.0,2013,40.6295,16.7997
+Latina Solar Farm,solare,PV,73.4,,41.4595,13.0126
+Lazio Phenix Solar Farm,solare,PV,24.0,2011,41.9186,12.4733
+Lazio Wind Farm,eolico,Onshore,10.0,2018,42.4338,11.8023
+Le Prata Geothermal,geotermico,Steam Turbine,20.0,1996,43.217,10.9057
+Lecce Solar Farm,solare,PV,52.1,,40.1522,18.2261
+Lecce Wind Farm,eolico,Onshore,36.0,2007,40.416,18.1559
+Lequile Lecce Solar Farm,solare,PV,4.9,,40.1522,18.2261
+Lercara Friddi Wind Farm,eolico,Onshore,84.0,,37.6844,13.7479
+Licodia Wind Farm,eolico,Onshore,22.0,2010,37.1498,14.6853
+Littigheddu Wind Farm,eolico,Onshore,64.0,2005,40.8511,8.78
+Longano Wind Farm,eolico,Onshore,10.0,2007,41.5071,14.2283
+Lucca Solar Farm,solare,PV,6.6,,44.0178,10.4544
+Lucito Wind Farm,eolico,Onshore,34.0,2008,41.7421,14.6738
+Macomer Nuoro Solar Farm,solare,PV,28.7,,40.264,9.1272
+Magisano,idro,Reservoir,35.0,1980,39.0096,16.6201
+Maida Ampliamento Wind Farm,eolico,Onshore,56.0,2011,38.8793,16.4311
+Maida Cortale Wind Farm,eolico,Onshore,56.0,2011,38.8406,16.4084
+Malalbergo Solar,solare,PV,15.0,2017,43.1833,12.0055
+Malpensa,gas,CCGT,80.0,2008,45.6283,8.7135
+Malvezzi Solar Farm,solare,PV,17.0,2023,44.7662,11.5022
+Malvizzo Solar,solare,PV,8.5,2024,37.2609,13.6996
+Mandrione Solar Farm,solare,PV,35.0,,41.9079,16.0826
+Manfredonia Wind Farm,eolico,Onshore,17.0,2012,41.2755,15.4701
+Manzano Udine Solar Farm,solare,PV,38.0,,46.0635,13.2358
+Marco Severino Wind Farm,eolico,Onshore,44.0,2007,39.6466,16.3394
+Marsica At Wind Farm,eolico,Onshore,56.0,2009,42.0745,13.6288
+Maschito Wind Farm,eolico,Onshore,16.0,2001,40.9107,15.8313
+Massazza Biella Solar Farm,solare,PV,13.5,,45.567,8.0869
+Matera Asja Wind Farm,eolico,Onshore,18.0,,40.7214,16.5312
+Matera Renvico Wind Farm,eolico,Onshore,30.0,2015,40.7225,16.5391
+Matera Solar Farm,solare,PV,12.4,,40.4476,16.4736
+Mazara Del Vallo Solar Farm,solare,PV,66.0,,37.684,12.558
+Mazara Del Vallo Wind Farm,eolico,Onshore,60.0,2018,37.6536,12.5934
+Medio Campiadano Wind Farm,eolico,Onshore,31.0,2018,39.4582,8.7352
+Melfi Fiat Sata,gas,Steam Turbine,32.0,2008,41.0759,15.7141
+Melfi Wind Farm,eolico,Onshore,44.0,2015,41.0005,16.0006
+Melicucco Reggio Di Calabria Solar Farm,solare,PV,5.9,,38.1035,15.6398
+Melilli Siracusa Solar Farm,solare,PV,28.2,,37.0646,15.2907
+Melissa Pesf Wind Farm,eolico,Onshore,26.0,2010,39.3093,17.0812
+Melissa Strongoli Wind Farm,eolico,Onshore,50.0,2010,39.2707,17.0537
+Mercure,bio,,41.0,1965,39.9811,16.0226
+Messina Randazzo Wind Farm,eolico,Onshore,48.0,,42.6384,12.6743
+Mezzocorona,idro,Reservoir,63.0,1929,46.2195,11.1055
+Milano Solar Farm,solare,PV,18.3,,45.4642,9.1896
+Mineo Militello Vizzini Wind Park,eolico,Onshore,101.0,2024,37.2436,14.7555
+Minerva Fri El Wind Farm,eolico,Onshore,23.0,,37.8801,14.2965
+Minervino Murge Barletta Andria Trani Solar Farm,solare,PV,12.0,,41.1802,16.1466
+Minervino Murge Falck Wind Farm,eolico,Onshore,70.0,2008,41.0864,16.0679
+Minervino Wind Farm,eolico,Onshore,32.0,2009,40.0885,18.4263
+Mirafiori,gas,CCGT,146.0,1990,45.0267,7.6308
+Misiliscemi Solar,solare,PV,9.7,2011,37.917,12.577
+Modena,bio,,18.6,2009,44.6761,10.9442
+Molinara Wind Farm,eolico,Onshore,25.0,,41.3174,14.9258
+Monacilioni Wind Farm,eolico,Onshore,15.0,,41.5805,14.8721
+Mondonuovo Wind Farm,eolico,Onshore,54.0,2025,40.5394,17.8419
+Monfalcone,gas,CCGT,860.0,2026,45.7979,13.5455
+Monfalcone Gorizia Solar Farm,solare,PV,1.5,,45.9441,13.6252
+Monreale Palermo Solar Farm,solare,PV,51.6,,38.1112,13.3524
+Monrupino Trieste Solar Farm,solare,PV,9.6,,45.6497,13.7773
+Monta Cuneo Solar Farm,solare,PV,2.5,,44.4581,7.5581
+Montaguto Wind Farm,eolico,Onshore,52.0,2001,41.2556,15.2678
+Montalto Di Castro,gas,CCGT,1090.0,1997,42.3572,11.5373
+Montalto Di Castro Viterbo Solar Farm,solare,PV,102.0,,42.4937,11.9451
+Montarone Wind Farm,eolico,Onshore,11.0,,41.7872,14.3034
+Monte Argento,idro,Run-Of-River,64.0,1950,42.5521,12.6709
+Monte Durra Wind Farm,eolico,Onshore,46.0,2007,37.3123,13.5746
+Monte Grighine Wind Farm,eolico,Onshore,99.0,2009,39.9041,8.5844
+Monte Malvizzo Wind Farm,eolico,Onshore,16.0,2007,37.2734,13.7138
+Monte Mattina Wind Farm,eolico,Onshore,25.0,2022,40.9702,15.4375
+Monte Zimmara Wind Farm,eolico,Onshore,27.0,,37.7516,14.2723
+Montecute Wind Farm,eolico,Onshore,42.0,2006,40.5775,15.9204
+Montefalcone Ivpc Wind Farm,eolico,Onshore,26.0,1998,41.326,15.0091
+Montefiascone Solar Farm,solare,PV,38.0,,42.5457,12.0186
+Montelabbate Pesaro Urbino Solar Farm,solare,PV,15.5,,43.6941,12.7013
+Monteleone Di Puglia Wind Farm,eolico,Onshore,17.0,1996,41.1336,15.2658
+Montenero Di Bisaccia Campobasso Solar Farm,solare,PV,35.8,,41.7173,14.8262
+Monteverde Avellino Wind Farm,eolico,Onshore,38.0,2018,41.0244,15.4781
+Monteverdi Geothermal,geotermico,Steam Turbine,17.0,1997,43.197,10.7653
+Monticelli Wind Farm,eolico,Onshore,12.0,2007,41.3724,15.0961
+Montopoli In Val Arno Pisa Solar Farm,solare,PV,12.7,,43.7159,10.4019
+Monza Della Brianza Solar Farm,solare,PV,1.4,,45.6395,9.2789
+Morcone Pontelandolfo Wind Farm,eolico,Onshore,52.0,2019,41.2931,14.6893
+Morcone Wind Farm,eolico,Onshore,57.0,2019,41.3215,14.6237
+Motta Montecorvino Erg Wind Farm,eolico,Onshore,11.0,2001,41.5064,15.1151
+Motta Montecorvino Wind Farm,eolico,Onshore,11.0,2001,41.9419,16.0128
+Mucone,idro,Run-Of-River,57.0,1955,39.4762,16.2908
+Narbolia Oristano Solar Farm,solare,PV,60.5,,40.0266,8.6796
+Nebrodi Wind Farm,eolico,Onshore,64.0,2011,37.9859,14.9483
+Nepi Viterbo Solar Farm,solare,PV,18.0,,42.4937,11.9451
+Nera Montoro,gas,CCGT,9.0,1994,42.4942,12.4724
+Nogarole Rocca Verona Solar Farm,solare,PV,5.7,,45.4385,10.9924
+Nola Cis Solar Farm,solare,PV,25.0,,40.9622,14.4885
+Nola Napoli Solar Farm,solare,PV,30.2,,40.8359,14.2488
+Nuce Sud,gas,CCGT,99.0,2005,37.1245,15.2091
+Nulvi Wind Farm,eolico,Onshore,16.0,2005,40.766,8.7446
+Nuoro Fer Solar,solare,PV,5.1,2022,39.815,9.635
+Nuova Castelnuovo Geothermal,geotermico,Steam Turbine,15.0,,43.2167,10.9059
+Nuova Gabbro Geothermal,geotermico,Steam Turbine,19.0,2002,43.2612,10.8853
+Nuova Lago Geothermal,geotermico,Steam Turbine,11.0,2002,43.1561,10.8147
+Nuova Molinetto Geothermal,geotermico,Steam Turbine,18.0,2002,43.2114,10.859
+Nuova Monterotondo Geothermal,geotermico,Steam Turbine,10.0,2002,43.152,10.8496
+Nuova Radicondoli Geothermal,geotermico,Steam Turbine,40.0,2002,43.1935,11.0446
+Nuova San Martino Geothermal,geotermico,Steam Turbine,40.0,2005,43.1452,10.8325
+Nuova Sasso Geothermal,geotermico,Steam Turbine,40.0,1996,43.1751,10.8543
+Nuova Serrazzano Geothermal,geotermico,Steam Turbine,60.0,2002,43.204,10.8003
+Oppido Lucano Wind Farm,eolico,Onshore,41.0,2017,40.7618,15.9867
+Ordona Alerion Wind Farm,eolico,Onshore,60.0,2009,41.3244,15.6113
+Orichella,idro,Reservoir,151.0,1929,39.1922,16.7254
+Orta Nova Alerion Wind Farm,eolico,Onshore,51.0,2022,41.4426,15.7339
+Orta Nova Inergia Wind Farm,eolico,Onshore,55.0,2012,41.2986,15.6642
+Ospitale Di Cadore,bio,,20.9,2011,46.3259,12.323
+Ottana Solar,solare,PV,25.0,,40.241,9.001
+Ottobiano Pavia Solar Farm,solare,PV,33.5,,45.0369,9.1378
+Ozieri Sassari Solar Farm,solare,PV,30.0,,40.7233,8.561
+Pace Del Mela Messina Solar Farm,solare,PV,4.9,,38.1938,15.5542
+Padova Solar Farm,solare,PV,31.4,,45.4077,11.8735
+Paese Treviso Solar Farm,solare,PV,15.9,,45.8067,12.2063
+Palazzo San Gervasio Wind Farm,eolico,Onshore,34.0,2014,40.9241,15.9393
+Palazzolo Dello Stella Udine Solar Farm,solare,PV,6.6,,46.0635,13.2358
+Palo Del Colle Solar Farm,solare,PV,19.0,2021,41.0572,16.7041
+Panni Wind Farm,eolico,Onshore,20.0,,41.2142,15.2853
+Paraviso,idro,Reservoir,35.0,1950,45.8263,10.1284
+Parma Solar Farm,solare,PV,54.1,,44.8014,10.3281
+Partanna Enel Wind Farm,eolico,Onshore,14.0,2021,37.6461,12.7614
+Partanna Wkn Wind Farm,eolico,Onshore,14.0,2019,37.6926,12.8396
+Partinico Monreale Wind Farm,eolico,Onshore,42.0,2023,37.9529,13.0594
+Paterno Solar Farm,solare,PV,38.0,2026,37.5582,14.8918
+Pescina Wind Farm,eolico,Onshore,28.0,2010,42.0266,13.6536
+Pescopennataro Isernia Solar Farm,solare,PV,8.5,,41.6495,14.2081
+Petralia Sottana Wind Farm,eolico,Onshore,22.0,2012,37.6082,13.9724
+Piacenza Solar Farm,solare,PV,20.5,,44.8476,9.6665
+Piancastagnaio Geothermal,geotermico,Steam Turbine,60.0,1990,42.833,11.7004
+Piano Del Cornale Wind Farm,eolico,Onshore,20.0,,40.6647,15.1071
+Piansano Viterbo Solar Farm,solare,PV,2.0,,42.4937,11.9451
+Piansano Wind Farm,eolico,Onshore,42.0,2012,42.512,11.8469
+Pietrafitta Wind Farm,eolico,Onshore,31.0,2005,42.0329,13.7747
+Pietragalla Wind Farm,eolico,Onshore,20.0,,40.7731,15.8398
+Pietramontecorvino Icq Wind Farm,eolico,Onshore,48.0,,41.529,15.2105
+Pietramontecorvino Plt Wind Farm,eolico,Onshore,17.0,2005,41.4623,15.5496
+Piombino Chp,gas,CCGT,58.0,2022,42.9256,10.5213
+Piombino Elettra Staiton,gas,CCGT,240.0,2001,42.9415,10.5448
+Piozzo Cuneo Solar Farm,solare,PV,1.8,,44.4581,7.5581
+Ploaghe Wind Farm,eolico,Onshore,27.0,2005,40.6652,8.7455
+Poggio Caiano Prato Solar Farm,solare,PV,5.3,,43.9357,11.0942
+Poggio Imperiale Wind Farm,eolico,Onshore,30.0,2009,41.8372,15.0959
+Poirino Torino Solar Farm,solare,PV,7.4,,45.0678,7.6825
+Polo Energie Rinnovabili Di Russi,bio,,30.0,2018,44.3854,12.0232
+Ponte Albanito Wind Farm,eolico,Onshore,23.0,2014,41.3578,15.5077
+Ponte Gardena,idro,Run-Of-River,55.0,1938,46.6043,11.5319
+Ponte Rotto Wind Farm,eolico,Onshore,26.0,,41.3296,15.5938
+Pontevico Brescia Solar Farm,solare,PV,47.9,,45.7796,10.4259
+Pontinia Solar Farm,solare,PV,70.0,2023,41.4635,12.901
+Portella Pero Wind Farm,eolico,Onshore,27.0,2018,37.7349,14.0342
+Porto Empedocle,gas,Steam Turbine,80.0,2015,37.2876,13.5212
+Porto Marghera Refinery,petrolio,CCGT,114.0,1985,45.4618,12.2686
+Porto Torres Refinery,petrolio,Steam Turbine,140.0,1970,40.8324,8.3465
+Portoscuso Wind Farm,eolico,Onshore,90.0,2011,39.1988,8.4385
+Potenza Pietragalla Wind Farm,eolico,Onshore,18.0,2012,40.7239,15.835
+Pozzolo Formigaro Alessandria Solar Farm,solare,PV,13.1,,44.835,8.745
+Premadio,idro,Run-Of-River,245.0,1956,46.4858,10.3516
+Presenzano Edison,gas,CCGT,765.0,2023,41.3766,14.0764
+Priolo Melili,gas,CCGT,480.0,2010,37.1795,15.1963
+Puglia Wind Farm,eolico,Onshore,20.0,2022,41.7397,15.2611
+Putignano Solar,solare,PV,8.6,2017,40.8692,17.015
+Quiliano Savona Solar Farm,solare,PV,3.1,,44.2334,8.2526
+Rancia Geothermal,geotermico,Steam Turbine,54.0,1986,43.2116,11.0378
+Reggio Emilia New Energy Pole,gas,CCGT,63.0,2004,44.7017,10.5682
+Rende Csp Solar,solare,CSP,1.0,2014,39.374,16.246
+Ricigliano Fri El Wind Farm,eolico,Onshore,48.0,2012,40.6706,15.4654
+Rieti Solar Farm,solare,PV,2.6,,42.4147,12.8859
+Rignano Garganico Wind Farm,eolico,Onshore,38.0,2012,41.6759,15.5884
+Rimini Solar Farm,solare,PV,12.9,,43.9471,12.6308
+Ripabottoni Wind Farm,eolico,Onshore,74.0,2005,41.707,14.8252
+Ripacandida Wind Farm,eolico,Onshore,41.0,2010,40.8683,15.7424
+Riparbella Wind Farm,eolico,Onshore,20.0,2012,43.3996,10.6203
+Riva Presso Chieri Torino Solar Farm,solare,PV,4.9,,45.0678,7.6825
+Rocca Rossa Alpiq Wind Farm,eolico,Onshore,84.0,2011,37.7467,13.5984
+Rocca Rossa Moncada Wind Farm,eolico,Onshore,58.0,2008,37.6904,13.7501
+Roccapalumba Wind Farm,eolico,Onshore,47.0,2024,37.8052,13.6367
+Roccaspinalveti Wind Farm,eolico,Onshore,14.0,2001,41.9395,14.4724
+Roma Solar Farm,solare,PV,107.8,,41.8933,12.4829
+Rosa Vicenza Solar Farm,solare,PV,11.8,,45.6349,11.4064
+Roseto Valforte Ivpc Wind Farm,eolico,Onshore,18.0,2000,41.6374,15.9287
+Roseto Wind Farm,eolico,Onshore,18.0,,41.3745,15.1223
+Rosignano Marittimo Livorno Solar Farm,solare,PV,14.8,,42.7902,10.3403
+Rosone Eugio,idro,Reservoir,82.0,1959,45.4333,7.4174
+Rotello Wind Farm,eolico,Onshore,42.0,,41.3067,15.1841
+Rovereto Trento Solar Farm,solare,PV,3.7,,46.103,11.1297
+Salara Rovigo Solar Farm,solare,PV,7.1,,44.9772,12.2742
+Sale Alessandria Solar Farm,solare,PV,1.7,,44.835,8.745
+San Basilio Wind Farm,eolico,Onshore,25.0,2010,39.548,9.2344
+San Benedetto Dei Marsi Aquila Solar Farm,solare,PV,47.5,,42.1369,13.6103
+San Canio Wind Farm,eolico,Onshore,24.0,,40.3944,16.1446
+San Chirico Wind Farm,eolico,Onshore,40.0,2005,41.3218,15.1296
+San Demetrio Wind Farm,eolico,Onshore,21.0,2021,39.5699,16.3615
+San Fiorano Lodi Solar Farm,solare,PV,6.0,,45.2613,9.4917
+San Giorgio La Molara Ivpc Wind Farm,eolico,Onshore,20.0,1998,41.3133,14.962
+San Giorgio La Molara Polero Wind Farm,eolico,Onshore,89.0,2011,41.2756,14.949
+San Giorgio Wind Farm,eolico,Onshore,28.2,2023,44.3709,8.4178
+San Giovanni Al Natisone Udine Solar Farm,solare,PV,10.2,,46.0635,13.2358
+San Giovanni In Galdo Wind Farm,eolico,Onshore,14.0,2009,41.6106,14.7508
+San Giovanni Wind Farm,eolico,Onshore,20.0,2014,40.5112,16.3723
+San Giusto Wind Farm,eolico,Onshore,26.0,2012,41.5083,15.3376
+San Gregorio Magno Wind Farm,eolico,Onshore,39.0,2009,40.6764,15.3923
+San Marco Dei Cavoti Wind Farm,eolico,Onshore,15.0,,41.346,14.8762
+San Marco In Lamis Wind Farm,eolico,Onshore,44.0,2011,41.7131,15.6398
+San Martino In Pensilis Renvico Wind Farm,eolico,Onshore,12.0,2010,41.848,15.0265
+San Nicola La Strada Caserta Solar Farm,solare,PV,1.6,,41.2035,14.1169
+San Nicola Wind Farm,eolico,Onshore,15.0,,40.096,18.0534
+San Pietro Avellana Wind Farm,eolico,Onshore,10.0,,42.0767,13.6633
+San Pietro Mosezzo Novara Solar Farm,solare,PV,10.0,,45.5843,8.546
+San Severo Wind Farm,eolico,Onshore,54.0,2024,41.6926,15.5108
+San Sostene Wind Farm,eolico,Onshore,80.0,2009,38.6481,16.4757
+Sannazzaro Refinery,gas,CCGT,260.0,2006,45.1015,8.8777
+Sannicandro Di Bari Wind Farm,eolico,Onshore,15.0,2024,41.0002,16.7989
+Sant Agata Di Puglia Biomass,bio,,25.2,2017,41.1832,15.461
+Sant Agata Di Puglia Edf Wind Farm,eolico,Onshore,144.0,2007,41.1506,15.3809
+Sant Agata Di Puglia Ivpc Wind Farm,eolico,Onshore,47.0,1997,41.1294,15.3204
+Sant Agata Wind Farm,eolico,Onshore,50.0,2008,41.0999,15.3416
+Sant Agata Wind Farm,eolico,Onshore,26.0,,41.1785,15.4076
+Sant Alessandro Wind Farm,eolico,Onshore,70.0,2022,40.5086,16.1318
+Sant Andrea Di Conza Avellino Solar Farm,solare,PV,11.7,,40.9965,15.1406
+Sant Angelo,idro,Reservoir,58.0,1958,42.113,14.3515
+Sant Angelo Muxaro Agrigento Solar Farm,solare,PV,6.5,,37.3123,13.5747
+Santa Cristina Bissone Pavia Solar Farm,solare,PV,4.4,,45.0369,9.1378
+Santa Croce Camerina Ragusa Solar Farm,solare,PV,49.0,,36.922,14.7214
+Santa Maria In Piana Solar,solare,PV,2.2,2017,43.296,13.2677
+Santa Ninfa Trapani Solar Farm,solare,PV,10.6,,38.0174,12.516
+Santa Ninfa Trapani Wind Farm,eolico,Onshore,24.0,2007,37.7769,12.9144
+Santomenna Wind Farm,eolico,Onshore,20.0,,40.812,15.3632
+Sardinia Solar Farm,solare,PV,54.0,2020,40.7185,9.0991
+Sarno Salerno Solar Farm,solare,PV,3.7,,40.4194,15.3108
+Satriano Di Lucania Potenza Solar Farm,solare,PV,7.7,,40.5183,15.821
+Savignano Irpino Wind Farm,eolico,Onshore,76.0,2011,41.2015,15.2174
+Schiavi Abruzzo Ir Wind Farm,eolico,Onshore,13.0,2019,41.8363,14.4848
+Sedico Belluno Solar Farm,solare,PV,2.3,,46.2805,12.0789
+Selinus Wind Farm,eolico,Onshore,25.0,2022,37.5834,12.8253
+Selva Geothermal,geotermico,Steam Turbine,19.0,1999,43.1805,10.8839
+Serra Carpaneto Wind Farm,eolico,Onshore,39.0,2016,41.0721,15.7153
+Serra Chiapponi Wind Farm,eolico,Onshore,10.0,,41.4977,14.3198
+Serra Del Vento Wind Farm,eolico,Onshore,28.0,2021,37.682,14.1454
+Serra Marrocco Wind Farm,eolico,Onshore,47.0,,37.8366,14.2971
+Serra Pelata Wind Farm,eolico,Onshore,92.0,2007,38.8282,16.3835
+Serracapriola Wind Farm,eolico,Onshore,42.0,2008,41.8674,15.2311
+Serro Lo Monaco Edp Wind Farm,eolico,Onshore,45.0,,40.6818,16.8442
+Sesta Geothermal,geotermico,Steam Turbine,18.0,2002,43.2305,10.9469
+Sestu Cagliari Solar Farm,solare,PV,3.6,,39.2172,9.1133
+Settimo Torinese Torino Solar Farm,solare,PV,1.2,,45.0678,7.6825
+Siamanna Wind Farm,eolico,Onshore,30.0,,39.9205,8.761
+Sicignano Degli Alburni Wind Farm,eolico,Onshore,29.0,,40.5605,15.3044
+Silla,bio,,59.0,2001,45.5044,9.071
+Simeri Crichi Wind Farm,eolico,Onshore,22.0,2017,38.9536,16.6367
+Sindia Solar Farm,solare,PV,42.0,,40.3019,8.6692
+Sonnedix Cagliari Solar Farm,solare,PV,69.5,,39.2371,8.9645
+Sonnedix Nuoro Solar Farm,solare,PV,48.3,,40.2461,8.9706
+Sora,gas,CCGT,42.0,2008,41.7,13.5837
+Spilimbergo Pordenone Solar Farm,solare,PV,29.5,,45.9563,12.6597
+Spinadesco Cremona Solar Farm,solare,PV,21.6,,45.2209,10.037
+Stornara Wind Farm,eolico,Onshore,30.0,2012,41.2824,15.7818
+Stornarella Wind Farm,eolico,Onshore,20.0,2018,41.264,15.6912
+Su Scioffu Solar Farm,solare,PV,20.0,2012,39.4129,8.968
+Sulmona Chp,gas,CCGT,42.0,2023,42.0475,13.9268
+Surbo Lecce Solar Farm,solare,PV,2.9,,40.1522,18.2261
+Surbo Wind Farm,eolico,Onshore,12.0,2012,40.4311,18.1357
+Taranto Chp,gas,Steam Turbine,1044.0,1975,40.4638,17.2465
+Taranto Offshore Wind Farm,eolico,Offshore,30.0,2022,40.485,17.137
+Taranto Refinery,gas,CCGT,48.5,,40.4993,17.1971
+Tarifa Lecce Wind Farm,eolico,Onshore,22.0,2016,40.2529,18.2301
+Tarquinia Baywa Solar Farm,solare,PV,53.0,2024,42.2573,11.7682
+Tarquinia Enel Solar Farm,solare,PV,170.0,,42.2612,11.774
+Tenaris Dalmine,gas,CCGT,122.0,2007,45.6392,9.6048
+Termica Colleferro,gas,CCGT,44.0,2012,41.7353,12.9707
+Terni Solar Farm,solare,PV,15.3,,42.654,12.4397
+Toggia,idro,Reservoir,30.0,1933,46.4368,8.4318
+Tolmezzo,gas,Steam Turbine,20.0,2022,46.407,12.9386
+Torino Nord,gas,CCGT,395.0,2011,45.1038,7.6131
+Torrazza Piemonte Torino Solar Farm,solare,PV,38.1,,45.0678,7.6825
+Torre Antonacci Solar Farm,solare,PV,86.0,2020,41.59,15.547
+Torre Di Ruggiero Wind Farm,eolico,Onshore,10.0,2015,38.6525,16.3735
+Trapani Canadian Solar Farm,solare,PV,51.0,2024,37.8368,12.6939
+Trapani Salemi Wind Farm,eolico,Onshore,66.0,,37.822,12.7798
+Travale Geothermal,geotermico,Steam Turbine,60.0,2002,43.1708,11.039
+Treia Macerata Solar Farm,solare,PV,73.6,,43.153,13.1509
+Trezzo Sull Adda,bio,,19.0,2016,45.5911,9.5098
+Tricarico Wind Farm,eolico,Onshore,54.0,2017,40.6809,16.2355
+Trino Solar,solare,PV,87.5,2024,45.0607,7.9235
+Troina Enna Solar Farm,solare,PV,25.2,,37.5668,14.2808
+Tula Wind Farm,eolico,Onshore,84.0,2003,40.7682,8.9637
+Turin Gerbido Waste To Energy,bio,,65.0,2013,45.037,7.5868
+Tursi Colobraro Wind Farm,eolico,Onshore,60.0,2017,40.2459,16.4597
+Tuscania Solar Farm,solare,PV,191.0,2024,42.4257,11.8709
+Ulassai Wind Farm,eolico,Onshore,126.0,2005,39.7201,9.4944
+Urgnano Bergamo Solar Farm,solare,PV,2.6,,45.7567,9.7542
+Ururi Wind Farm,eolico,Onshore,26.0,2011,41.8008,15.0163
+Uta Cagliari Solar Farm,solare,PV,9.3,,39.2172,9.1133
+Vaglio Ampliamento Wind Farm,eolico,Onshore,35.0,2019,40.6998,15.8925
+Valbasento,petrolio,Steam Turbine,280.0,1972,40.4245,16.5573
+Valbasento,gas,CCGT,44.0,1999,40.4245,16.5573
+Vallata Wind Farm,eolico,Onshore,48.0,2011,41.0345,15.2535
+Vallesaccarda Wind Farm,eolico,Onshore,22.0,2006,41.0949,15.2574
+Vannino,idro,Reservoir,31.0,1941,46.3803,8.4241
+Venezia Solar Farm,solare,PV,6.3,,45.4372,12.3346
+Vento Di Vino Wind Farm,eolico,Onshore,24.0,2011,37.7701,12.6013
+Vento Di Zeri Wind Farm,eolico,Onshore,10.0,2013,44.3689,9.7874
+Verderio Lecco Solar Farm,solare,PV,2.6,,45.9006,9.412
+Verona Solar Farm,solare,PV,19.0,,45.4385,10.9924
+Verrone Biella Solar Farm,solare,PV,10.0,,45.567,8.0869
+Viddalba Wind Farm,eolico,Onshore,23.0,2002,40.9215,8.9854
+Villa Castelli Wind Farm,eolico,Onshore,20.0,2012,40.5832,17.5004
+Villa Santa Maria,idro,Reservoir,60.0,1952,42.0154,14.3535
+Villacidro Wind Farm,eolico,Onshore,31.0,2019,39.873,8.4412
+Vizzini Erg Wind Farm,eolico,Onshore,26.0,2005,37.1611,14.756
+Vizzini Rwe Wind Farm,eolico,Onshore,24.0,2006,37.1636,14.8181
+Volturino Bkw Wind Farm,eolico,Onshore,25.0,2011,41.5287,15.1624
+Volturino Wind Farm,eolico,Onshore,13.0,2002,41.4657,15.1262
+Vrg Wind Farm,eolico,Onshore,48.0,2008,37.6889,12.6269
+Vrg Wind Farm,eolico,Onshore,80.0,2010,38.8502,16.3848
+Vrg Wind Farm,eolico,Onshore,42.0,2011,37.3009,14.6687
+Vrg Wind Farm,eolico,Onshore,152.0,2008,42.6384,12.6743
+Vrg Wind Farm,eolico,Onshore,22.0,2009,37.9125,13.4634
+Wind Sud Wind Farm,eolico,Onshore,34.0,,37.3123,13.5746
+Alessandria Bess,batterie,,42.4,,44.91,8.61
+Altomonte Solar Plus,batterie,Li,0.6,,39.7,16.13
+Assemini,batterie,,41.0,,39.29,9.0
+Assemini Solar Farm,batterie,,15.0,,40.83,8.4
+Carpi,batterie,,29.8,,44.85,10.9
+Carpinone,batterie,Li,1.0,,41.59,14.32
+Edison Es Calabria,batterie,Li,2.5,,39.07,16.35
+Edison Simeri Crichi Gas,batterie,Li,18.0,,38.96,16.64
+Enel Isernia Smart Grid,batterie,Li,0.7,,41.65,14.21
+Enel Primary Substation,batterie,Li,2.0,,43.6,13.33
+Enel Puglia Ess,batterie,Li,2.0,,40.98,16.62
+Engie Leini Ccgt,batterie,Li,7.2,,45.16,7.75
+Engie Salemi Bess,batterie,,12.5,,38.02,12.52
+Fiumicino Airport Solar Farm,batterie,Li,2.5,,41.8,12.26
+Foggia,batterie,Li,2.0,,41.46,15.54
+Fusina,batterie,,18.6,,45.42,12.26
+Grid Eu Demo,batterie,Li,1.0,,44.14,12.25
+It Fast Reserve Fca Italy,batterie,,24.0,,45.03,7.64
+It Fast Reserve Iren Energia,batterie,,7.0,,45.26,7.83
+It Fast Reserve Metka Egn,batterie,,26.0,,40.73,8.56
+It Fast Reserve Ze Energy,batterie,,10.0,,45.86,13.5
+Ja Solar Plus,batterie,,2.6,,37.47,14.14
+La Casella,batterie,,85.4,,45.05,9.71
+La Spezia,batterie,,22.4,,44.11,9.87
+Milan Bess,batterie,,0.4,,42.6384,12.6743
+Mytilineos Brindisi Bess,batterie,Li,25.0,,40.63,17.94
+Pian Di Giorgio,batterie,Li,39.5,,42.49,12.1
+Pietragalla Wind Plus,batterie,Li,2.0,,40.75,15.88
+Porto Corsini,batterie,,33.5,,44.48,12.27
+Porto Tolle Oil,batterie,,49.9,,44.95,12.33
+Prophet,batterie,Li,0.1,,40.36,18.18
+Renantis Vado Ligure,batterie,,8.0,,44.27,8.44
+Rome Bess,batterie,,0.1,,42.02,12.5
+Santa Barbara,batterie,,18.6,,39.18,16.08
+Scampitella,batterie,NaS,10.8,,41.09,15.3
+Sulcis,batterie,,126.7,,39.2,8.4
+Tavazzano,batterie,,52.2,,45.33,9.43
+Terna Flumeri Sanc,batterie,NaS,12.0,,41.07,15.12
+Terna Ginestra Sanc,batterie,NaS,12.0,,41.31,15.06
+Terna Lab Ciminna,batterie,Li,6.1,,37.9,13.56
+Terna Lab Codrongianos,batterie,Li,7.8,,40.66,8.68
+Torrevaldaliga Nord,batterie,,30.0,,42.13,11.76
+Trinasolar Isbu,batterie,,5.0,,40.35,17.73
+Trino,batterie,,233.7,,45.25,8.19
+Tuscany Wind,batterie,Li,0.0,,42.6384,12.6743
+Udine Sud,batterie,,201.3,,46.39,13.03
+Ventotene Siestore,batterie,Li,0.5,,40.8,13.43
+Vicari,batterie,Li,12.5,,37.82,13.57
+Angelo,idro,Reservoir,43.0,,42.55,12.6833
+Barcis,idro,Reservoir,25.0,,46.1891,12.5968
+Bilancino Poweracqua,idro,Reservoir,2.0,,43.974,11.2894
+Canate Lago Brugneto,idro,Reservoir,9.0,,44.5365,9.205
+Capodiponte Colombara,idro,Reservoir,,,42.8104,13.5031
+Centrale Albini Valgoglio Aviasco,idro,Reservoir,,,45.9666,9.9274
+Centrale Crot Usseglio Dietro Torre,idro,Reservoir,,,45.2311,7.2034
+Centrale Di Bard,idro,Run-Of-River,4.1,,45.6044,7.7464
+Centrale Di Premadio Giacomo,idro,Reservoir,254.5,,46.4863,10.3493
+Centrale Dietro La Torre Lago Della Rossa,idro,Pumped Storage,4.3,,45.2609,7.1641
+Centrale Fontana Bianca,idro,Reservoir,10.2,,46.4843,10.8279
+Centrale Isoverde,idro,Reservoir,,,44.5499,8.8229
+Centrale Lavagnina,idro,Reservoir,,,44.606,8.7543
+Centrale Lavezze Lago Badana,idro,Reservoir,8.0,,44.5497,8.8197
+Centrale Maso Corona Speccheri,idro,Reservoir,9.0,,45.7654,11.1352
+Centrale Salarno Dosazzo,idro,Reservoir,4.5,,46.111,10.4717
+Centrale Scandarella,idro,Reservoir,2.5,,42.6415,13.2703
+Centrale Tidone Diga Di Molato,idro,Reservoir,2.0,,44.9073,9.288
+Centrale Valcimarra Fiastra Caccamo,idro,Reservoir,20.0,,43.0585,13.1815
+Centrale Valcimarra Polverina Caccamo,idro,Reservoir,18.0,,43.0892,13.11
+Centrale Villa Maria Lago Barrea,idro,Reservoir,100.0,,41.9579,14.3492
+Chievolis,idro,Reservoir,20.0,,46.3111,12.7892
+Conributo Armisa In Venina Asta Lomb Altoadda,idro,Reservoir,,,46.165,9.9476
+Conributo Publino In Venina Zapello Vedello Asta Lomb Altoadda,idro,Reservoir,,,46.1502,9.8185
+Contributo Aggiuntivo Campliccioli Laghi Cingino Camposecco In Centrale Rovesca,idro,Reservoir,,,46.0604,8.1146
+Contributo Aggiuntivo Marche,idro,Reservoir,,,42.9937,13.5212
+Contributo Asta Aosta Perreres In Maen Perreres,idro,Reservoir,,,45.8718,7.6068
+Contributo Asta Marche,idro,Reservoir,,,42.8548,13.5749
+Contributo Asta Velino Lazio,idro,Reservoir,,,42.5528,12.6986
+Contributo Asta Vomano Abruzzo Provvidenza,idro,Reservoir,,,42.553,13.556
+Contributo Carona In Bordogna Asta Lomb Brembo,idro,Reservoir,,,46.0214,9.7828
+Contributo Centrale Valsoera Telessio In Centrale Rosone,idro,Reservoir,,,45.4353,7.4185
+Contributo Degli Impianti Entracque Chiotas Rovina Nella Centrale Di Adonno,idro,Reservoir,,,44.3146,7.4824
+Contributo Di Bacino Casteldelfino In Centrale Sampeyre,idro,Reservoir,,,44.5796,7.1845
+Contributo Lago Alpe Gera Cen Campo Moro In Asta Lomb Sondrio,idro,Reservoir,,,46.2691,9.8746
+Contributo Lago Caraser Malga Mare In Cogolo Asta Trent Valsole,idro,Reservoir,,,46.4147,10.6816
+Contributo Lago Della Rossa Centrale Crot,idro,Reservoir,,,45.2609,7.1641
+Contributo Lago Fontana Bianca Cen Valburga In Val Ultimo,idro,Reservoir,,,46.5478,11.0071
+Contributo Lago Quaria Cen Pracomune In Val Ultimo,idro,Reservoir,,,46.4843,10.8279
+Contributo Pantano Avio In Edolo Asta Lomb Val Camonica Edolo,idro,Reservoir,,,46.1782,10.3292
+Contributo Piem Valtoggia Morasco In Formazza,idro,Reservoir,,,46.3769,8.4257
+Contributo Rigoso In Asta Emil Enza In Rimagna Isola Palanzano Selvanizza,idro,Reservoir,3.6,,44.3841,10.1315
+Contributo Rimagna In Asta Emil Enza In Isola Palanzano Selavnizza,idro,Reservoir,,,44.4414,10.2274
+Contributo Tosc Teglia,idro,Reservoir,,,44.3752,9.8789
+Contributo Valina In Chievolis Asta Friu,idro,Reservoir,,,46.2948,12.7112
+Contributo Valpellin In Signayes,idro,Reservoir,,,45.7374,7.3166
+Galleto Nera Tevere,idro,Run-Of-River,461.0,,42.5641,12.6405
+Gardona,idro,Run-Of-River,75.0,,46.5971,11.5309
+Giacomo,idro,Reservoir,10.0,,44.3155,7.2987
+Isolato Madesimo,idro,Reservoir,16.2,,46.4432,9.335
+Lana Up Lana,idro,Reservoir,132.0,,46.6074,11.1613
+Leonardo,idro,Run-Of-River,18.0,,46.1203,13.5356
+Maen Marmore,idro,Run-Of-River,22.0,,45.8686,7.6173
+Palazzolo Sull Oglio,idro,Run-Of-River,4.1,,45.6017,9.8856
+Penna,idro,Run-Of-River,25.0,,43.4176,11.7233
+Piedimonte Matese,idro,Reservoir,34.0,,41.3573,14.3698
+Pizzone,idro,Reservoir,19.0,,41.6725,14.0364
+Ponte Giulio Ravedis,idro,Reservoir,16.3,,46.1356,12.679
+Pozzolago,idro,Reservoir,8.0,,46.1512,11.2792
+Rigoso,idro,Reservoir,2.5,,44.3684,10.1349
+Rosone Bardonetto,idro,Run-Of-River,18.0,,45.4229,7.5962
+San Giovanni Bianco,idro,Run-Of-River,4.0,,45.8828,9.6531
+San Lorenzo Rosone,idro,Reservoir,4.3,,45.4333,7.4174
+Stramentizzo San Floriano,idro,Reservoir,71.3,,46.2905,11.2454
+Taloro Deg Salto Benzone,idro,Reservoir,32.7,,40.1271,9.1406
+Telessio Eugio Rosone,idro,Reservoir,82.4,,45.4333,7.4174
+Valina Ca Zul,idro,Reservoir,8.0,,46.2948,12.7112
+Villa Rinaldi,idro,Run-Of-River,10.0,,46.0347,12.6792
+Vizzola,idro,Run-Of-River,31.0,,45.6317,8.6865

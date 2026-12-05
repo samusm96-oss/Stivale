@@ -7,7 +7,8 @@ e di dieci anni prima, e produce site/data/popolazione.csv con, per comune:
   eta       età media
   vecchiaia indice di vecchiaia (65+ ogni 100 under 15)
   u15, o65  quota di under 15 e di over 65 (%)
-  var10     variazione dei residenti in 10 anni (%), se il codice comune è lo stesso
+  var       variazione dei residenti (%) dall'anno più vecchio disponibile fino a 10 anni prima,
+            se il codice comune è lo stesso
 
 Uso: python3 scripts/istat.py            (oppure: python3 scripts/istat.py esplora)
 """
@@ -77,10 +78,13 @@ def main():
             print(f"{y}: {e}")
     if not cur or len(cur) < 7000:
         sys.exit("dati ISTAT non disponibili")
-    try:
-        old = leggi(scarica(anno - 10))
-    except Exception as e:
-        print(f"{anno - 10}: {e}"); old = {}
+    old, anno_old = {}, None
+    for y in range(anno - 10, anno - 4):  # l'archivio POSAS online parte da qualche anno fa: prendo il più vecchio
+        try:
+            old, anno_old = leggi(scarica(y)), y
+            break
+        except Exception as e:
+            print(f"{y}: {e}")
     rows = []
     for c, v in sorted(cur.items()):
         p = sum(v)
@@ -92,11 +96,11 @@ def main():
         rows.append([c, p, f"{eta:.1f}", f"{o65 / u15 * 100:.0f}" if u15 else "", f"{u15 / p * 100:.1f}", f"{o65 / p * 100:.1f}",
                      f"{(p / po - 1) * 100:.1f}" if po else ""])
     with open(OUT / "popolazione.csv", "w", newline="") as fh:
-        w = csv.writer(fh); w.writerow(["c", "pop", "eta", "vecchiaia", "u15", "o65", "var10"]); w.writerows(rows)
+        w = csv.writer(fh); w.writerow(["c", "pop", "eta", "vecchiaia", "u15", "o65", "var"]); w.writerows(rows)
     meta_p = OUT / "meta.json"
     meta = json.loads(meta_p.read_text()) if meta_p.exists() else {}
     tot = sum(r[1] for r in rows)
-    meta["popolazione"] = {"al": f"{anno}-01-01", "confronto": f"{anno - 10}-01-01" if old else None, "comuni": len(rows), "residenti": tot}
+    meta["popolazione"] = {"al": f"{anno}-01-01", "confronto": f"{anno_old}-01-01" if old else None, "comuni": len(rows), "residenti": tot}
     meta_p.write_text(json.dumps(meta, ensure_ascii=False, indent=1) + "\n")
     print("popolazione:", meta["popolazione"])
 

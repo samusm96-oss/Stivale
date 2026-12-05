@@ -3,6 +3,8 @@
 
 - carburanti: anagrafica impianti e prezzi alle 8 del MIMIT (pubblicati ogni mattina)
 - terremoti:  eventi M >= 2 degli ultimi 30 giorni dal servizio FDSN dell'INGV
+- rinnovabili: impianti e potenza per comune dall'Atlaimpianti del GSE (scaricato solo
+  quando il GSE aggiorna il livello)
 
 Solo libreria standard: gira su GitHub Actions senza installare nulla.
 Se una fonte non risponde o restituisce un file sospetto, il file precedente resta
@@ -149,9 +151,58 @@ def terremoti(meta: dict) -> None:
     print(f"terremoti: {len(rows)} eventi")
 
 
+# ---------------------------------------------------------------- rinnovabili (GSE Atlaimpianti)
+GSE = "https://services2.arcgis.com/pROHh69WvVijk4nR/ArcGIS/rest/services/Atlaimpianti_pulito/FeatureServer/0"
+RIN_FIELDS = [("sol", "Solare_Num", "Solare_Pot"), ("eol", "Eolico_Num", "Eolico_Pot"), ("idro", "Idroel_Num", "Idroel_Pot"),
+              ("geo", "Geotermoel", "Geotermo_1"), ("ter", "Termoel_Nu", "Termoel_Po"), ("alt", "Altro_Num", "Altro_Pot"),
+              ("tot", "Totale_Num", "Totale_Pot")]
+
+
+def rinnovabili(meta: dict) -> None:
+    try:
+        info = json.loads(get(GSE + "?f=json", timeout=60))
+        edit = datetime.fromtimestamp(info["editingInfo"]["lastEditDate"] / 1000, timezone.utc).strftime("%Y-%m-%d")
+    except Exception as e:
+        print(f"rinnovabili: salto ({e})")
+        return
+    if meta.get("rinnovabili", {}).get("aggiornato") == edit and (OUT / "rinnovabili.csv").exists():
+        print(f"rinnovabili: livello GSE del {edit} già presente")
+        return
+    fields = ["ISTAT_Alfa"] + [f for _, n, p in RIN_FIELDS for f in (n, p)]
+    rows, offset = [], 0
+    try:
+        while True:
+            q = {"where": "1=1", "outFields": ",".join(fields), "returnGeometry": "false", "orderByFields": "FID",
+                 "resultOffset": offset, "resultRecordCount": 2000, "f": "json"}
+            page = json.loads(get(GSE + "/query?" + urllib.parse.urlencode(q), timeout=120))
+            feats = page.get("features", [])
+            for f in feats:
+                a = f["attributes"]
+                code = str(a["ISTAT_Alfa"]).strip().zfill(8)[-6:]
+                row = [code]
+                for _, n, p in RIN_FIELDS:
+                    row += [int(a.get(n) or 0), round(float(a.get(p) or 0), 1)]
+                rows.append(row)
+            if not page.get("exceededTransferLimit") or not feats:
+                break
+            offset += len(feats)
+    except Exception as e:
+        print(f"rinnovabili: salto ({e})")
+        return
+    if len(rows) < 7000:
+        print(f"rinnovabili: solo {len(rows)} comuni, salto")
+        return
+    with open(OUT / "rinnovabili.csv", "w", newline="") as fh:
+        w = csv.writer(fh)
+        w.writerow(["c"] + [f"{k}_{x}" for k, _, _ in RIN_FIELDS for x in ("n", "kw")])
+        w.writerows(sorted(rows))
+    meta["rinnovabili"] = {"aggiornato": edit, "comuni": len(rows)}
+    print(f"rinnovabili: {len(rows)} comuni, livello GSE del {edit}")
+
+
 if __name__ == "__main__":
     meta = load_meta()
-    which = sys.argv[1:] or ["carburanti", "terremoti"]
+    which = sys.argv[1:] or ["carburanti", "terremoti", "rinnovabili"]
     for step in which:
         globals()[step](meta)
     meta["generato"] = datetime.now(timezone.utc).replace(microsecond=0).isoformat().replace("+00:00", "Z")

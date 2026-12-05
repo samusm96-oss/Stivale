@@ -1,4 +1,4 @@
-name: Dati annuali (ISTAT)
+name: Dati periodici (ISTAT, OpenStreetMap)
 
 on:
   schedule:
@@ -22,7 +22,12 @@ jobs:
         run: python3 scripts/istat.py esplora
       - name: Popolazione per età
         if: github.event.inputs.modo != 'esplora'
+        continue-on-error: true
         run: python3 scripts/istat.py
+      - name: Stazioni, aeroporti, porti, ospedali (OpenStreetMap)
+        if: github.event.inputs.modo != 'esplora'
+        continue-on-error: true
+        run: python3 scripts/osm.py
       - name: Salva
         if: github.event.inputs.modo != 'esplora'
         run: |
@@ -30,6 +35,6 @@ jobs:
           if git diff --cached --quiet; then echo "Nessuna novità"; else
             git config user.name "github-actions[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            git commit -m "Dati ISTAT: popolazione per età dei comuni"
+            git commit -m "Dati periodici: ISTAT e OpenStreetMap"
             git pull --rebase -q && git push
           fi

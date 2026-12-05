@@ -3,6 +3,7 @@
 
 - carburanti: anagrafica impianti e prezzi alle 8 del MIMIT (pubblicati ogni mattina)
 - terremoti:  eventi M >= 2 degli ultimi 30 giorni dal servizio FDSN dell'INGV
+- incendi:    incendi e anomalie termiche degli ultimi 7 giorni dai satelliti VIIRS (NASA FIRMS)
 - rinnovabili: impianti e potenza per comune dall'Atlaimpianti del GSE (scaricato solo
   quando il GSE aggiorna il livello)
 
@@ -151,6 +152,90 @@ def terremoti(meta: dict) -> None:
     print(f"terremoti: {len(rows)} eventi")
 
 
+# ---------------------------------------------------------------- incendi (NASA FIRMS, VIIRS)
+FIRMS = ["https://firms.modaps.eosdis.nasa.gov/data/active_fire/suomi-npp-viirs-c2/csv/SUOMI_VIIRS_C2_Europe_7d.csv",
+         "https://firms.modaps.eosdis.nasa.gov/data/active_fire/noaa-20-viirs-c2/csv/J1_VIIRS_C2_Europe_7d.csv",
+         "https://firms.modaps.eosdis.nasa.gov/data/active_fire/noaa-21-viirs-c2/csv/J2_VIIRS_C2_Europe_7d.csv"]
+
+
+def italia_poligoni():
+    """Anelli esterni delle regioni (lon/lat) dal TopoJSON del sito, per tenere solo i punti in Italia."""
+    t = json.loads((OUT / "italia.topo.json").read_text())
+    sc, tr = t["transform"]["scale"], t["transform"]["translate"]
+    arcs = []
+    for a in t["arcs"]:
+        x = y = 0
+        pts = []
+        for dx, dy in a:
+            x += dx; y += dy
+            pts.append((x * sc[0] + tr[0], y * sc[1] + tr[1]))
+        arcs.append(pts)
+    def ring(idx):
+        out = []
+        for i in idx:
+            seg = arcs[i] if i >= 0 else arcs[~i][::-1]
+            out.extend(seg if not out else seg[1:])
+        return out
+    rings = []
+    for g in t["objects"]["reg"]["geometries"]:
+        polys = g["arcs"] if g["type"] == "MultiPolygon" else [g["arcs"]]
+        for poly in polys:
+            r = ring(poly[0])
+            xs, ys = [p[0] for p in r], [p[1] for p in r]
+            rings.append((min(xs), min(ys), max(xs), max(ys), r))
+    return rings
+
+
+def dentro(lon, lat, rings):
+    for x0, y0, x1, y1, r in rings:
+        if not (x0 <= lon <= x1 and y0 <= lat <= y1):
+            continue
+        c, j = False, len(r) - 1
+        for i in range(len(r)):
+            xi, yi = r[i]; xj, yj = r[j]
+            if (yi > lat) != (yj > lat) and lon < (xj - xi) * (lat - yi) / (yj - yi + 1e-15) + xi:
+                c = not c
+            j = i
+        if c:
+            return True
+    return False
+
+
+def incendi(meta: dict) -> None:
+    rings, seen, rows, ok = italia_poligoni(), set(), [], 0
+    for url in FIRMS:
+        try:
+            text = get(url, timeout=120).decode("utf-8")
+            ok += 1
+        except Exception as e:
+            print(f"incendi: {url.rsplit('/', 1)[-1]} non disponibile ({e})")
+            continue
+        for r in csv.DictReader(io.StringIO(text)):
+            try:
+                lat, lon = float(r["latitude"]), float(r["longitude"])
+            except (KeyError, ValueError):
+                continue
+            if not (35.2 <= lat <= 47.2 and 6.5 <= lon <= 18.7) or not dentro(lon, lat, rings):
+                continue
+            t = f"{r['acq_date']}T{r['acq_time'].zfill(4)[:2]}:{r['acq_time'].zfill(4)[2:]}Z"
+            k = (round(lat, 3), round(lon, 3), t)
+            if k in seen:
+                continue
+            seen.add(k)
+            rows.append([f"{lat:.4f}", f"{lon:.4f}", t, r.get("frp", ""), (r.get("confidence") or "")[:1], r.get("daynight", "")])
+    if not ok:
+        print("incendi: nessuna fonte raggiungibile, salto")
+        return
+    rows.sort(key=lambda r: r[2], reverse=True)
+    with open(OUT / "incendi.csv", "w", newline="") as fh:
+        w = csv.writer(fh)
+        w.writerow(["lat", "lon", "t", "frp", "conf", "dn"])
+        w.writerows(rows)
+    now = datetime.now(timezone.utc).replace(microsecond=0)
+    meta["incendi"] = {"a": now.isoformat().replace("+00:00", "Z"), "rilevamenti": len(rows)}
+    print(f"incendi: {len(rows)} rilevamenti in Italia")
+
+
 # ---------------------------------------------------------------- rinnovabili (GSE Atlaimpianti)
 GSE = "https://services2.arcgis.com/pROHh69WvVijk4nR/ArcGIS/rest/services/Atlaimpianti_pulito/FeatureServer/0"
 RIN_FIELDS = [("sol", "Solare_Num", "Solare_Pot"), ("eol", "Eolico_Num", "Eolico_Pot"), ("idro", "Idroel_Num", "Idroel_Pot"),
@@ -202,7 +287,7 @@ def rinnovabili(meta: dict) -> None:
 
 if __name__ == "__main__":
     meta = load_meta()
-    which = sys.argv[1:] or ["carburanti", "terremoti", "rinnovabili"]
+    which = sys.argv[1:] or ["carburanti", "terremoti", "incendi", "rinnovabili"]
     for step in which:
         globals()[step](meta)
     meta["generato"] = datetime.now(timezone.utc).replace(microsecond=0).isoformat().replace("+00:00", "Z")

@@ -12,7 +12,7 @@ e di dieci anni prima, e produce site/data/popolazione.csv con, per comune:
 
 Uso: python3 scripts/istat.py            (oppure: python3 scripts/istat.py esplora)
 """
-import csv, io, json, sys, urllib.request, zipfile
+import csv, io, json, re, sys, unicodedata, urllib.request, zipfile
 from datetime import date
 from pathlib import Path
 
@@ -43,6 +43,7 @@ def leggi(text):
     head = [c.strip().lower() for c in next(rd)]
     ic = next(i for i, c in enumerate(head) if c.startswith("codice comune"))
     ie = next(i for i, c in enumerate(head) if c.startswith("et"))
+    inm = next((i for i, c in enumerate(head) if c == "comune"), None)
     it = next(i for i, c in enumerate(head) if c == "totale")
     out = {}
     for r in rd:
@@ -56,7 +57,40 @@ def leggi(text):
             continue
         code = r[ic].strip().zfill(6)
         out.setdefault(code, [0] * 101)[e] += int(float(r[it] or 0))
+        if inm is not None:
+            NOMI[code] = r[inm].strip()
     return out
+
+
+NOMI = {}
+
+
+def norm(s):
+    s = unicodedata.normalize("NFKD", s).encode("ascii", "ignore").decode().lower()
+    return re.sub(r"[^a-z]", "", s.split("/")[0])
+
+
+def ricodifica(rows):
+    """Porta i codici ISTAT ai confini in uso (es. nuove province sarde 2026) confrontando i nomi."""
+    topo = json.loads((OUT / "italia.topo.json").read_text())
+    geo = {g["properties"]["c"]: g["properties"] for g in topo["objects"]["comuni"]["geometries"]}
+    byname = {}
+    for c, g in geo.items():
+        byname.setdefault(norm(g["n"]), []).append(c)
+    out, persi = [], 0
+    for r in rows:
+        c = r[0]
+        if c not in geo:
+            cand = byname.get(norm(NOMI.get(c, "")), [])
+            if len(cand) > 1:  # omonimi: tengo quello nella stessa regione (prime 2 cifre non bastano dopo le riforme)
+                cand = [x for x in cand if x not in {o[0] for o in out}]
+            if len(cand) != 1:
+                persi += 1
+                continue
+            r = [cand[0]] + r[1:]
+        out.append(r)
+    print("comuni ricodificati per nome; non trovati:", persi)
+    return sorted(out)
 
 
 def esplora():
@@ -95,6 +129,7 @@ def main():
         po = sum(old.get(c, [])) if c in old else None
         rows.append([c, p, f"{eta:.1f}", f"{o65 / u15 * 100:.0f}" if u15 else "", f"{u15 / p * 100:.1f}", f"{o65 / p * 100:.1f}",
                      f"{(p / po - 1) * 100:.1f}" if po else ""])
+    rows = ricodifica(rows)
     with open(OUT / "popolazione.csv", "w", newline="") as fh:
         w = csv.writer(fh); w.writerow(["c", "pop", "eta", "vecchiaia", "u15", "o65", "var"]); w.writerows(rows)
     meta_p = OUT / "meta.json"

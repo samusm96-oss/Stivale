@@ -1,0 +1,35 @@
+name: Dati PNRR
+
+on:
+  schedule:
+    - cron: "40 5 * * 1"   # ogni lunedì: ItaliaDomani aggiorna i file circa ogni 2-4 mesi
+  workflow_dispatch:
+    inputs:
+      modo:
+        description: "esplora oppure costruisci"
+        default: costruisci
+
+permissions:
+  contents: write
+
+jobs:
+  pnrr:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - name: Esplora i file
+        if: github.event.inputs.modo == 'esplora'
+        run: python3 scripts/pnrr.py esplora
+      - name: Costruisci il livello
+        if: github.event.inputs.modo != 'esplora'
+        run: python3 scripts/pnrr.py
+      - name: Salva
+        if: github.event.inputs.modo != 'esplora'
+        run: |
+          git add site/data
+          if git diff --cached --quiet; then echo "PNRR invariato"; else
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git commit -m "Dati PNRR (ItaliaDomani) $(date -u +%F)"
+            git pull --rebase -q && git push
+          fi

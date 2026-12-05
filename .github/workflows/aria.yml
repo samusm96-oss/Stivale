@@ -1,0 +1,24 @@
+name: Qualità dell'aria (EEA)
+
+on:
+  schedule:
+    - cron: "25 */3 * * *"   # ogni 3 ore: i dati EEA "up-to-date" arrivano con 1-2 ore di ritardo
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: aria
+  cancel-in-progress: false
+
+jobs:
+  aria:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - run: pip install -q pyarrow pandas
+      - name: Scarica le misure delle stazioni italiane
+        run: python3 scripts/aria.py
+      - name: Salva
+        run: python3 scripts/salva.py "Qualità dell'aria $(date -u +%FT%H:00Z)" --file aria.csv aria_stazioni.csv --chiavi aria

@@ -20,7 +20,7 @@
  },
  "popolazione": {
   "al": "2026-01-01",
-  "confronto": null,
+  "confronto": "2019-01-01",
   "comuni": 7896,
   "residenti": 58942828
  }

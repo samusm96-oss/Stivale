@@ -17,5 +17,11 @@
   "estrazione": "2026-06-13",
   "comuni": 7895,
   "progetti": 291398
+ },
+ "popolazione": {
+  "al": "2026-01-01",
+  "confronto": null,
+  "comuni": 7896,
+  "residenti": 58942828
  }
 }

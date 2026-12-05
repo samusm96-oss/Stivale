@@ -9,6 +9,7 @@ Mappa interattiva dell'Italia ispirata a SpainOS: un'unica mappa con livelli di 
 | Reddito medio IRPEF per comune (7.890) | MEF, Dipartimento delle Finanze, via [PalermoHub/potere_d-acquisto_reale](https://github.com/PalermoHub/potere_d-acquisto_reale) | anno d'imposta 2024 | CC BY 4.0 |
 | Distributori e prezzi self (~20.800 impianti) | MIMIT Osservaprezzi | ogni giorno | IODL 2.0 |
 | Terremoti M ≥ 2, ultimi 30 giorni | INGV, servizio FDSN | ogni ora | CC BY 4.0 |
+| Popolazione per comune (7.896): residenti, età media, indice di vecchiaia, under 15, over 65, variazione dal 2019 | ISTAT, demo.istat.it (POSAS) | 1/1/2026, Action mensile `dati-annuali.yml` | ISTAT |
 | PNRR per comune (7.895): fondi assegnati, progetti, missioni, progetti principali | [ItaliaDomani](https://www.italiadomani.gov.it/content/sogei-ng/it/it/catalogo-open-data.html), ReGiS | 13/06/2026, **aggiornamento manuale** | CC BY 4.0 |
 | Rinnovabili per comune (7.896): impianti e potenza per fonte | [GSE Atlaimpianti](https://atla.gse.it/atlaimpianti/project/Atlaimpianti_Internet.html), servizio cartografico pubblico | quando il GSE aggiorna (ora: 21/10/2026) | GSE |
 | Centrali elettriche (1.128) | [PyPSA/powerplantmatching](https://github.com/PyPSA/powerplantmatching) | dicembre 2026 | CC BY 4.0 |
@@ -51,7 +52,7 @@ Avvio locale: `cd site && python3 -m http.server 8000` e apri http://localhost:8
 ## Prossimi passi
 
 1. Colonnine aggiornate: richiesta di accesso ai dati PUN al GSE.
-2. Nuovi livelli: popolazione ISTAT, opere pubbliche (Cantieri Verona → nazionale), treni, qualità dell'aria.
+2. Nuovi livelli: lavoro, treni, qualità dell'aria, sanità, Parlamento.
 
 ## Aggiornare il PNRR (a mano)
 

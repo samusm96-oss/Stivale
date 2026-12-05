@@ -1,0 +1,44 @@
+# Monitoraggio SpainOS ↔ Stivale
+
+File aggiornato dal controllo settimanale programmato. Ogni controllo aggiunge una sezione in cima
+con le novità di spainos.com e lo stato di Stivale.
+
+## Fotografia di riferimento di SpainOS (5/12/2026, sera)
+
+**Viste:** Resumen, Tráfico, Puntos negros, Transporte, Energía, Agua, Riesgos, Directo, Webcams.
+
+**Indicatori in alto:** Población, PIB, Paro, Inflación, Deuda, Embalses, Renta, Luz, Suelo vacío.
+
+**Sezioni:** Hoy, Webcams, TV y radio · Sociedad, Bienestar, Sanidad, Educación, Lenguas, Cultura, Deportes,
+Historia, Tercer sector, Gastronomía · Economía, Trabajo, Finanzas, Vivienda, Turismo · Territorio, Agricultura,
+Energía, Transporte, Agua y servicios, Clima, Riesgos · Quién es quién, Poder económico, Poder mediático,
+Transparencia · Gobierno, Política, Justicia, Interior, Defensa, Privacidad · Internacional, Fronteras ·
+Calculadoras e índices.
+
+**Livelli della mappa:**
+- Energía: centrali nucleari, residui radioattivi (ENRESA), gas/raffinerie/idrogeno, parchi eolici, impianti
+  solari, centrali idroelettriche, centrali termiche, rete elettrica 220-400 kV, distributori.
+- Agua: invasi (riempimento settimanale), zone di balneazione, stazioni idrometriche, sbarramenti demoliti,
+  relitti, zone inondabili T=100/T=500 e marine (WMS).
+- Transporte: aeroporti, porti, terminal intermodali, stazioni, treni regionali e AV in diretta, aerei, navi,
+  punti di ricarica, bike sharing in diretta.
+- Tráfico: strade/treno/metro, incidenti in diretta, telecamere, autovelox DGT, punti neri.
+- Servicios: scuole, ospedali, farmacie, supermercati, stazioni, parchi.
+- Riesgos: incendi attivi, terremoti 10 giorni, faglie attive, allerte GDACS, qualità dell'aria in diretta,
+  stazioni qualità dell'aria, industria ETS/discariche/inceneritori, aree protette, rumore (WMS), rilievo (WMS).
+- Defensa: basi militari, interferenze GPS, caserme, sedi del potere.
+- En directo: avvistamenti fauna, satelliti, webcam.
+- Extra: "Dónde vivimos (3D)" (popolazione su griglia in 3D).
+
+## Stato di Stivale (5/12/2026)
+
+Livelli: popolazione ISTAT, reddito IRPEF, PNRR, rinnovabili GSE, centrali, distributori MIMIT,
+punti di ricarica PUN (2024), terremoti INGV 30 giorni.
+
+Prossimi candidati (fonti italiane aperte, in ordine di valore/fattibilità):
+1. Qualità dell'aria in diretta (EEA, stazioni ARPA) e stazioni.
+2. Treni: stazioni RFI e, se possibile, ritardi in diretta.
+3. Incendi attivi (EFFIS/NASA FIRMS) e allerte (GDACS).
+4. Aree protette (EUAP/Natura 2000) e zone a rischio idrogeologico (ISPRA IdroGEO).
+5. Aeroporti, porti, autovelox, ospedali/scuole (OpenStreetMap).
+6. Lavoro (ISTAT/INPS), sanità, Parlamento.

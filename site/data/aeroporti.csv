@@ -1,0 +1,52 @@
+lat,lon,name,iata,icao,aerodrome_type
+40.24029,18.13533,"Aeroporto ""Fortunato Cesari""",LCC,LIBN,
+43.61723,13.36250,"Aeroporto ""Raffaello Sanzio"" di Ancona-Falconara",AOI,LIPY,public
+45.42794,10.33062,Aeroporto Brescia Montichiari,VBS,LIPO,public
+43.80918,11.20244,Aeroporto Firenze Amerigo Vespucci,FLR,LIRQ,public
+44.36266,12.22430,Aeroporto Gastone Novelli,RAN,LIDR,
+43.09833,12.50935,"Aeroporto Internazionale dell'Umbria - Perugia ""San Francesco d'Assisi""",PEG,LIRZ,public
+44.41299,8.84303,Aeroporto Internazionale di Genova - Cristoforo Colombo,GOA,LIMJ,public
+38.90634,16.24618,Aeroporto Internazionale di Lamezia Terme,SUF,LICA,military/public
+44.19479,12.07047,Aeroporto Luigi Ridolfi,FRL,LIPK,
+45.50375,12.34993,Aeroporto Marco Polo di Venezia,VCE,LIPZ,public
+45.67614,9.69951,Aeroporto Militare Antonio Locatelli,BGY,,
+39.35383,8.96559,Aeroporto Militare di Decimomannu Giovanni Farina,DCI,LIED,
+38.99714,17.08066,Aeroporto Pitagora di Crotone,CRV,LIBC,public
+45.39655,10.88738,Aeroporto Valerio Catullo di Verona-Villafranca,VRN,LIPX,military/public
+40.63276,8.29097,Aeroporto di Alghero-Fertilia,AHO,LIEA,military/public
+41.13689,16.75418,Aeroporto di Bari-Palese,BRI,LIBD,military/public
+46.16612,12.24883,Aeroporto di Belluno,BLX,LIDB,
+44.53449,11.28794,"Aeroporto di Bologna ""Guglielmo Marconi""",BLQ,LIPE,public
+46.45841,11.32634,Aeroporto di Bolzano-Dolomiti - Flughafen Bozen-Dolomiten,BZO,LIPB,
+40.66176,17.93977,Aeroporto di Brindisi-Casale,BDS,LIBR,international
+39.25059,9.05599,Aeroporto di Cagliari-Elmas,CAG,LIEE,public
+37.46742,15.06531,Aeroporto di Catania Fontanarossa,CTA,LICC,public
+36.99491,14.60708,Aeroporto di Comiso Pio La Torre,CIY,LICB,public
+44.54731,7.62245,Aeroporto di Cuneo-Levaldigi,CUF,LIMZ,public
+41.43323,15.53455,"Aeroporto di Foggia ""Gino Lisa""",FOG,LIBF,public
+42.76101,11.07373,Aeroporto di Grosseto,GRS,LIRS,
+35.49861,12.61875,Aeroporto di Lampedusa,LMP,LICD,public
+42.76131,10.23966,Aeroporto di Marina di Campo,EBA,LIRJ,
+45.44435,9.27057,Aeroporto di Milano-Linate,LIN,LIML,international
+40.88395,14.28919,Aeroporto di Napoli Capodichino,NAP,LIRN,public
+40.89935,9.51865,Aeroporto di Olbia-Costa Smeralda,OLB,LIEO,public
+39.89513,8.64216,Aeroporto di Oristano-Fenosu,FNU,LIER,
+38.17699,13.10078,Aeroporto di Palermo Falcone e Borsellino,PMO,LICJ,public
+36.81402,11.96669,Aeroporto di Pantelleria,PNL,LICG,military/public
+44.82655,10.29616,"Aeroporto di Parma ""Giuseppe Verdi""",PMF,LIMP,public
+38.07263,15.64782,Aeroporto di Reggio Calabria - Tito Minniti,REG,LICR,public
+41.79926,12.59274,Aeroporto di Roma-Ciampino,CIA,LIRA,military/public
+41.81508,12.25076,Aeroporto di Roma-Fiumicino,FCO,LIRF,public
+40.61775,14.90886,Aeroporto di Salerno - Costa d'Amalfi,QSR,LIRI,
+40.51127,17.40095,Aeroporto di Taranto-Grottaglie,TAR,LIBG,
+45.20059,7.65115,Aeroporto di Torino,TRN,LIMF,public
+37.91226,12.49036,Aeroporto di Trapani-Birgi,TPS,LICT,military/public
+45.64907,12.19286,Aeroporto di Treviso-Sant'Angelo,TSF,LIPH,military/public
+44.01938,12.61086,Aeroporto internazionale Federico Fellini,RMI,LIPR,public
+43.68479,10.39542,Aeroporto internazionale Galileo Galilei,PSA,LIRP,military/public
+45.62997,8.72542,"Aeroporto internazionale Milano Malpensa ""Silvio Berlusconi""",MXP,LIMC,public
+42.43129,14.18244,Aeroporto internazionale d'Abruzzo Pasquale Liberi,PSR,LIBP,public
+45.67089,9.70735,Aeroporto internazionale il Caravaggio di Bergamo-Orio al Serio,BGY,LIME,public
+45.73877,7.36869,Aeroporto regionale della Valle d'Aosta / Aéroport régional de la Vallée d'Aoste,AOT,LIMW,
+46.03135,12.59764,Aviano Air Base - Area F,AVB,LIPA,
+45.82614,13.46775,Trieste Airport,TRS,LIPQ,public

@@ -27,5 +27,12 @@
  "incendi": {
   "a": "2026-12-05T17:57:11Z",
   "rilevamenti": 314
+ },
+ "osm": {
+  "stazioni": 2437,
+  "aeroporti": 51,
+  "porti": 92,
+  "ospedali": 2082,
+  "aggiornato": "2026-12-05"
  }
 }

@@ -33,12 +33,13 @@ Calculadoras e índices.
 ## Stato di Stivale (5/12/2026)
 
 Livelli: popolazione ISTAT, reddito IRPEF, PNRR, rinnovabili GSE, centrali, distributori MIMIT,
-punti di ricarica PUN (2024), terremoti INGV 30 giorni.
+punti di ricarica PUN (2024), terremoti INGV 30 giorni, incendi e anomalie termiche NASA FIRMS (7 giorni, ogni ora),
+stazioni ferroviarie, aeroporti, porti e ospedali (OpenStreetMap, ogni mese).
 
 Prossimi candidati (fonti italiane aperte, in ordine di valore/fattibilità):
 1. Qualità dell'aria in diretta (EEA, stazioni ARPA) e stazioni.
 2. Treni: stazioni RFI e, se possibile, ritardi in diretta.
-3. Incendi attivi (EFFIS/NASA FIRMS) e allerte (GDACS).
+3. ~~Incendi attivi (NASA FIRMS)~~ fatto il 5/12; allerte GDACS.
 4. Aree protette (EUAP/Natura 2000) e zone a rischio idrogeologico (ISPRA IdroGEO).
-5. Aeroporti, porti, autovelox, ospedali/scuole (OpenStreetMap).
+5. ~~Aeroporti, porti, stazioni, ospedali (OpenStreetMap)~~ fatto il 5/12; autovelox, scuole, farmacie.
 6. Lavoro (ISTAT/INPS), sanità, Parlamento.

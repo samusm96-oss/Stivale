@@ -73,10 +73,12 @@ button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid var(-
     <a data-view="energia"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg>Energia<i></i></a>
     <a data-view="trasporti"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="4" y="3" width="11" height="18" rx="2"/><path d="M15 9h2a2 2 0 0 1 2 2v5a1.5 1.5 0 0 0 3 0V8l-3-3M8 7h3"/></svg>Trasporti<i></i></a>
     <a data-view="opere"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 20h16M6 20V10l6-4 6 4v10M10 20v-5h4v5"/></svg>Opere pubbliche<i></i></a>
+    <a data-view="servizi"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M10 4h4v6h6v4h-6v6h-4v-6H4v-4h6z"/></svg>Servizi<i></i></a>
     <a data-view="rischi"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M2 12h4l2-6 4 12 3-9 2 3h5"/></svg>Rischi<i></i></a>
     <h4>In arrivo</h4>
     <a class="soon">Lavoro<em>presto</em></a>
-    <a class="soon">Mobilità e treni<em>presto</em></a>
+    <a class="soon">Treni in diretta<em>presto</em></a>
+    <a class="soon">Qualità dell'aria<em>presto</em></a>
     <a class="soon">Sanità<em>presto</em></a>
     <a class="soon">Parlamento<em>presto</em></a>
   </nav>
@@ -160,6 +162,7 @@ button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid var(-
       <button type="button" data-v="energia" aria-pressed="false"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg>Energia</button>
       <button type="button" data-v="trasporti" aria-pressed="false"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="4" y="3" width="11" height="18" rx="2"/><path d="M15 9h2a2 2 0 0 1 2 2v5a1.5 1.5 0 0 0 3 0V8l-3-3"/></svg>Trasporti</button>
       <button type="button" data-v="opere" aria-pressed="false"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 20h16M6 20V10l6-4 6 4v10M10 20v-5h4v5"/></svg>Opere</button>
+      <button type="button" data-v="servizi" aria-pressed="false"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M10 4h4v6h6v4h-6v6h-4v-6H4v-4h6z"/></svg>Servizi</button>
       <button type="button" data-v="rischi" aria-pressed="false"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M2 12h4l2-6 4 12 3-9 2 3h5"/></svg>Rischi</button>
     </div>
     <div class="allbtns">
@@ -286,6 +289,8 @@ button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid var(-
       <div class="src-i"><h3>Rinnovabili per comune</h3><p>Numero e potenza degli impianti fotovoltaici, eolici, idroelettrici, geotermici e a bioenergie per comune, dall'<a href="https://atla.gse.it/atlaimpianti/project/Atlaimpianti_Internet.html" target="_blank" rel="noopener">Atlaimpianti del GSE</a> (servizio cartografico pubblico). Include il fotovoltaico sui tetti. Aggiornato al <span class="mono" id="fr-d">…</span>; lo scarichiamo appena il GSE lo aggiorna. Per abitante: popolazione ISTAT del comune.</p><p class="meta">Fonte: GSE · 7.896 comuni</p></div>
       <div class="src-i"><h3>Centrali elettriche</h3><p>Impianti in esercizio dal database <a href="https://github.com/PyPSA/powerplantmatching" target="_blank" rel="noopener">powerplantmatching</a> (PyPSA), che incrocia GEM, JRC, ENTSO-E e OpenStreetMap. Copre gli impianti grandi e medi, uno per uno; i piccoli impianti sono nel livello Rinnovabili per comune.</p><p class="meta">Licenza: CC BY 4.0</p></div>
       <div class="src-i"><h3>Punti di ricarica</h3><p>Stazioni e punti di ricarica della <a href="https://www.piattaformaunicanazionale.it/" target="_blank" rel="noopener">Piattaforma Unica Nazionale</a> (MASE, GSE, RSE), nell'estrazione aperta di <a href="https://github.com/ondata/rete_ricarica_veicoli_elettrici" target="_blank" rel="noopener">onData</a>. <b class="warn">È un'istantanea di settembre 2024</b> con 48.916 punti; oggi la PUN ne conta 82.957 (5/12/2026).</p><p class="meta">Licenza: secondo i termini della PUN, rielaborazione onData</p></div>
+      <div class="src-i"><h3>Incendi e anomalie termiche</h3><p>Rilevamenti degli ultimi 7 giorni dei sensori VIIRS sui satelliti Suomi NPP, NOAA-20 e NOAA-21, dal servizio <a href="https://firms.modaps.eosdis.nasa.gov/" target="_blank" rel="noopener">FIRMS della NASA</a>, filtrati sul territorio italiano e scaricati ogni ora. Un punto è un pixel di circa 375 m più caldo dell'ambiente: può essere un incendio boschivo, un rogo agricolo o un impianto industriale.</p><p class="meta">Dati NASA, uso libero con citazione</p></div>
+      <div class="src-i"><h3>Stazioni, aeroporti, porti, ospedali</h3><p>Estratti ogni mese da <a href="https://www.openstreetmap.org/" target="_blank" rel="noopener">OpenStreetMap</a> con Overpass: stazioni ferroviarie (escluse metro e tram), aeroporti con codice IATA, porti e terminal con nome, ospedali con nome. La completezza dipende dalla mappatura volontaria; il pronto soccorso è segnato solo dove mappato.</p><p class="meta">© OpenStreetMap contributors · ODbL</p></div>
       <div class="src-i"><h3>Confini amministrativi</h3><p>Comuni, province e regioni ISTAT al 1° gennaio 2026, dal repository <a href="https://github.com/openpolis/geojson-italy" target="_blank" rel="noopener">geojson-italy</a> di Openpolis, semplificati per il web.</p><p class="meta">Licenza: CC BY 4.0 (ISTAT)</p></div>
     </div>
   </div>
@@ -327,8 +332,8 @@ const nf=(v,d=0)=>v==null||isNaN(v)?'–':v.toLocaleString('it-IT',{minimumFract
 const eur=v=>nf(v,3).replace(/,(\d{3})$/,',$1');
 
 /* ---------- caricamento con avanzamento ---------- */
-const FILES={meta:'data/meta.json',topo:'data/italia.topo.json',red:'data/reddito.csv',carb:'data/carburanti.csv',terr:'data/terremoti.csv',cent:'data/centrali.csv',col:'data/colonnine.csv',rin:'data/rinnovabili.csv',pnrr:'data/pnrr.csv',pop:'data/popolazione.csv'};
-const TOTAL=6.2e6; let got=0;
+const FILES={meta:'data/meta.json',topo:'data/italia.topo.json',red:'data/reddito.csv',carb:'data/carburanti.csv',terr:'data/terremoti.csv',cent:'data/centrali.csv',col:'data/colonnine.csv',rin:'data/rinnovabili.csv',pnrr:'data/pnrr.csv',pop:'data/popolazione.csv',inc:'data/incendi.csv',sta:'data/stazioni.csv',aer:'data/aeroporti.csv',por:'data/porti.csv',osp:'data/ospedali.csv'};
+const TOTAL=6.6e6; let got=0;
 async function load(u){
   const r=await fetch(u); if(!r.ok) throw new Error(u+' '+r.status);
   if(!r.body) {const t=await r.text(); got+=t.length; return t;}
@@ -374,13 +379,18 @@ const LAYERS=[
  {id:'rinnovabili',g:'Energia',t:'Rinnovabili per comune',c:'#eeae2e',icon:'☀'},
  {id:'centrali',g:'Energia',t:'Centrali elettriche',c:'#ff8a3d',icon:'⚡'},
  {id:'carburanti',g:'Energia',t:'Distributori di carburante',c:'#e8c547',icon:'⛽'},
+ {id:'stazioni',g:'Trasporti',t:'Stazioni ferroviarie',c:'#e8eaee',icon:'🚆'},
+ {id:'aeroporti',g:'Trasporti',t:'Aeroporti',c:'#b494ff',icon:'✈'},
+ {id:'porti',g:'Trasporti',t:'Porti e terminal',c:'#4fd1c5',icon:'⚓'},
  {id:'colonnine',g:'Trasporti',t:'Punti di ricarica',c:'#4f8cff',icon:'🔌',warn:'set 2024'},
+ {id:'incendi',g:'Rischi',t:'Incendi e anomalie termiche (7 giorni)',c:'#ff7a1a',icon:'🔥'},
+ {id:'ospedali',g:'Servizi',t:'Ospedali',c:'#ff5c8a',icon:'+'},
  {id:'terremoti',g:'Rischi',t:'Terremoti (30 giorni)',c:'#ff5a4e',icon:'〰'}];
-const VIEWS={riepilogo:['reddito','terremoti'],economia:['reddito'],energia:['rinnovabili'],opere:['pnrr'],societa:['popolazione'],trasporti:['colonnine','carburanti'],rischi:['terremoti']};
+const VIEWS={riepilogo:['reddito','terremoti'],economia:['reddito'],energia:['rinnovabili'],opere:['pnrr'],societa:['popolazione'],trasporti:['stazioni','aeroporti','porti'],rischi:['terremoti','incendi'],servizi:['ospedali']};
 const on=new Set(VIEWS.riepilogo); const CHORO=['reddito','rinnovabili','pnrr','popolazione']; let pom='eta', mis='pnrr', rin='tot', fuel='b', D={}, comuni, byCode=new Map(), map;
 
 /* ---------- pannello livelli ---------- */
-const ICONS={popolazione:'<circle cx="9" cy="9" r="3" fill="#0b0c0e"/><circle cx="16" cy="10" r="2.4" fill="#0b0c0e"/><path d="M3.5 18c.6-3 2.8-4.5 5.5-4.5s4.9 1.5 5.5 4.5M14 14.2c2.6-.4 4.7.9 5.3 3.8" stroke="#0b0c0e" stroke-width="1.8" fill="none"/>',pnrr:'<path d="M4 19h16M6 19V9l6-4 6 4v10M10 19v-5h4v5" stroke="#0b0c0e" stroke-width="1.9" fill="none"/>',rinnovabili:'<circle cx="12" cy="12" r="3.5" fill="#0b0c0e"/><path d="M12 4v2.5M12 17.5V20M4 12h2.5M17.5 12H20M6.3 6.3l1.8 1.8M15.9 15.9l1.8 1.8M6.3 17.7l1.8-1.8M15.9 8.1l1.8-1.8" stroke="#0b0c0e" stroke-width="1.8"/>',reddito:'<path d="M15 7a5 5 0 1 0 0 10M6 10.5h7M6 13.5h7" stroke="#0b0c0e" stroke-width="2.2" fill="none" stroke-linecap="round"/>',centrali:'<path d="M13 5 8 13h4l-1 6 5-8h-4z" fill="#0b0c0e"/>',carburanti:'<path d="M7 18V7a1 1 0 0 1 1-1h5a1 1 0 0 1 1 1v11M6 18h9M9 9h3M14 10h1.5a1 1 0 0 1 1 1v4a1 1 0 0 0 2 0V9l-2-2" stroke="#0b0c0e" stroke-width="1.8" fill="none"/>',colonnine:'<path d="M9 5v4M15 5v4M7 9h10v3a5 5 0 0 1-10 0zM12 17v3" stroke="#0b0c0e" stroke-width="1.8" fill="none"/>',terremoti:'<path d="M4 12h3l2-5 3 10 2-7 1.5 2H20" stroke="#0b0c0e" stroke-width="2" fill="none"/>'};
+const ICONS={stazioni:'<rect x="7" y="4" width="10" height="12" rx="2" stroke="#0b0c0e" stroke-width="1.8" fill="none"/><path d="M7 11h10M9 19l-1.5 2M15 19l1.5 2M9.5 14h.01M14.5 14h.01" stroke="#0b0c0e" stroke-width="1.8"/>',aeroporti:'<path d="M21 15.5 13.5 11V5.5a1.5 1.5 0 0 0-3 0V11L3 15.5v2l7.5-2.3V19L8.5 20.5V22l3.5-1 3.5 1v-1.5L13.5 19v-3.8l7.5 2.3z" fill="#0b0c0e"/>',porti:'<circle cx="12" cy="5" r="2" stroke="#0b0c0e" stroke-width="1.8" fill="none"/><path d="M12 7v14M5 13a7 7 0 0 0 14 0M8 10h8" stroke="#0b0c0e" stroke-width="1.8" fill="none"/>',incendi:'<path d="M12 3c1 3.5 5 5.5 5 10a5 5 0 0 1-10 0c0-2.5 1.5-4 2.5-5 .3 1.6 1 2.5 2 3 .5-2.5.5-5.5.5-8z" fill="#0b0c0e"/>',ospedali:'<path d="M10 5h4v5h5v4h-5v5h-4v-5H5v-4h5z" fill="#0b0c0e"/>',popolazione:'<circle cx="9" cy="9" r="3" fill="#0b0c0e"/><circle cx="16" cy="10" r="2.4" fill="#0b0c0e"/><path d="M3.5 18c.6-3 2.8-4.5 5.5-4.5s4.9 1.5 5.5 4.5M14 14.2c2.6-.4 4.7.9 5.3 3.8" stroke="#0b0c0e" stroke-width="1.8" fill="none"/>',pnrr:'<path d="M4 19h16M6 19V9l6-4 6 4v10M10 19v-5h4v5" stroke="#0b0c0e" stroke-width="1.9" fill="none"/>',rinnovabili:'<circle cx="12" cy="12" r="3.5" fill="#0b0c0e"/><path d="M12 4v2.5M12 17.5V20M4 12h2.5M17.5 12H20M6.3 6.3l1.8 1.8M15.9 15.9l1.8 1.8M6.3 17.7l1.8-1.8M15.9 8.1l1.8-1.8" stroke="#0b0c0e" stroke-width="1.8"/>',reddito:'<path d="M15 7a5 5 0 1 0 0 10M6 10.5h7M6 13.5h7" stroke="#0b0c0e" stroke-width="2.2" fill="none" stroke-linecap="round"/>',centrali:'<path d="M13 5 8 13h4l-1 6 5-8h-4z" fill="#0b0c0e"/>',carburanti:'<path d="M7 18V7a1 1 0 0 1 1-1h5a1 1 0 0 1 1 1v11M6 18h9M9 9h3M14 10h1.5a1 1 0 0 1 1 1v4a1 1 0 0 0 2 0V9l-2-2" stroke="#0b0c0e" stroke-width="1.8" fill="none"/>',colonnine:'<path d="M9 5v4M15 5v4M7 9h10v3a5 5 0 0 1-10 0zM12 17v3" stroke="#0b0c0e" stroke-width="1.8" fill="none"/>',terremoti:'<path d="M4 12h3l2-5 3 10 2-7 1.5 2H20" stroke="#0b0c0e" stroke-width="2" fill="none"/>'};
 function buildPanel(counts){
   const groups=[...new Set(LAYERS.map(l=>l.g))];
   $('#groups').innerHTML=groups.map(g=>`<div class="grp"><div class="gh"><div class="lbl">${g}</div></div>${LAYERS.filter(l=>l.g===g).map(l=>`
@@ -396,7 +406,7 @@ function syncChecks(){$$('#groups input').forEach(i=>i.checked=on.has(i.dataset.
 function useView(v){on.clear();VIEWS[v].forEach(x=>on.add(x));syncChecks();setView(v);apply();}
 
 /* ---------- visibilità e legende ---------- */
-const MAPL={popolazione:['po-fill'],reddito:['comuni-fill'],rinnovabili:['rin-fill'],pnrr:['pn-fill'],centrali:['centrali'],carburanti:['carburanti'],colonnine:['colonnine'],terremoti:['terremoti-halo','terremoti']};
+const MAPL={stazioni:['stazioni'],aeroporti:['aeroporti'],porti:['porti'],incendi:['incendi'],ospedali:['ospedali'],popolazione:['po-fill'],reddito:['comuni-fill'],rinnovabili:['rin-fill'],pnrr:['pn-fill'],centrali:['centrali'],carburanti:['carburanti'],colonnine:['colonnine'],terremoti:['terremoti-halo','terremoti']};
 function apply(){
   if(!map||!map.getLayer('comuni-fill')) return;
   for(const [k,ls] of Object.entries(MAPL)) ls.forEach(id=>map.setLayoutProperty(id,'visibility',on.has(k)?'visible':'none'));
@@ -457,9 +467,23 @@ function legends(){
     h.push(`<div class="card lg"><h3>Stazioni di ricarica <span class="u">· potenza massima</span></h3><div class="keys">${KW.map(([,c,t])=>`<span><i style="background:${c}"></i>${t}</span>`).join('')}</div>
     <p><b class="warn">Istantanea PUN di settembre 2024</b>: ${nf(D.col.length)} stazioni, ${nf(D.colPts)} punti. Oggi la PUN ne conta 82.957.</p></div>`);
   }
+  if(on.has('stazioni')||on.has('aeroporti')||on.has('porti')){
+    h.push(`<div class="card lg"><h3>Trasporti <span class="u">· OpenStreetMap</span></h3><div class="keys">${on.has('stazioni')?`<span><i style="background:#e8eaee"></i>Stazioni <span class="mono" style="color:var(--mut)">${nf(D.sta.length)}</span></span>`:''}${on.has('aeroporti')?`<span><i style="background:#b494ff"></i>Aeroporti con codice IATA <span class="mono" style="color:var(--mut)">${nf(D.aer.length)}</span></span>`:''}${on.has('porti')?`<span><i style="background:#4fd1c5"></i>Porti e terminal <span class="mono" style="color:var(--mut)">${nf(D.por.length)}</span></span>`:''}</div>
+    <p>Fonte: © OpenStreetMap contributors (ODbL) · aggiornato il ${D.dOsm}</p></div>`);
+  }
+  if(on.has('ospedali')){
+    h.push(`<div class="card lg"><h3>Ospedali <span class="u">· ${nf(D.osp.length)}</span></h3><div class="keys"><span><i style="background:#ff5c8a"></i>con pronto soccorso indicato <span class="mono" style="color:var(--mut)">${nf(D.osp.filter(o=>o.emergency==='yes').length)}</span></span><span><i style="background:#8a4a5e"></i>altri</span></div>
+    <p>Fonte: © OpenStreetMap contributors (ODbL). Il pronto soccorso è indicato solo dove mappato: non usare per le emergenze, chiama il 112.</p></div>`);
+  }
+  if(on.has('incendi')){
+    h.push(`<div class="card lg"><h3>Incendi e anomalie termiche <span class="u">· ultimi 7 giorni</span></h3>
+    <div class="keys"><span><i style="background:#ffe14d"></i>ultime 24 ore</span><span><i style="background:#ff7a1a"></i>1-3 giorni</span><span><i style="background:#9a3b1e"></i>più vecchi</span></div>
+    <p><b class="mono">${nf(D.inc.length)}</b> rilevamenti satellitari in Italia. Comprendono roghi agricoli e fonti di calore industriali, non solo incendi boschivi.</p>
+    <p>Fonte: NASA FIRMS · VIIRS (Suomi NPP, NOAA-20, NOAA-21) · aggiornato ogni ora</p></div>`);
+  }
   if(on.has('terremoti')){
     h.push(`<div class="card lg"><h3>Terremoti M ≥ 2 <span class="u">· ${D.tRange}</span></h3>
-    <div class="keys"><span><i style="background:#ff3b30"></i>ultime 24 ore</span><span><i style="background:#ff9f0a"></i>ultima settimana</span><span><i style="background:#8e8e93"></i>più vecchi</span></div>
+    <div class="keys"><span><i style="background:#ff4d6d"></i>ultime 24 ore</span><span><i style="background:#c77dff"></i>ultima settimana</span><span><i style="background:#8e8e93"></i>più vecchi</span></div>
     <p><b class="mono">${D.terr.length}</b> eventi · ${D.terr.filter(e=>e.mag>=3).length} di magnitudo 3 o più · massimo <b class="mono">M ${nf(D.kpi.tMax.mag,1)}</b> ${esc(D.kpi.tMax.luogo)}</p>
     <p>Fonte: INGV · servizio FDSN</p></div>`);
   }
@@ -525,11 +549,22 @@ function initMap(topo){
     map.addLayer({id:'carburanti',type:'circle',source:'carburanti',paint:{
       'circle-radius':['interpolate',['linear'],['zoom'],4,1.1,8,2.6,13,7],'circle-opacity':.9,
       'circle-stroke-color':'#0b0c0e','circle-stroke-width':['interpolate',['linear'],['zoom'],7,0,10,1]}});
+    map.addSource('incendi',{type:'geojson',data:pts(D.inc,d=>({h:d.age,f:d.frp,t:d.t,c:d.conf}))});
+    map.addSource('stazioni',{type:'geojson',data:pts(D.sta,d=>({n:d.name,o:d.operator}))});
+    map.addSource('aeroporti',{type:'geojson',data:pts(D.aer,d=>({n:d.name,i:d.iata,o:d.icao}))});
+    map.addSource('porti',{type:'geojson',data:pts(D.por,d=>({n:d.name,o:d.operator}))});
+    map.addSource('ospedali',{type:'geojson',data:pts(D.osp,d=>({n:d.name,o:d.operator,e:d.emergency,b:d.beds}))});
+    map.addLayer({id:'ospedali',type:'circle',source:'ospedali',paint:{'circle-color':['case',['==',['get','e'],'yes'],'#ff5c8a','#8a4a5e'],'circle-radius':['interpolate',['linear'],['zoom'],4,1.6,8,3.5,13,7],'circle-stroke-color':'#0b0c0e','circle-stroke-width':.8}});
+    map.addLayer({id:'stazioni',type:'circle',source:'stazioni',paint:{'circle-color':'#e8eaee','circle-radius':['interpolate',['linear'],['zoom'],4,1,8,2.6,13,6],'circle-stroke-color':'#0b0c0e','circle-stroke-width':['interpolate',['linear'],['zoom'],6,0,9,1]}});
+    map.addLayer({id:'porti',type:'circle',source:'porti',paint:{'circle-color':'#4fd1c5','circle-radius':['interpolate',['linear'],['zoom'],4,2.5,9,6],'circle-stroke-color':'#0b0c0e','circle-stroke-width':1}});
+    map.addLayer({id:'aeroporti',type:'circle',source:'aeroporti',paint:{'circle-color':'#b494ff','circle-radius':['interpolate',['linear'],['zoom'],4,4,9,9],'circle-stroke-color':'#0b0c0e','circle-stroke-width':1.2}});
+    map.addLayer({id:'incendi',type:'circle',source:'incendi',paint:{'circle-color':['case',['<',['get','h'],24],'#ffe14d',['<',['get','h'],72],'#ff7a1a','#9a3b1e'],
+      'circle-radius':['interpolate',['linear'],['coalesce',['get','f'],1],0,2.5,20,5,100,10],'circle-opacity':.9,'circle-blur':.15}});
     map.addLayer({id:'terremoti-halo',type:'circle',source:'terremoti',filter:['>=',['get','m'],3],paint:{
-      'circle-color':'transparent','circle-stroke-color':['case',['<',['get','h'],24],'#ff3b30','#ff9f0a'],'circle-stroke-width':1.2,'circle-stroke-opacity':.6,
+      'circle-color':'transparent','circle-stroke-color':['case',['<',['get','h'],24],'#ff4d6d','#c77dff'],'circle-stroke-width':1.2,'circle-stroke-opacity':.6,
       'circle-radius':['interpolate',['linear'],['get','m'],3,11,4.5,22]}});
     map.addLayer({id:'terremoti',type:'circle',source:'terremoti',paint:{
-      'circle-color':['case',['<',['get','h'],24],'#ff3b30',['<',['get','h'],168],'#ff9f0a','#8e8e93'],
+      'circle-color':['case',['<',['get','h'],24],'#ff4d6d',['<',['get','h'],168],'#c77dff','#8e8e93'],
       'circle-radius':['interpolate',['exponential',1.6],['get','m'],2,3,3,6,4.5,14],
       'circle-opacity':.85,'circle-stroke-color':'#0b0c0e','circle-stroke-width':1}});
     for(const [n,lo,la] of CITIES){const e=document.createElement('div');e.className='city';e.textContent=n;new maplibregl.Marker({element:e,anchor:'left',offset:[4,0]}).setLngLat([lo,la]).addTo(map);}
@@ -549,7 +584,7 @@ let hov=null;
 function interact(){
   const tip=$('#tip'), st=$('.stage');
   const FILLS=['comuni-fill','rin-fill','pn-fill','po-fill'];
-  const pick=['terremoti','centrali','carburanti','colonnine',...FILLS];
+  const pick=['terremoti','incendi','aeroporti','porti','stazioni','ospedali','centrali','carburanti','colonnine',...FILLS];
   map.on('mousemove',e=>{
     const fs=map.queryRenderedFeatures(e.point,{layers:pick.filter(l=>map.getLayer(l)&&map.getLayoutProperty(l,'visibility')!=='none')});
     const f=fs[0];
@@ -574,6 +609,11 @@ function tipHtml(f){
   const p=f.properties;
   switch(f.layer.id){
     case 'po-fill':{const c=byCode.get(p.c)?.properties,v=p['po_'+pom],M=POP[pom];return `<b>${esc(c?.n)}</b><span class="m">${esc(c?.p)} · ${nf(+p.pop||0)} residenti</span><br>${v!=null?`<span class="mono">${pom==='var'&&v>0?'+':''}${nf(+v,pom==='vec'?0:1)}${pom==='eta'?' anni':pom==='vec'?'':' %'}</span> <span class="m">${esc(M.t.toLowerCase())}</span>`:'<span class="m">senza dato</span>'}`;}
+    case 'incendi':return `<b>Rilevamento satellitare</b><span class="m">${when(p.t)} · potenza radiativa </span><span class="mono">${nf(+p.f||0,1)} MW</span>`;
+    case 'stazioni':return `<b>${esc(p.n)}</b><span class="m">Stazione${p.o?' · '+esc(p.o):''}</span>`;
+    case 'aeroporti':return `<b>${esc(p.n)}</b><span class="m">Aeroporto · </span><span class="mono">${esc(p.i)}</span>`;
+    case 'porti':return `<b>${esc(p.n)}</b><span class="m">Porto o terminal${p.o?' · '+esc(p.o):''}</span>`;
+    case 'ospedali':return `<b>${esc(p.n)}</b><span class="m">${p.e==='yes'?'Pronto soccorso indicato':'Ospedale'}${p.o?' · '+esc(p.o):''}</span>`;
     case 'pn-fill':{const c=byCode.get(p.c)?.properties,v=+(p['p_'+mis]||0);return `<b>${esc(c?.n)}</b><span class="m">${esc(c?.p)} · ${mis==='pnrr'?'PNRR':esc(mis.toUpperCase())}</span><br><span class="mono">${eurM(v)}</span>${p.pop?` <span class="m">· ${nf(v/p.pop)} €/ab · ${nf(+p.pn_n||0)} progetti</span>`:''}`;}
     case 'rin-fill':{const c=byCode.get(p.c)?.properties,kw=+p[rin+'_kw'];return `<b>${esc(c?.n)}</b><span class="m">${esc(c?.p)} · ${RIN[rin].toLowerCase()}</span><br>${p[rin+'_kw']!=null?`<span class="mono">${kw>=1000?nf(kw/1000,1)+' MW':nf(kw)+' kW'}</span> <span class="m">· ${nf(+p[rin+'_n'])} impianti${p.pop?` · ${nf(kw*1000/p.pop)} W/ab`:''}</span>`:'<span class="m">senza dato</span>'}`;}
     case 'comuni-fill':{const c=byCode.get(p.c)?.properties;return `<b>${esc(c?.n)}</b><span class="m">${esc(c?.p)} · ${esc(c?.r)}</span><br>${p.rv!=null?`<span class="mono">${nf(+p.rv)} €</span> <span class="m">reddito medio</span>`:'<span class="m">senza dato</span>'}`;}
@@ -590,6 +630,8 @@ function pointHtml(f){
     case 'centrali':return `${x}<h3>${esc(p.n)}</h3><div class="sub">${esc(SRC[p.f]?.[1])} · ${esc(p.t)}</div><dl><dt>Potenza</dt><dd class="mono">${nf(+p.mw,1)} MW</dd><dt>Entrata in esercizio</dt><dd class="mono">${esc(p.a||'n.d.')}</dd></dl><div class="src">powerplantmatching (PyPSA) · CC BY 4.0</div>`;
     case 'carburanti':{const r=k=>p[k]!=null&&p[k]!==''?`<dt>${FUEL[k]}</dt><dd class="mono">${eur(+p[k])} €${D.fuelMed[k]?` <span style="color:${+p[k]<=D.fuelMed[k]?'var(--down)':'var(--up)'}">${+p[k]<=D.fuelMed[k]?'−':'+'}${nf(Math.abs(+p[k]-D.fuelMed[k])*100,1)} cent</span>`:''}</dd>`:'';
       return `${x}<h3>${esc(p.br||'Impianto')}</h3><div class="sub">${esc(p.c)}${p.p?` (${esc(p.p)})`:''} · self, scarto dalla mediana nazionale</div><dl>${r('b')}${r('g')}${r('gpl')}${r('met')}</dl><div class="src">MIMIT · prezzi comunicati, estrazione ${D.dC} · IODL 2.0</div>`;}
+    case 'incendi':return `${x}<h3>Rilevamento satellitare</h3><div class="sub">${when(p.t)} (ora italiana)</div><dl><dt>Potenza radiativa</dt><dd class="mono">${nf(+p.f||0,1)} MW</dd><dt>Affidabilità</dt><dd>${p.c==='h'?'alta':p.c==='l'?'bassa':'nominale'}</dd></dl><p class="note" style="margin:8px 0 0">Può essere un incendio, un rogo agricolo o una fonte di calore industriale.</p><div class="src">NASA FIRMS · VIIRS</div>`;
+    case 'stazioni':case 'aeroporti':case 'porti':case 'ospedali':return `${x}<h3>${esc(p.n)}</h3><div class="sub">${{stazioni:'Stazione ferroviaria',aeroporti:'Aeroporto',porti:'Porto o terminal',ospedali:p.e==='yes'?'Ospedale con pronto soccorso indicato':'Ospedale'}[f.layer.id]}</div><dl>${p.i?`<dt>IATA / ICAO</dt><dd class="mono">${esc(p.i)} / ${esc(p.o)}</dd>`:p.o?`<dt>Gestore</dt><dd>${esc(p.o)}</dd>`:''}${p.b?`<dt>Posti letto</dt><dd class="mono">${esc(p.b)}</dd>`:''}</dl><div class="src">© OpenStreetMap contributors · ODbL</div>`;
     case 'colonnine':return `${x}<h3>${esc(p.c)}</h3><div class="sub">${esc(p.n)}</div><dl><dt>Punti di ricarica</dt><dd class="mono">${esc(p.e)}</dd><dt>Potenza massima</dt><dd class="mono">${esc(p.kw)} kW</dd></dl><div class="src">PUN · istantanea settembre 2024 (onData)</div>`;
     default:return `${x}<h3>Magnitudo ${nf(+p.m,1)} <span style="color:var(--mut);font-weight:400;font-size:13px">${esc(p.mt)}</span></h3><div class="sub">${esc(p.l)}</div><dl><dt>Ora italiana</dt><dd class="mono">${when(p.t)}</dd><dt>Profondità</dt><dd class="mono">${nf(+p.dp,1)} km</dd></dl><div class="src">INGV · CC BY 4.0</div>`;
   }
@@ -678,12 +720,16 @@ $('.ph h2').addEventListener('click',()=>{if(innerWidth<=700)$('#panel').classLi
 /* ---------- avvio ---------- */
 (async()=>{
   try{
-    const [metaT,topo,red,carb,terr,cent,col,rinT,pnT,poT]=await Promise.all(Object.values(FILES).map(load));
+    const [metaT,topo,red,carb,terr,cent,col,rinT,pnT,poT,incT,staT,aerT,porT,ospT]=await Promise.all(Object.values(FILES).map(load));
     const meta=JSON.parse(metaT), dd=(iso,o)=>new Date(iso).toLocaleDateString('it-IT',{timeZone:'Europe/Rome',...o});
     D.dC=dd(meta.carburanti.estrazione+'T12:00:00Z',{day:'numeric',month:'short',year:'numeric'}); D.dCs=dd(meta.carburanti.estrazione+'T12:00:00Z',{day:'numeric',month:'short'});
     D.tRange=dd(meta.terremoti.da,{day:'numeric',month:'short'})+' – '+dd(meta.terremoti.a,{day:'numeric',month:'short',year:'numeric'});
     $('#fc-d').textContent=D.dC; $('#fpo-d').textContent=new Date(meta.popolazione.al+'T12:00:00Z').toLocaleDateString('it-IT',{day:'numeric',month:'long',year:'numeric'}); $('#fp-d').textContent=new Date(meta.pnrr.estrazione+'T12:00:00Z').toLocaleDateString('it-IT',{day:'numeric',month:'long',year:'numeric'}); $('#fr-d') && ($('#fr-d').textContent=new Date(meta.rinnovabili.aggiornato+'T12:00:00Z').toLocaleDateString('it-IT',{day:'numeric',month:'long',year:'numeric'})); $('#ft-d').textContent=D.tRange+', aggiornato alle '+new Date(meta.terremoti.a).toLocaleTimeString('it-IT',{timeZone:'Europe/Rome',hour:'2-digit',minute:'2-digit'});
     D.red=new Map(csv(red).map(r=>[r.c,{r:+r.reddito,k:+r.contribuenti}]));
+    const P=t=>csv(t).map(d=>({...d,lat:+d.lat,lon:+d.lon}));
+    D.sta=P(staT);D.aer=P(aerT);D.por=P(porT);D.osp=P(ospT).filter(o=>!/^\d+$/.test(o.name));
+    {const now=Date.parse(meta.incendi.a);D.inc=P(incT).map(d=>({...d,frp:num(d.frp),age:(now-Date.parse(d.t.replace('Z',':00Z')))/36e5}));}
+    D.dOsm=new Date(meta.osm.aggiornato+'T12:00:00Z').toLocaleDateString('it-IT',{day:'numeric',month:'long',year:'numeric'});
     D.po=new Map(csv(poT).map(r=>[r.c,{pop:+r.pop,eta:+r.eta,vec:num(r.vecchiaia),u15:+r.u15,o65:+r.o65,var:num(r.var)}]));
     {let P=0,E=0,U=0,O=0,P0=0,V=0;for(const o of D.po.values()){P+=o.pop;E+=o.eta*o.pop;U+=o.u15*o.pop;O+=o.o65*o.pop;if(o.var!=null){V+=o.pop;P0+=o.pop/(1+o.var/100);}}
      D.poNaz={pop:P,eta:E/P,vec:O/U*100,var:(V/P0-1)*100};}
@@ -715,7 +761,7 @@ $('.ph h2').addEventListener('click',()=>{if(innerWidth<=700)$('#panel').classLi
     $('#k3').innerHTML=`${eur(D.fuelMed.g)}<small>€/l</small><span class="d">mediana ${D.dCs}</span>`;
     $('#k4').innerHTML=`${tt.length}<span class="d">max M ${nf(D.kpi.tMax.mag,1)}</span>`;
     $('#k5').innerHTML=`${nf(D.rinTot.tot_kw/1e6,1)}<small>GW</small><span class="d">${nf(D.rinTot.sol_n/1e6,2)} M impianti FV</span>`;
-    buildPanel({popolazione:nf(D.po.size),pnrr:nf(D.pn.size),rinnovabili:nf(D.rin.size),reddito:nf(D.red.size),centrali:nf(D.cent.length),carburanti:nf(D.carb.length),colonnine:nf(D.col.length),terremoti:nf(tt.length)});
+    buildPanel({stazioni:nf(D.sta.length),aeroporti:nf(D.aer.length),porti:nf(D.por.length),incendi:nf(D.inc.length),ospedali:nf(D.osp.length),popolazione:nf(D.po.size),pnrr:nf(D.pn.size),rinnovabili:nf(D.rin.size),reddito:nf(D.red.size),centrali:nf(D.cent.length),carburanti:nf(D.carb.length),colonnine:nf(D.col.length),terremoti:nf(tt.length)});
     initMap(JSON.parse(topo));
   }catch(err){$('#load').innerHTML=`<div><b>Non riesco a caricare i dati</b>${esc(err.message)}</div>`;}
 })();

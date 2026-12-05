@@ -58,7 +58,7 @@ def main(which):
             lat = e.get("lat") or e.get("center", {}).get("lat")
             lon = e.get("lon") or e.get("center", {}).get("lon")
             t = e.get("tags", {})
-            if lat is None or not t.get("name"):
+            if lat is None or not t.get("name") or t["name"].strip().isdigit():
                 continue
             key = (t["name"].lower(), round(lat, 2), round(lon, 2))
             if key in seen:  # stesso luogo mappato come nodo e come area

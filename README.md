@@ -14,6 +14,8 @@ Mappa interattiva dell'Italia ispirata a SpainOS: un'unica mappa con livelli di 
 | Rinnovabili per comune (7.896): impianti e potenza per fonte | [GSE Atlaimpianti](https://atla.gse.it/atlaimpianti/project/Atlaimpianti_Internet.html), servizio cartografico pubblico | quando il GSE aggiorna (ora: 21/10/2026) | GSE |
 | Centrali elettriche (1.128) | [PyPSA/powerplantmatching](https://github.com/PyPSA/powerplantmatching) | dicembre 2026 | CC BY 4.0 |
 | Punti di ricarica (20.186 stazioni) | PUN via [ondata/rete_ricarica_veicoli_elettrici](https://github.com/ondata/rete_ricarica_veicoli_elettrici) | **settembre 2024** | termini PUN |
+| Incendi e anomalie termiche, ultimi 7 giorni | NASA FIRMS, VIIRS | ogni ora | uso libero con citazione |
+| Stazioni, aeroporti, porti, ospedali | OpenStreetMap (Overpass) | ogni mese | ODbL |
 | Confini comuni, province, regioni | ISTAT 1/1/2026 via [openpolis/geojson-italy](https://github.com/openpolis/geojson-italy) | 2026 | CC BY 4.0 |
 
 ## Struttura

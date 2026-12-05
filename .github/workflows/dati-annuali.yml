@@ -1,0 +1,35 @@
+name: Dati annuali (ISTAT)
+
+on:
+  schedule:
+    - cron: "23 4 1 * *"   # il primo di ogni mese: ISTAT pubblica la popolazione al 1° gennaio una volta l'anno
+  workflow_dispatch:
+    inputs:
+      modo:
+        description: "esplora oppure costruisci"
+        default: costruisci
+
+permissions:
+  contents: write
+
+jobs:
+  istat:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - name: Esplora
+        if: github.event.inputs.modo == 'esplora'
+        run: python3 scripts/istat.py esplora
+      - name: Popolazione per età
+        if: github.event.inputs.modo != 'esplora'
+        run: python3 scripts/istat.py
+      - name: Salva
+        if: github.event.inputs.modo != 'esplora'
+        run: |
+          git add site/data
+          if git diff --cached --quiet; then echo "Nessuna novità"; else
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git commit -m "Dati ISTAT: popolazione per età dei comuni"
+            git pull --rebase -q && git push
+          fi

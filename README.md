@@ -9,6 +9,7 @@ Mappa interattiva dell'Italia ispirata a SpainOS: un'unica mappa con livelli di 
 | Reddito medio IRPEF per comune (7.890) | MEF, Dipartimento delle Finanze, via [PalermoHub/potere_d-acquisto_reale](https://github.com/PalermoHub/potere_d-acquisto_reale) | anno d'imposta 2024 | CC BY 4.0 |
 | Distributori e prezzi self (~20.800 impianti) | MIMIT Osservaprezzi | ogni giorno | IODL 2.0 |
 | Terremoti M ≥ 2, ultimi 30 giorni | INGV, servizio FDSN | ogni ora | CC BY 4.0 |
+| Rinnovabili per comune (7.896): impianti e potenza per fonte | [GSE Atlaimpianti](https://atla.gse.it/atlaimpianti/project/Atlaimpianti_Internet.html), servizio cartografico pubblico | quando il GSE aggiorna (ora: 21/10/2026) | GSE |
 | Centrali elettriche (1.128) | [PyPSA/powerplantmatching](https://github.com/PyPSA/powerplantmatching) | dicembre 2026 | CC BY 4.0 |
 | Punti di ricarica (20.186 stazioni) | PUN via [ondata/rete_ricarica_veicoli_elettrici](https://github.com/ondata/rete_ricarica_veicoli_elettrici) | **settembre 2024** | termini PUN |
 | Confini comuni, province, regioni | ISTAT 1/1/2026 via [openpolis/geojson-italy](https://github.com/openpolis/geojson-italy) | 2026 | CC BY 4.0 |
@@ -29,8 +30,9 @@ scripts/update_live.py  aggiorna carburanti (MIMIT) e terremoti (INGV) dalle fon
 La GitHub Action `aggiorna.yml` gira ogni ora (minuto 7):
 1. scarica i terremoti M ≥ 2 degli ultimi 30 giorni dall'INGV;
 2. scarica anagrafica e prezzi del MIMIT (nuovi una volta al giorno, la mattina);
-3. se è arrivata una nuova estrazione carburanti fa un commit dei dati;
-4. pubblica `site/` su GitHub Pages.
+3. controlla se il GSE ha aggiornato l'Atlaimpianti e, solo in quel caso, riscarica le rinnovabili per comune;
+4. se sono arrivati carburanti o rinnovabili nuovi fa un commit dei dati;
+5. pubblica `site/` su GitHub Pages.
 
 Se una fonte non risponde, il file precedente resta e il sito si pubblica comunque.
 `site/data/meta.json` tiene le date delle estrazioni, che la pagina mostra in legenda e nelle fonti.
@@ -41,11 +43,11 @@ Avvio locale: `cd site && python3 -m http.server 8000` e apri http://localhost:8
 
 ## Limiti noti
 
-- **Colonnine**: l'unica estrazione completa scaricabile della PUN è del settembre 2024 (48.916 punti). La PUN oggi ne conta 82.957. Serve uno scraper aggiornato.
-- **Centrali**: powerplantmatching copre gli impianti grandi e medi; il fotovoltaico diffuso (GSE Atlaimpianti) manca.
+- **Colonnine**: l'unica estrazione completa scaricabile della PUN è del settembre 2024 (48.916 punti). La PUN oggi ne conta 82.957, ma il servizio ArcGIS che le esponeva (`IdR_latest_ready`) ora richiede un token: serve chiedere al GSE l'accesso ai dati aperti.
+- **Centrali**: powerplantmatching copre gli impianti grandi e medi, uno per uno; il fotovoltaico diffuso è nel livello Rinnovabili per comune (GSE).
 - **Reddito**: media per contribuente, non coincide con la media ufficiale MEF (25.820 €), calcolata su un'altra base.
 
 ## Prossimi passi
 
-1. Scraper aggiornato della PUN per le colonnine.
+1. Colonnine aggiornate: richiesta di accesso ai dati PUN al GSE.
 2. Nuovi livelli: popolazione ISTAT, opere pubbliche (Cantieri Verona → nazionale), treni, qualità dell'aria.

@@ -79,11 +79,16 @@ def main():
     anno = max(max(v) for k, v in dis.items() if k == "IT")
     base = 2019
     nomi = nomi_aree()
-    prov = {a for a in dis if re.fullmatch(r"IT[C-G]\w\w|IT1\d\d", a) and len(a) == 5}
+    # province: NUTS3 (5 caratteri) e nuove province ISTAT (IT1xx); Bolzano e Trento sono NUTS2 (ITD1, ITD2)
+    prov = {a for a in dis if re.fullmatch(r"IT[C-G]\w\w|IT1\d\d", a)} | ({"ITD1", "ITD2"} & set(dis))
     pern = {}
     for a in prov:
         if a in nomi:
             pern[norm(nomi[a])] = a
+    for alias, a in {"bolzano": "ITD1", "trento": "ITD2"}.items():
+        pern.setdefault(alias, a)
+    for k in list(pern):
+        pern.setdefault(k.replace("di", "", 1) if k.startswith("reggiodi") else k, pern[k])  # Reggio di Calabria
     print("province con dato:", len(prov), "con nome:", len(pern))
 
     rows = list(csv.reader(io.StringIO(get(ELENCO).decode("latin-1")), delimiter=";"))
@@ -92,7 +97,12 @@ def main():
     ip = next(i for i, x in enumerate(h) if x.startswith("Denominazione dell'Unit"))
     ist = next(i for i, x in enumerate(h) if x.startswith("Codice Provincia (Storico)"))
     topo = json.loads((OUT / "italia.topo.json").read_text())
-    geo = {g["properties"]["c"] for g in topo["objects"]["comuni"]["geometries"]}
+    gp = {g["properties"]["c"]: g["properties"] for g in topo["objects"]["comuni"]["geometries"]}
+    geo = set(gp)
+    byname = {}
+    for c, g in gp.items():
+        byname.setdefault((g["rc"], norm(g["n"])), []).append(c)
+    idn = next(i for i, x in enumerate(h) if x.startswith("Denominazione in italiano"))
 
     # provincia storica -> area ISTAT: per nome; i codici storici delle province sarde/nuove si risolvono col nome
     storico = {}
@@ -110,8 +120,11 @@ def main():
                 a = a or pern.get(n)
         if a is None:
             senza.add(r[ip]); continue
-        if c not in geo:
-            persi += 1; continue
+        if c not in geo:  # comuni ricodificati (es. Sardegna 2026): stesso nome nella stessa regione
+            cand = byname.get((r[0].zfill(2), norm(r[idn])), [])
+            if len(cand) != 1:
+                persi += 1; continue
+            c = cand[0]
         f = lambda s, y: (f"{s[a][y]:.1f}" if a in s and y in s[a] else "")
         out.append([c, a, f(dis, anno), f(dis, base), f(occ, anno), f(giov, anno)])
     print("comuni:", len(out), "fuori mappa:", persi, "province senza dato:", sorted(senza))

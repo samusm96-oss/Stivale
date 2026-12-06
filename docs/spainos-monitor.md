@@ -42,4 +42,4 @@ Prossimi candidati (fonti italiane aperte, in ordine di valore/fattibilità):
 3. ~~Incendi attivi (NASA FIRMS)~~ fatto il 5/12; allerte GDACS.
 4. ~~Aree protette (EUAP/Natura 2000)~~ fatto il 6/12; ~~rischio idrogeologico per comune (ISPRA IdroGEO)~~ fatto il 6/12.
 5. ~~Aeroporti, porti, stazioni, ospedali (OpenStreetMap)~~ fatto il 5/12; ~~farmacie (Ministero della Salute)~~ fatto il 6/12; autovelox, scuole.
-6. ~~Lavoro per provincia (ISTAT forze di lavoro)~~ fatto il 6/12; sanità, Parlamento.
+6. ~~Lavoro per provincia (ISTAT forze di lavoro)~~ fatto il 6/12; ~~sanità territoriale (Ministero della Salute)~~ fatto il 6/12; Parlamento.

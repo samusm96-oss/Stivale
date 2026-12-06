@@ -75,11 +75,11 @@ button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid var(-
     <a data-view="trasporti"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="4" y="3" width="11" height="18" rx="2"/><path d="M15 9h2a2 2 0 0 1 2 2v5a1.5 1.5 0 0 0 3 0V8l-3-3M8 7h3"/></svg>Trasporti<i></i></a>
     <a data-view="opere"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 20h16M6 20V10l6-4 6 4v10M10 20v-5h4v5"/></svg>Opere pubbliche<i></i></a>
     <a data-view="servizi"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M10 4h4v6h6v4h-6v6h-4v-6H4v-4h6z"/></svg>Servizi<i></i></a>
+    <a data-view="sanita"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 20s-7-4.3-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.7-7 10-7 10z"/><path d="M12 9.5v5M9.5 12h5"/></svg>Sanità<i></i></a>
     <a data-view="aria"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 9h11a3 3 0 1 0-3-3M4 13h15a3 3 0 1 1-3 3M4 17h7"/></svg>Ambiente<i></i></a>
     <a data-view="rischi"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M2 12h4l2-6 4 12 3-9 2 3h5"/></svg>Rischi<i></i></a>
     <h4>In arrivo</h4>
     <a class="soon">Ritardi dei treni<em>presto</em></a>
-    <a class="soon">Sanità<em>presto</em></a>
     <a class="soon">Parlamento<em>presto</em></a>
   </nav>
   <div class="foot"><span>Solo dati aperti</span><button type="button" data-open="fonti">Fonti e licenze</button></div>
@@ -303,6 +303,7 @@ button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid var(-
       <div class="src-i"><h3>Lavoro per provincia</h3><p>Tassi di disoccupazione (15-74 anni e 15-24 anni) e di occupazione (15-64 anni), media annua della Rilevazione sulle forze di lavoro, dall'<a href="https://esploradati.istat.it/" target="_blank" rel="noopener">API SDMX di ISTAT</a>. Le stime sono provinciali e usano le province storiche: ogni comune riceve il valore della sua provincia secondo l'Elenco dei comuni ISTAT, per questo le nuove province sarde del 2026 mostrano i valori delle vecchie. Per le province piccole l'errore campionario è ampio: le differenze di un punto non sono significative.</p><p class="meta">CC BY 4.0 · controllato ogni settimana, ISTAT aggiorna una volta l'anno</p></div>
       <div class="src-i"><h3>Frane e alluvioni per comune</h3><p>Indicatori di rischio idrogeologico dell'<a href="https://idrogeo.isprambiente.it/" target="_blank" rel="noopener">ISPRA, piattaforma IdroGEO</a>: residenti e superficie nelle aree a pericolosità da frana elevata e molto elevata (P3+P4, mosaicatura nazionale dei Piani di assetto idrogeologico) e nelle aree a pericolosità idraulica media (P2, alluvioni con tempo di ritorno tra 100 e 200 anni). Residenti dal censimento ISTAT 2021. Le classi dipendono dalle mappe delle Autorità di bacino, che non sono omogenee: due comuni simili possono differire per come sono state mappate le aree.</p><p class="meta">CC BY 4.0 · riletto due volte l'anno</p></div>
       <div class="src-i"><h3>Aree protette e Natura 2000</h3><p>Parchi nazionali e regionali, riserve, aree marine e altre aree dell'Elenco ufficiale delle aree protette (EUAP) e siti della Rete Natura 2000 (ZSC/SIC e ZPS), dalla cartografia del Ministero dell'Ambiente nella copia pubblicata come <a href="https://services2.arcgis.com/pROHh69WvVijk4nR/ArcGIS/rest/services" target="_blank" rel="noopener">servizio cartografico aperto dal GSE</a>. L'elenco EUAP ufficiale è fermo al 6° aggiornamento (2010), le aree istituite dopo possono mancare. Confini semplificati a circa 150 m; la quota di territorio protetto è calcolata unendo le aree, senza contare due volte quelle sovrapposte, e solo sulla terraferma.</p><p class="meta">Riuso con citazione della fonte · controllato ogni settimana</p></div>
+      <div class="src-i"><h3>Sanità territoriale</h3><p>Dal portale <a href="https://www.dati.salute.gov.it/" target="_blank" rel="noopener">open data del Ministero della Salute</a>: medici di medicina generale, pediatri e punti di guardia medica per ASL (dataset "Strutture e attività ASL"), assegnati a ogni comune con la tabella di corrispondenza ASL-comuni; posti letto delle strutture di ricovero pubbliche e private accreditate, sommati per provincia e divisi per i residenti. Le "scelte" sono gli assistiti iscritti: il massimale ordinario è 1.500 per medico. Le ASL riorganizzate dopo l'anno dei dati restano senza valore. I grandi ospedali servono anche le province vicine, quindi i posti letto per provincia vanno letti insieme a quelli delle province intorno.</p><p class="meta">IODL 2.0 · controllato ogni settimana, il Ministero aggiorna una volta l'anno</p></div>
       <div class="src-i"><h3>Farmacie</h3><p>Elenco delle farmacie del <a href="https://www.dati.salute.gov.it/dati/dettaglioDataset.jsp?menu=dati&amp;idPag=5" target="_blank" rel="noopener">Ministero della Salute</a>: solo quelle ancora attive (senza data di chiusura). Le coordinate sono quelle del dataset e in qualche caso sono imprecise o mancano; le farmacie senza posizione valida non sono in mappa.</p><p class="meta">IODL 2.0 · aggiornato ogni settimana</p></div>
       <div class="src-i"><h3>Confini amministrativi</h3><p>Comuni, province e regioni ISTAT al 1° gennaio 2026, dal repository <a href="https://github.com/openpolis/geojson-italy" target="_blank" rel="noopener">geojson-italy</a> di Openpolis, semplificati per il web.</p><p class="meta">Licenza: CC BY 4.0 (ISTAT)</p></div>
     </div>
@@ -345,8 +346,8 @@ const nf=(v,d=0)=>v==null||isNaN(v)?'–':v.toLocaleString('it-IT',{minimumFract
 const eur=v=>nf(v,3).replace(/,(\d{3})$/,',$1');
 
 /* ---------- caricamento con avanzamento ---------- */
-const FILES={meta:'data/meta.json',topo:'data/italia.topo.json',red:'data/reddito.csv',carb:'data/carburanti.csv',terr:'data/terremoti.csv',cent:'data/centrali.csv',col:'data/colonnine.csv',rin:'data/rinnovabili.csv',pnrr:'data/pnrr.csv',pop:'data/popolazione.csv',inc:'data/incendi.csv',sta:'data/stazioni.csv',aer:'data/aeroporti.csv',por:'data/porti.csv',osp:'data/ospedali.csv',tst:'data/treni_stazioni.csv',tre:'data/treni_rete.json',aria:'data/aria.csv',lav:'data/lavoro.csv',lava:'data/lavoro_aree.json',idg:'data/idrogeo.csv',far:'data/farmacie.csv'};
-const OPT=new Set(['lav','lava','idg','far']);
+const FILES={meta:'data/meta.json',topo:'data/italia.topo.json',red:'data/reddito.csv',carb:'data/carburanti.csv',terr:'data/terremoti.csv',cent:'data/centrali.csv',col:'data/colonnine.csv',rin:'data/rinnovabili.csv',pnrr:'data/pnrr.csv',pop:'data/popolazione.csv',inc:'data/incendi.csv',sta:'data/stazioni.csv',aer:'data/aeroporti.csv',por:'data/porti.csv',osp:'data/ospedali.csv',tst:'data/treni_stazioni.csv',tre:'data/treni_rete.json',aria:'data/aria.csv',lav:'data/lavoro.csv',lava:'data/lavoro_aree.json',idg:'data/idrogeo.csv',far:'data/farmacie.csv',san:'data/sanita.csv'};
+const OPT=new Set(['lav','lava','idg','far','san']);
 const TOTAL=8.6e6; let got=0;
 async function load(u){
   const r=await fetch(u); if(!r.ok) throw new Error(u+' '+r.status);
@@ -399,6 +400,12 @@ const IG={fr:{t:'Residenti a rischio frana',u:'% in aree a pericolosità elevata
  aal:{t:'Territorio alluvionabile',u:'% della superficie, P2',C:IG_AL}};
 const IG_T=[.5,1,2.5,5,10,20,35,60];
 let igm='fr';
+const SA_W=['#13201c','#1b2f2a','#243f38','#2e5047','#3a6257','#4a7568','#5f8a7c','#7aa293','#a1c2b5'];
+const SA={mmg:{t:'Assistiti per medico di base',u:'scelte per medico di medicina generale, per ASL',T:[1000,1100,1200,1250,1300,1350,1400,1500],C:LA_SEQ,d:0,s:'ASL'},
+ ped:{t:'Bambini per pediatra',u:'scelte per pediatra di libera scelta, per ASL',T:[700,780,840,880,920,960,1000,1100],C:LA_SEQ,d:0,s:'ASL'},
+ gm:{t:'Guardia medica',u:'punti ogni 100.000 residenti, per ASL',T:[3,5,7,9,12,15,20,30],C:SA_W,d:1,s:'ASL'},
+ pl:{t:'Posti letto ospedalieri',u:'ogni 1.000 residenti, per provincia',T:[2,2.5,3,3.3,3.6,4,4.5,5.5],C:SA_W,d:2,s:'provincia'}};
+let sam='mmg';
 const AP={PNZ:['#2fbf5f','Parco nazionale'],PNZ_m:['#2fbf5f','Parco nazionale'],PNR:['#8fd36b','Parco regionale'],RNS:['#c9dd5a','Riserva statale'],RNR:['#c9dd5a','Riserva regionale'],RNR_m:['#3fb5d0','Riserva regionale marina'],MAR:['#3fb5d0','Area marina protetta'],GAPN:['#3fb5d0','Parco sommerso'],AANP:['#7fa889','Altra area protetta']};
 const apC=['match',['get','t'],...Object.entries(AP).flatMap(([k,[c]])=>[k,c]),'#7fa889'];
 const N2K={s:'ZSC / SIC (habitat)',z:'ZPS (uccelli)',c:'ZSC e ZPS insieme'};
@@ -427,13 +434,14 @@ const LAYERS=[
  {id:'incendi',g:'Rischi',t:'Incendi e anomalie termiche (7 giorni)',c:'#ff7a1a',icon:'🔥'},
  {id:'idrogeo',g:'Rischi',t:'Frane e alluvioni per comune',c:IG_AL[6],icon:'≈'},
  {id:'ospedali',g:'Servizi',t:'Ospedali',c:'#ff5c8a',icon:'+'},
+ {id:'sanita',g:'Servizi',t:'Sanità territoriale',c:SA_W[6],icon:'+'},
  {id:'farmacie',g:'Servizi',t:'Farmacie',c:'#3fd07a',icon:'+'},
  {id:'terremoti',g:'Rischi',t:'Terremoti (30 giorni)',c:'#ff5a4e',icon:'〰'}];
-const VIEWS={riepilogo:['reddito','terremoti'],economia:['reddito'],lavoro:['lavoro'],energia:['rinnovabili'],opere:['pnrr'],societa:['popolazione'],trasporti:['treni','aeroporti','porti'],aria:['aree','aria'],rischi:['idrogeo','terremoti','incendi'],servizi:['ospedali','farmacie']};
-const on=new Set(VIEWS.riepilogo); const CHORO=['reddito','rinnovabili','pnrr','popolazione','lavoro','idrogeo']; let pom='eta', mis='pnrr', rin='tot', fuel='b', D={}, comuni, byCode=new Map(), map;
+const VIEWS={riepilogo:['reddito','terremoti'],economia:['reddito'],lavoro:['lavoro'],energia:['rinnovabili'],opere:['pnrr'],societa:['popolazione'],trasporti:['treni','aeroporti','porti'],aria:['aree','aria'],rischi:['idrogeo','terremoti','incendi'],servizi:['ospedali','farmacie'],sanita:['sanita','ospedali']};
+const on=new Set(VIEWS.riepilogo); const CHORO=['reddito','rinnovabili','pnrr','popolazione','lavoro','idrogeo','sanita']; let pom='eta', mis='pnrr', rin='tot', fuel='b', D={}, comuni, byCode=new Map(), map;
 
 /* ---------- pannello livelli ---------- */
-const ICONS={aree:'<path d="M12 3 6 12h3l-4 6h14l-4-6h3z" stroke="#0b0c0e" stroke-width="1.8" fill="none" stroke-linejoin="round"/><path d="M12 18v3" stroke="#0b0c0e" stroke-width="1.8"/>',lavoro:'<rect x="3.5" y="7.5" width="17" height="12" rx="2" stroke="#0b0c0e" stroke-width="1.9" fill="none"/><path d="M9 7.5V5.5h6v2M3.5 12.5h17" stroke="#0b0c0e" stroke-width="1.9" fill="none"/>',idrogeo:'<path d="M3 18 9 8l3.5 5L15 9l6 9z" stroke="#0b0c0e" stroke-width="1.9" fill="none" stroke-linejoin="round"/><path d="M3 21c2-1.3 4-1.3 6 0s4 1.3 6 0 4-1.3 6 0" stroke="#0b0c0e" stroke-width="1.7" fill="none"/>',farmacie:'<path d="M10 4h4v6h6v4h-6v6h-4v-6H4v-4h6z" fill="#0b0c0e"/>',aria:'<path d="M4 9h11a3 3 0 1 0-3-3M4 13h15a3 3 0 1 1-3 3M4 17h7" stroke="#0b0c0e" stroke-width="1.9" fill="none" stroke-linecap="round"/>',treni:'<rect x="7" y="4" width="10" height="12" rx="2" stroke="#0b0c0e" stroke-width="1.8" fill="none"/><path d="M7 11h10M9 19l-1.5 2M15 19l1.5 2M9.5 14h.01M14.5 14h.01" stroke="#0b0c0e" stroke-width="1.8"/>',aeroporti:'<path d="M21 15.5 13.5 11V5.5a1.5 1.5 0 0 0-3 0V11L3 15.5v2l7.5-2.3V19L8.5 20.5V22l3.5-1 3.5 1v-1.5L13.5 19v-3.8l7.5 2.3z" fill="#0b0c0e"/>',porti:'<circle cx="12" cy="5" r="2" stroke="#0b0c0e" stroke-width="1.8" fill="none"/><path d="M12 7v14M5 13a7 7 0 0 0 14 0M8 10h8" stroke="#0b0c0e" stroke-width="1.8" fill="none"/>',incendi:'<path d="M12 3c1 3.5 5 5.5 5 10a5 5 0 0 1-10 0c0-2.5 1.5-4 2.5-5 .3 1.6 1 2.5 2 3 .5-2.5.5-5.5.5-8z" fill="#0b0c0e"/>',ospedali:'<path d="M10 5h4v5h5v4h-5v5h-4v-5H5v-4h5z" fill="#0b0c0e"/>',popolazione:'<circle cx="9" cy="9" r="3" fill="#0b0c0e"/><circle cx="16" cy="10" r="2.4" fill="#0b0c0e"/><path d="M3.5 18c.6-3 2.8-4.5 5.5-4.5s4.9 1.5 5.5 4.5M14 14.2c2.6-.4 4.7.9 5.3 3.8" stroke="#0b0c0e" stroke-width="1.8" fill="none"/>',pnrr:'<path d="M4 19h16M6 19V9l6-4 6 4v10M10 19v-5h4v5" stroke="#0b0c0e" stroke-width="1.9" fill="none"/>',rinnovabili:'<circle cx="12" cy="12" r="3.5" fill="#0b0c0e"/><path d="M12 4v2.5M12 17.5V20M4 12h2.5M17.5 12H20M6.3 6.3l1.8 1.8M15.9 15.9l1.8 1.8M6.3 17.7l1.8-1.8M15.9 8.1l1.8-1.8" stroke="#0b0c0e" stroke-width="1.8"/>',reddito:'<path d="M15 7a5 5 0 1 0 0 10M6 10.5h7M6 13.5h7" stroke="#0b0c0e" stroke-width="2.2" fill="none" stroke-linecap="round"/>',centrali:'<path d="M13 5 8 13h4l-1 6 5-8h-4z" fill="#0b0c0e"/>',carburanti:'<path d="M7 18V7a1 1 0 0 1 1-1h5a1 1 0 0 1 1 1v11M6 18h9M9 9h3M14 10h1.5a1 1 0 0 1 1 1v4a1 1 0 0 0 2 0V9l-2-2" stroke="#0b0c0e" stroke-width="1.8" fill="none"/>',colonnine:'<path d="M9 5v4M15 5v4M7 9h10v3a5 5 0 0 1-10 0zM12 17v3" stroke="#0b0c0e" stroke-width="1.8" fill="none"/>',terremoti:'<path d="M4 12h3l2-5 3 10 2-7 1.5 2H20" stroke="#0b0c0e" stroke-width="2" fill="none"/>'};
+const ICONS={sanita:'<path d="M12 20s-7-4.3-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.7-7 10-7 10z" stroke="#0b0c0e" stroke-width="1.8" fill="none"/><path d="M12 9.5v5M9.5 12h5" stroke="#0b0c0e" stroke-width="1.8"/>',aree:'<path d="M12 3 6 12h3l-4 6h14l-4-6h3z" stroke="#0b0c0e" stroke-width="1.8" fill="none" stroke-linejoin="round"/><path d="M12 18v3" stroke="#0b0c0e" stroke-width="1.8"/>',lavoro:'<rect x="3.5" y="7.5" width="17" height="12" rx="2" stroke="#0b0c0e" stroke-width="1.9" fill="none"/><path d="M9 7.5V5.5h6v2M3.5 12.5h17" stroke="#0b0c0e" stroke-width="1.9" fill="none"/>',idrogeo:'<path d="M3 18 9 8l3.5 5L15 9l6 9z" stroke="#0b0c0e" stroke-width="1.9" fill="none" stroke-linejoin="round"/><path d="M3 21c2-1.3 4-1.3 6 0s4 1.3 6 0 4-1.3 6 0" stroke="#0b0c0e" stroke-width="1.7" fill="none"/>',farmacie:'<path d="M10 4h4v6h6v4h-6v6h-4v-6H4v-4h6z" fill="#0b0c0e"/>',aria:'<path d="M4 9h11a3 3 0 1 0-3-3M4 13h15a3 3 0 1 1-3 3M4 17h7" stroke="#0b0c0e" stroke-width="1.9" fill="none" stroke-linecap="round"/>',treni:'<rect x="7" y="4" width="10" height="12" rx="2" stroke="#0b0c0e" stroke-width="1.8" fill="none"/><path d="M7 11h10M9 19l-1.5 2M15 19l1.5 2M9.5 14h.01M14.5 14h.01" stroke="#0b0c0e" stroke-width="1.8"/>',aeroporti:'<path d="M21 15.5 13.5 11V5.5a1.5 1.5 0 0 0-3 0V11L3 15.5v2l7.5-2.3V19L8.5 20.5V22l3.5-1 3.5 1v-1.5L13.5 19v-3.8l7.5 2.3z" fill="#0b0c0e"/>',porti:'<circle cx="12" cy="5" r="2" stroke="#0b0c0e" stroke-width="1.8" fill="none"/><path d="M12 7v14M5 13a7 7 0 0 0 14 0M8 10h8" stroke="#0b0c0e" stroke-width="1.8" fill="none"/>',incendi:'<path d="M12 3c1 3.5 5 5.5 5 10a5 5 0 0 1-10 0c0-2.5 1.5-4 2.5-5 .3 1.6 1 2.5 2 3 .5-2.5.5-5.5.5-8z" fill="#0b0c0e"/>',ospedali:'<path d="M10 5h4v5h5v4h-5v5h-4v-5H5v-4h5z" fill="#0b0c0e"/>',popolazione:'<circle cx="9" cy="9" r="3" fill="#0b0c0e"/><circle cx="16" cy="10" r="2.4" fill="#0b0c0e"/><path d="M3.5 18c.6-3 2.8-4.5 5.5-4.5s4.9 1.5 5.5 4.5M14 14.2c2.6-.4 4.7.9 5.3 3.8" stroke="#0b0c0e" stroke-width="1.8" fill="none"/>',pnrr:'<path d="M4 19h16M6 19V9l6-4 6 4v10M10 19v-5h4v5" stroke="#0b0c0e" stroke-width="1.9" fill="none"/>',rinnovabili:'<circle cx="12" cy="12" r="3.5" fill="#0b0c0e"/><path d="M12 4v2.5M12 17.5V20M4 12h2.5M17.5 12H20M6.3 6.3l1.8 1.8M15.9 15.9l1.8 1.8M6.3 17.7l1.8-1.8M15.9 8.1l1.8-1.8" stroke="#0b0c0e" stroke-width="1.8"/>',reddito:'<path d="M15 7a5 5 0 1 0 0 10M6 10.5h7M6 13.5h7" stroke="#0b0c0e" stroke-width="2.2" fill="none" stroke-linecap="round"/>',centrali:'<path d="M13 5 8 13h4l-1 6 5-8h-4z" fill="#0b0c0e"/>',carburanti:'<path d="M7 18V7a1 1 0 0 1 1-1h5a1 1 0 0 1 1 1v11M6 18h9M9 9h3M14 10h1.5a1 1 0 0 1 1 1v4a1 1 0 0 0 2 0V9l-2-2" stroke="#0b0c0e" stroke-width="1.8" fill="none"/>',colonnine:'<path d="M9 5v4M15 5v4M7 9h10v3a5 5 0 0 1-10 0zM12 17v3" stroke="#0b0c0e" stroke-width="1.8" fill="none"/>',terremoti:'<path d="M4 12h3l2-5 3 10 2-7 1.5 2H20" stroke="#0b0c0e" stroke-width="2" fill="none"/>'};
 function buildPanel(counts){
   const groups=[...new Set(LAYERS.map(l=>l.g))];
   $('#groups').innerHTML=groups.map(g=>`<div class="grp"><div class="gh"><div class="lbl">${g}</div></div>${LAYERS.filter(l=>l.g===g).map(l=>`
@@ -449,7 +457,7 @@ function syncChecks(){$$('#groups input').forEach(i=>i.checked=on.has(i.dataset.
 function useView(v){on.clear();VIEWS[v].forEach(x=>on.add(x));syncChecks();setView(v);apply();}
 
 /* ---------- visibilità e legende ---------- */
-const MAPL={aree:['aree-n','aree-n-line','aree-e','aree-e-line'],lavoro:['la-fill'],idrogeo:['ig-fill'],farmacie:['farmacie'],treni:['treni-rete','treni'],aria:['aria'],aeroporti:['aeroporti'],porti:['porti'],incendi:['incendi'],ospedali:['ospedali'],popolazione:['po-fill'],reddito:['comuni-fill'],rinnovabili:['rin-fill'],pnrr:['pn-fill'],centrali:['centrali'],carburanti:['carburanti'],colonnine:['colonnine'],terremoti:['terremoti-halo','terremoti']};
+const MAPL={sanita:['sa-fill'],aree:['aree-n','aree-n-line','aree-e','aree-e-line'],lavoro:['la-fill'],idrogeo:['ig-fill'],farmacie:['farmacie'],treni:['treni-rete','treni'],aria:['aria'],aeroporti:['aeroporti'],porti:['porti'],incendi:['incendi'],ospedali:['ospedali'],popolazione:['po-fill'],reddito:['comuni-fill'],rinnovabili:['rin-fill'],pnrr:['pn-fill'],centrali:['centrali'],carburanti:['carburanti'],colonnine:['colonnine'],terremoti:['terremoti-halo','terremoti']};
 let apLoading=null;
 function loadAree(){
   if(apLoading) return apLoading;
@@ -512,6 +520,15 @@ function legends(){
     h.push(`<div class="card lg"><h3>Farmacie <span class="u">· ${nf(D.far.length)}</span></h3><div class="keys"><span><i style="background:#3fd07a"></i>farmacia</span><span><i style="background:#c5e86c"></i>dispensario</span><span><i style="background:#8aa0a8"></i>succursale e altre</span></div>
     <p>Farmacie attive con coordinate nel dataset ministeriale, estrazione del ${D.dFar}${D.farMeta?.senza_coordinate?` · ${nf(D.farMeta.senza_coordinate)} senza posizione valida non sono in mappa`:''}.</p>
     <p>Fonte: Ministero della Salute · open data Farmacie · IODL 2.0</p></div>`);
+  }
+  if(on.has('sanita')&&D.san.size){
+    const M=SA[sam],N=D.saMeta;
+    h.push(`<div class="card lg"><h3>${esc(M.t)} <span class="u">· ${esc(M.u)}</span></h3>
+    <label class="sr" for="sam">Indicatore</label><select id="sam" class="sel">${Object.entries(SA).map(([k,v])=>`<option value="${k}" ${k===sam?'selected':''}>${v.t}</option>`).join('')}</select>
+    <div class="ramp">${M.C.map(c=>`<i style="background:${c}"></i>`).join('')}</div>
+    <div class="ends mono"><span>&lt; ${nf(M.T[0],M.T[0]%1?1:0)}</span><span>${nf(M.T[4],M.T[4]%1?1:0)}</span><span>&gt; ${nf(M.T[7],M.T[7]%1?1:0)}</span></div>
+    <p>Italia: <b class="mono">${nf(N.mmg)}</b> medici di base con <b class="mono">${nf(N.scelte_per_mmg)}</b> assistiti in media (massimale 1.500) · <b class="mono">${nf(N.pediatri)}</b> pediatri · <b class="mono">${nf(N.pl_1000,2)}</b> posti letto ogni 1.000 residenti</p>
+    <p>Medici e guardia medica ${N.anno_asl}, per ASL; posti letto ${N.anno_letti} (pubblici e privati accreditati) per provincia. Fonte: Ministero della Salute · open data</p></div>`);
   }
   if(on.has('pnrr')){
     const T=D.pnTot[mis];
@@ -599,6 +616,7 @@ function legends(){
   $$('[data-aq]').forEach(b=>b.addEventListener('click',()=>{aq=b.dataset.aq;paintAq();legends();}));
   $('#pom')?.addEventListener('change',e=>{pom=e.target.value;paintPo();legends();});
   $('#lav')?.addEventListener('change',e=>{lav=e.target.value;paintLa();legends();});
+  $('#sam')?.addEventListener('change',e=>{sam=e.target.value;paintSa();legends();});
   $('#igm')?.addEventListener('change',e=>{igm=e.target.value;paintIg();legends();});
 }
 const rinExpr=()=>['case',['any',['==',['get','pop'],null],['==',['get','pop'],0],['==',['get',rin+'_kw'],null]],'#2a2d33',['==',['get',rin+'_kw'],0],'#1f2126',['step',['/',['*',['get',rin+'_kw'],1000],['get','pop']],RIN_C[0],...RIN_T.flatMap((t,i)=>[t,RIN_C[i+1]])]];
@@ -610,6 +628,8 @@ function paintPo(){map.setPaintProperty('po-fill','fill-color',poExpr());}
 const laExpr=()=>{const M=LAV[lav];return ['case',['==',['get','la_'+lav],null],'#2a2d33',['step',['get','la_'+lav],M.C[0],...M.T.flatMap((t,i)=>[t,M.C[i+1]])]];};
 function paintLa(){map.setPaintProperty('la-fill','fill-color',laExpr());}
 const igExpr=()=>{const C=IG[igm].C;return ['case',['==',['get','ig_'+igm],null],'#2a2d33',['==',['get','ig_'+igm],0],'#1c1e23',['step',['get','ig_'+igm],C[0],...IG_T.flatMap((t,i)=>[t,C[i+1]])]];};
+const saExpr=()=>{const M=SA[sam];return ['case',['==',['get','sa_'+sam],null],'#2a2d33',['step',['get','sa_'+sam],M.C[0],...M.T.flatMap((t,i)=>[t,M.C[i+1]])]];};
+function paintSa(){map.setPaintProperty('sa-fill','fill-color',saExpr());}
 function paintIg(){map.setPaintProperty('ig-fill','fill-color',igExpr());}
 const pnExpr=()=>['case',['any',['==',['get','pop'],null],['==',['get','pop'],0]],'#2a2d33',['==',['coalesce',['get','p_'+mis],0],0],'#1f2126',['step',['/',['get','p_'+mis],['get','pop']],PN_C[0],...pnT().flatMap((t,i)=>[t,PN_C[i+1]])]];
 function paintPn(){map.setPaintProperty('pn-fill','fill-color',pnExpr());}
@@ -627,7 +647,7 @@ const CITIES=[['Roma',12.496,41.903],['Milano',9.19,45.464],['Napoli',14.268,40.
 function initMap(topo){
   comuni=topojson.feature(topo,topo.objects.comuni);
   for(const f of comuni.features){const P=f.properties,r=D.red.get(P.c),o=D.po.get(P.c); if(r){P.rv=r.r;P.k=r.k;} if(o){P.pop=o.pop;for(const k in POP)P['po_'+k]=o[k];} const q=D.rin.get(P.c); if(q)for(const k in RIN){P[k+'_kw']=q[k+'_kw'];P[k+'_n']=q[k+'_n'];} const z=D.pn.get(P.c); if(z){for(const k in MIS)P['p_'+k]=z[k];P.pn_n=z.n;} byCode.set(P.c,f);}
-  for(const f of comuni.features){const P=f.properties,l=D.lav.get(P.c),g=D.idg.get(P.c);if(l){P.la_dis=l.dis;P.la_giov=l.giov;P.la_occ=l.occ;P.la_dv=l.dis!=null&&l.dis0!=null?+(l.dis-l.dis0).toFixed(1):null;P.la_a=l.area;}if(g)for(const k in IG)P['ig_'+k]=g[k];}
+  for(const f of comuni.features){const P=f.properties,l=D.lav.get(P.c),g=D.idg.get(P.c);if(l){P.la_dis=l.dis;P.la_giov=l.giov;P.la_occ=l.occ;P.la_dv=l.dis!=null&&l.dis0!=null?+(l.dis-l.dis0).toFixed(1):null;P.la_a=l.area;}if(g)for(const k in IG)P['ig_'+k]=g[k];const sa=D.san.get(P.c);if(sa){for(const k in SA)P['sa_'+k]=sa[k];P.sa_asl=sa.asl;}}
   const prov=topojson.mesh(topo,topo.objects.prov,(a,b)=>a!==b), reg=topojson.mesh(topo,topo.objects.reg,(a,b)=>a!==b), coast=topojson.mesh(topo,topo.objects.reg,(a,b)=>a===b);
   const pts=(arr,f)=>({type:'FeatureCollection',features:arr.map((d,i)=>({type:'Feature',id:i,geometry:{type:'Point',coordinates:[d.lon,d.lat]},properties:f(d,i)}))});
   map=new maplibregl.Map({container:'map',attributionControl:false,center:[12.4,41.9],zoom:5,minZoom:3,maxZoom:15,maxBounds:[[-2,32],[27,50.5]],dragRotate:false,pitchWithRotate:false,
@@ -649,6 +669,7 @@ function initMap(topo){
     map.addLayer({id:'po-fill',type:'fill',source:'comuni',paint:{'fill-color':poExpr(),'fill-opacity':['case',['boolean',['feature-state','hover'],false],1,.92]}});
     map.addLayer({id:'pn-fill',type:'fill',source:'comuni',paint:{'fill-color':pnExpr(),'fill-opacity':['case',['boolean',['feature-state','hover'],false],1,.92]}});
     map.addLayer({id:'la-fill',type:'fill',source:'comuni',paint:{'fill-color':laExpr(),'fill-opacity':['case',['boolean',['feature-state','hover'],false],1,.92]}});
+    map.addLayer({id:'sa-fill',type:'fill',source:'comuni',paint:{'fill-color':saExpr(),'fill-opacity':['case',['boolean',['feature-state','hover'],false],1,.92]}});
     map.addLayer({id:'ig-fill',type:'fill',source:'comuni',paint:{'fill-color':igExpr(),'fill-opacity':['case',['boolean',['feature-state','hover'],false],1,.92]}});
     map.addLayer({id:'rin-fill',type:'fill',source:'comuni',paint:{'fill-color':rinExpr(),'fill-opacity':['case',['boolean',['feature-state','hover'],false],1,.92]}});
     map.addLayer({id:'comuni-line',type:'line',source:'comuni',minzoom:6.5,paint:{'line-color':'#0e1013','line-width':['interpolate',['linear'],['zoom'],6.5,.15,10,.8],'line-opacity':.7}});
@@ -708,7 +729,7 @@ function fit(k,anim=true){
 let hov=null,apHov=null;
 function interact(){
   const tip=$('#tip'), st=$('.stage');
-  const FILLS=['comuni-fill','rin-fill','pn-fill','po-fill','la-fill','ig-fill'];
+  const FILLS=['comuni-fill','rin-fill','pn-fill','po-fill','la-fill','ig-fill','sa-fill'];
   const pick=['aree-e','aree-n','terremoti','incendi','aria','aeroporti','porti','treni','ospedali','farmacie','centrali','carburanti','colonnine',...FILLS];
   map.on('mousemove',e=>{
     const fs=map.queryRenderedFeatures(e.point,{layers:pick.filter(l=>map.getLayer(l)&&map.getLayoutProperty(l,'visibility')!=='none')});
@@ -737,6 +758,7 @@ function tipHtml(f){
   switch(f.layer.id){
     case 'po-fill':{const c=byCode.get(p.c)?.properties,v=p['po_'+pom],M=POP[pom];return `<b>${esc(c?.n)}</b><span class="m">${esc(c?.p)} · ${nf(+p.pop||0)} residenti</span><br>${v!=null?`<span class="mono">${pom==='var'&&v>0?'+':''}${nf(+v,pom==='vec'?0:1)}${pom==='eta'?' anni':pom==='vec'?'':' %'}</span> <span class="m">${esc(M.t.toLowerCase())}</span>`:'<span class="m">senza dato</span>'}`;}
     case 'la-fill':{const c=byCode.get(p.c)?.properties,v=p['la_'+lav],M=LAV[lav],a=D.lavAree[p.la_a];return `<b>${esc(a?.n||c?.p)}</b><span class="m">provincia · ${esc(M.t.toLowerCase())}</span><br>${v!=null?`<span class="mono">${lav==='dv'&&v>0?'+':''}${nf(+v,1)}${lav==='dv'?' punti':' %'}</span> <span class="m">· ${esc(c?.n)}</span>`:'<span class="m">senza dato</span>'}`;}
+    case 'sa-fill':{const c=byCode.get(p.c)?.properties,v=p['sa_'+sam],M=SA[sam];return `<b>${esc(M.s==='ASL'?'ASL '+(p.sa_asl||'n.d.'):'Provincia '+(c?.p||''))}</b><span class="m"> · ${esc(c?.n)}</span><br>${v!=null?`<span class="mono">${nf(+v,M.d)}</span> <span class="m">${esc(M.t.toLowerCase())}</span>`:'<span class="m">senza dato</span>'}`;}
     case 'ig-fill':{const c=byCode.get(p.c)?.properties,v=p['ig_'+igm];return `<b>${esc(c?.n)}</b><span class="m">${esc(c?.p)} · ${esc(IG[igm].t.toLowerCase())}</span><br>${v!=null?`<span class="mono">${nf(+v,1)} %</span>`:'<span class="m">senza dato</span>'}`;}
     case 'aree-e':return `<b>${esc(p.n)}</b><span class="m">${esc(AP[p.t]?.[1]||'Area protetta')} · ${nf(+p.ha)} ettari</span>`;
     case 'aree-n':return `<b>${esc(p.n)}</b><span class="m">Natura 2000 · ${esc(N2K[p.k]||'')} · ${nf(+p.ha)} ettari</span>`;
@@ -793,6 +815,8 @@ function showComune(code,fly){
   } else h+=`<p class="note" style="margin:0">Nessun dato di reddito per questo comune: probabilmente è nato da una fusione dopo il 2024.</p>`;
   const lv=D.lav.get(code),ig=D.idg.get(code);
   if(lv){const a=D.lavAree[lv.area];h+=`<dl style="margin-top:12px;padding-top:10px;border-top:1px solid var(--line)"><dt>Disoccupazione <span style="color:var(--dim)">prov.</span></dt><dd class="mono">${nf(lv.dis,1)} %</dd><dt>Giovani 15-24</dt><dd class="mono">${nf(lv.giov,1)} %</dd><dt>Occupazione 15-64</dt><dd class="mono">${nf(lv.occ,1)} %</dd></dl><div class="note" style="font-size:11px;margin-top:4px">Stime ISTAT ${D.lavMeta.anno} per ${esc(a?.n||'la provincia')} · Italia ${nf(D.lavMeta.dis_it,1)} %</div>`;}
+  const sa=D.san.get(code);
+  if(sa){h+=`<dl style="margin-top:12px;padding-top:10px;border-top:1px solid var(--line)"><dt>Assistiti per medico di base</dt><dd class="mono">${nf(sa.mmg)}</dd><dt>Bambini per pediatra</dt><dd class="mono">${nf(sa.ped)}</dd><dt>Posti letto <span style="color:var(--dim)">prov.</span></dt><dd class="mono">${nf(sa.pl,2)} ‰</dd></dl><div class="note" style="font-size:11px;margin-top:4px">ASL ${esc(sa.asl||'n.d.')} · Ministero della Salute (medici ${D.saMeta.anno_asl}, letti ${D.saMeta.anno_letti})</div>`;}
   if(ig){h+=`<dl style="margin-top:12px;padding-top:10px;border-top:1px solid var(--line)"><dt>Residenti a rischio frana</dt><dd class="mono" title="${nf(ig.frn)} residenti">${nf(ig.fr,1)} %</dd><dt>In aree alluvionabili</dt><dd class="mono" title="${nf(ig.aln)} residenti">${nf(ig.al,1)} %</dd><dt>Superficie a rischio frana</dt><dd class="mono">${nf(ig.afr,1)} %</dd><dt>Superficie alluvionabile</dt><dd class="mono">${nf(ig.aal,1)} %</dd></dl><div class="note" style="font-size:11px;margin-top:4px">${nf(ig.frn)} residenti a rischio frana, ${nf(ig.aln)} in aree alluvionabili · ISPRA IdroGEO</div>`;}
   const q=D.rin.get(code);
   if(q){const mw=v=>v>=1000?nf(v/1000,1)+' MW':nf(v)+' kW';
@@ -837,7 +861,7 @@ function openM(id){if(id==='rank')rank();const m=$('#m-'+id);m.classList.add('on
 /* ---------- eventi UI ---------- */
 $$('#views button').forEach(b=>b.addEventListener('click',()=>useView(b.dataset.v)));
 $$('[data-view]').forEach(a=>a.addEventListener('click',()=>{useView(a.dataset.view);$('#side').classList.remove('open');}));
-$('#showall').addEventListener('click',()=>{LAYERS.forEach(l=>on.add(l.id));on.delete('rinnovabili');on.delete('pnrr');on.delete('popolazione');on.delete('lavoro');on.delete('idrogeo');on.delete('aree');syncChecks();setView(null);apply();});
+$('#showall').addEventListener('click',()=>{LAYERS.forEach(l=>on.add(l.id));on.delete('rinnovabili');on.delete('pnrr');on.delete('popolazione');on.delete('lavoro');on.delete('idrogeo');on.delete('aree');on.delete('sanita');syncChecks();setView(null);apply();});
 $('#hideall').addEventListener('click',()=>{on.clear();$$('#groups input').forEach(i=>i.checked=false);setView(null);apply();});
 $('#hidep').addEventListener('click',()=>{const p=$('#panel');if(innerWidth<=700)p.classList.toggle('min');else{p.style.display='none';$('#showp').style.display='flex';}});
 $$('#frames button').forEach(b=>b.addEventListener('click',()=>fit(b.dataset.f)));
@@ -861,7 +885,7 @@ $('.ph h2').addEventListener('click',()=>{if(innerWidth<=700)$('#panel').classLi
 /* ---------- avvio ---------- */
 (async()=>{
   try{
-    const [metaT,topo,red,carb,terr,cent,col,rinT,pnT,poT,incT,staT,aerT,porT,ospT,tstT,treT,ariaT,lavT,lavaT,idgT,farT]=await Promise.all(Object.entries(FILES).map(([k,u])=>OPT.has(k)?load(u).catch(()=>''):load(u)));
+    const [metaT,topo,red,carb,terr,cent,col,rinT,pnT,poT,incT,staT,aerT,porT,ospT,tstT,treT,ariaT,lavT,lavaT,idgT,farT,sanT]=await Promise.all(Object.entries(FILES).map(([k,u])=>OPT.has(k)?load(u).catch(()=>''):load(u)));
     const meta=JSON.parse(metaT), dd=(iso,o)=>new Date(iso).toLocaleDateString('it-IT',{timeZone:'Europe/Rome',...o});
     D.dC=dd(meta.carburanti.estrazione+'T12:00:00Z',{day:'numeric',month:'short',year:'numeric'}); D.dCs=dd(meta.carburanti.estrazione+'T12:00:00Z',{day:'numeric',month:'short'});
     D.tRange=dd(meta.terremoti.da,{day:'numeric',month:'short'})+' – '+dd(meta.terremoti.a,{day:'numeric',month:'short',year:'numeric'});
@@ -878,6 +902,7 @@ $('.ph h2').addEventListener('click',()=>{if(innerWidth<=700)$('#panel').classLi
     D.lavAree=lavaT?JSON.parse(lavaT):{}; D.lavMeta=meta.lavoro||{};
     D.idg=new Map(csv(idgT).map(r=>[r.c,{fr:num(r.fr),al:num(r.al),frn:num(r.frn),aln:num(r.aln),afr:num(r.afr),aal:num(r.aal)}]));
     D.igMeta={frn:0,aln:0};for(const g of D.idg.values()){D.igMeta.frn+=g.frn||0;D.igMeta.aln+=g.aln||0;}
+    D.san=new Map(csv(sanT).map(r=>[r.c,{asl:r.asl,mmg:num(r.mmg),ped:num(r.ped),gm:num(r.gm),pl:num(r.pl)}]));D.saMeta=meta.sanita||{};
     D.far=P(farT); D.farMeta=meta.farmacie; D.dFar=meta.farmacie?new Date(meta.farmacie.estrazione+'T12:00:00Z').toLocaleDateString('it-IT',{day:'numeric',month:'short',year:'numeric'}):'';
     D.apMeta=meta.aree_protette; D.dAp=meta.aree_protette?.dati?'dati del '+new Date(meta.aree_protette.dati+'T12:00:00Z').toLocaleDateString('it-IT',{day:'numeric',month:'short',year:'numeric'}):'';
     D.dOsm=new Date(meta.osm.aggiornato+'T12:00:00Z').toLocaleDateString('it-IT',{day:'numeric',month:'long',year:'numeric'});
@@ -918,7 +943,7 @@ $('.ph h2').addEventListener('click',()=>{if(innerWidth<=700)$('#panel').classLi
     $('#k3').innerHTML=`${eur(D.fuelMed.g)}<small>€/l</small><span class="d">mediana ${D.dCs}</span>`;
     $('#k4').innerHTML=`${tt.length}<span class="d">max M ${nf(D.kpi.tMax.mag,1)}</span>`;
     $('#k5').innerHTML=`${nf(D.rinTot.tot_kw/1e6,1)}<small>GW</small><span class="d">${nf(D.rinTot.sol_n/1e6,2)} M impianti FV</span>`;
-    buildPanel({aree:D.apMeta?nf(D.apMeta.euap+D.apMeta.natura):'–',lavoro:D.lav.size?nf(new Set([...D.lav.values()].map(v=>v.area)).size)+' prov.':'–',idrogeo:nf(D.idg.size),farmacie:nf(D.far.length),treni:nf(D.tst.length),aria:nf(D.aria.length),aeroporti:nf(D.aer.length),porti:nf(D.por.length),incendi:nf(D.inc.length),ospedali:nf(D.osp.length),popolazione:nf(D.po.size),pnrr:nf(D.pn.size),rinnovabili:nf(D.rin.size),reddito:nf(D.red.size),centrali:nf(D.cent.length),carburanti:nf(D.carb.length),colonnine:nf(D.col.length),terremoti:nf(tt.length)});
+    buildPanel({sanita:D.san.size?nf(new Set([...D.san.values()].map(v=>v.asl)).size)+' ASL':'–',aree:D.apMeta?nf(D.apMeta.euap+D.apMeta.natura):'–',lavoro:D.lav.size?nf(new Set([...D.lav.values()].map(v=>v.area)).size)+' prov.':'–',idrogeo:nf(D.idg.size),farmacie:nf(D.far.length),treni:nf(D.tst.length),aria:nf(D.aria.length),aeroporti:nf(D.aer.length),porti:nf(D.por.length),incendi:nf(D.inc.length),ospedali:nf(D.osp.length),popolazione:nf(D.po.size),pnrr:nf(D.pn.size),rinnovabili:nf(D.rin.size),reddito:nf(D.red.size),centrali:nf(D.cent.length),carburanti:nf(D.carb.length),colonnine:nf(D.col.length),terremoti:nf(tt.length)});
     initMap(JSON.parse(topo));
   }catch(err){$('#load').innerHTML=`<div><b>Non riesco a caricare i dati</b>${esc(err.message)}</div>`;}
 })();

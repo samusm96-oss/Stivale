@@ -21,6 +21,7 @@ Mappa interattiva dell'Italia ispirata a SpainOS: un'unica mappa con livelli di 
 | Lavoro per provincia: disoccupazione 15-74 e 15-24, occupazione 15-64, variazione dal 2019 | ISTAT, Rilevazione forze di lavoro, [API SDMX](https://esploradati.istat.it/) (`scripts/lavoro.py`) | media 2025, controllo settimanale | CC BY 4.0 |
 | Frane e alluvioni per comune: residenti e superficie in aree P3+P4 (frane) e P2 (alluvioni) | ISPRA, [IdroGEO](https://idrogeo.isprambiente.it/) (`scripts/idrogeo.py`, Action `rischio.yml`) | due volte l'anno | CC BY 4.0 |
 | Aree protette EUAP (876) e siti Natura 2000 (2.639) | Ministero dell'Ambiente via servizio cartografico GSE (`scripts/aree_protette.py`) | dati del 17/04/2025, controllo settimanale | citazione della fonte |
+| Sanità territoriale: assistiti per medico di base e pediatra, guardia medica (per ASL), posti letto (per provincia) | Ministero della Salute, open data (`scripts/sanita.py`) | medici 2022, letti 2023, controllo settimanale | IODL 2.0 |
 | Farmacie attive | [Ministero della Salute, open data](https://www.dati.salute.gov.it/dati/dettaglioDataset.jsp?menu=dati&idPag=5) (`scripts/farmacie.py`) | ogni settimana | IODL 2.0 |
 | Confini comuni, province, regioni | ISTAT 1/1/2026 via [openpolis/geojson-italy](https://github.com/openpolis/geojson-italy) | 2026 | CC BY 4.0 |
 

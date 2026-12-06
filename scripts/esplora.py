@@ -18,19 +18,16 @@ def get(url, show=True, n=700):
         print(f"ERR {url[:150]} -> {e}")
 
 
-t = get(B + "/sitemap-0.xml", show=False).decode()
-urls = sorted(set(re.findall(r"<loc>([^<]+)</loc>", t)))
-print(len(urls), "url")
-for u in urls:
-    if re.search(r"posti-letto|medic[oi]-di|pediatr|pronto-socc|guardia|struttur|asl|ricovero|attivita-dei-reparti|personale-dipendente", u):
-        print("  ", u)
-for slug in ["dati-di-struttura-e-di-attivita-dei-reparti-presenti-ciascuna-struttura-di-ricovero",
-             "corrispondenze-asl-comuni-e-popolazione-residente-anno-2024", "aziende-sanitarie-locali-asl"]:
+for slug in ["strutture-e-attivita-asl", "corrispondenze-asl-comuni-e-popolazione-residente-anno-2024",
+             "posti-letto-stabilimento-ospedaliero-e-disciplina-2023", "posti-letto-struttura-ospedaliera-2023"]:
     h = get(f"{B}/it/dataset/{slug}/", show=False)
     if not h:
         continue
     h = h.decode("utf-8", "replace")
-    fs = sorted(set(re.findall(r'/sites/default/files/opendata/[^"\'\s<>]+\.csv', h)))
-    print(slug, fs[:6])
+    fs = sorted(set(re.findall(r'/sites/default/files/[^"\'\s<>]+\.(?:csv|CSV)', h)))
+    print(slug, fs[:8])
     for f in fs[-1:]:
-        get(B + f, n=1200)
+        b = get(B + f, show=False)
+        if b:
+            L = b.decode("utf-8", "replace").splitlines()
+            print("   righe", len(L)); print("   " + "\n   ".join(L[:4]))

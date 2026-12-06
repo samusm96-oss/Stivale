@@ -872,6 +872,7 @@ $('.ph h2').addEventListener('click',()=>{if(innerWidth<=700)$('#panel').classLi
     D.kpi={red:S/K,redMed:med([...D.red.values()].map(r=>r.r)),tMax:tt.reduce((m,e)=>e.mag>m.mag?e:m)};
     $('#k6').innerHTML=`${nf(D.trMeta.treni)}<span class="d">${nf(D.tst.length)} stazioni</span>`;
     {const v=D.aria.filter(x=>x.pm10!=null);$('#k7').innerHTML=`${v.filter(x=>x.pm10>50).length}<small>stazioni</small><span class="d">su ${v.length} · ${D.aqT}</span>`;}
+    $('#k8').textContent='–';$('#k9').textContent='–';
     if(D.lavMeta.dis_it!=null)$('#k8').innerHTML=`${nf(D.lavMeta.dis_it,1)}<small>%</small><span class="d">${D.lavMeta.anno} · era ${nf(D.lavMeta.dis_it0,1)} % nel ${D.lavMeta.base}</span>`;
     if(D.idg.size)$('#k9').innerHTML=`${nf(D.igMeta.frn/1e6,2)}<small>M</small><span class="d">+ ${nf(D.igMeta.aln/1e6,1)} M in aree alluvionabili</span>`;
     $('#k0').innerHTML=`${nf(D.poNaz.pop/1e6,2)}<small>M</small><span class="d">età media ${nf(D.poNaz.eta,1)}</span>`;

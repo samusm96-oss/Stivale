@@ -1,13 +1,14 @@
 #!/usr/bin/env python3
 """Sonde sulle fonti candidate (solo lettura): elezioni e Parlamento."""
-import re, time, urllib.parse, urllib.request
+import re, urllib.parse, urllib.request
 
 UA = {"User-Agent": "stivale-open-data/1.0 (+https://github.com/samusm96-oss/Stivale)"}
+E = "https://elezionistorico.interno.gov.it/daithome/documenti/opendata/catalogoagid/"
 
 
-def get(url, n=500, show=True, h=None):
+def get(url, n=500, show=True):
     try:
-        with urllib.request.urlopen(urllib.request.Request(url, headers=dict(UA, **(h or {}))), timeout=120) as r:
+        with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=180) as r:
             b = r.read()
             print(f"OK {len(b)}B {r.headers.get('Content-Type')} {url[:160]}")
             if show:
@@ -18,13 +19,15 @@ def get(url, n=500, show=True, h=None):
 
 
 h = get("https://elezionistorico.interno.gov.it/eligendo/opendata.php", show=False).decode("utf-8", "replace")
-links = sorted(set(re.findall(r'(?:href|src|data-[a-z]+)="([^"]+)"', h)))
-print([l for l in links if re.search(r"2022|camera|politic|zip|download|\.php", l, re.I)][:60])
-i = h.find("2022"); print(h[i - 800:i + 1200] if i > 0 else "")
-print("== Camera SPARQL semplice")
-time.sleep(5)
-get("https://dati.camera.it/sparql?" + urllib.parse.urlencode({"query": "SELECT * WHERE {?s ?p ?o} LIMIT 2", "format": "text/csv"}), n=600)
-get("https://dati.camera.it/ocd-sparql-endpoint", n=300)
-print("== Senato: classi")
-get("https://dati.senato.it/sparql?" + urllib.parse.urlencode({"query": "PREFIX osr: <http://dati.senato.it/osr/> SELECT ?p (COUNT(*) AS ?n) WHERE { ?s a osr:Senatore; ?p ?o } GROUP BY ?p", "format": "text/csv"}), n=1500)
-get("https://dati.senato.it/sparql?" + urllib.parse.urlencode({"query": "PREFIX osr: <http://dati.senato.it/osr/> SELECT ?p (COUNT(*) AS ?n) WHERE { ?s a osr:Adesione; ?p ?o } GROUP BY ?p", "format": "text/csv"}), n=1500)
+ds = re.findall(r'\[ "catalogoagid", "[^"]*", "([^"]+)"', h)
+print(len(ds), ds)
+for f in ["Camera_Italia_LivComune.csv", "elenco-collegi-comuni-camera.csv", "camera2022_candidatilista.csv"]:
+    b = get(E + f, show=False)
+    if b:
+        t = b.decode("utf-8", "replace").splitlines()
+        print("  righe", len(t)); print("  " + "\n  ".join(t[:4]))
+S = "https://dati.senato.it/sparql?"
+q = lambda x: get(S + urllib.parse.urlencode({"query": "PREFIX osr: <http://dati.senato.it/osr/> " + x, "format": "text/csv"}), n=1500)
+q("SELECT ?p (COUNT(*) AS ?n) WHERE { ?s a osr:Senatore; osr:afferisce ?a. ?a ?p ?o } GROUP BY ?p")
+q("SELECT ?p (COUNT(*) AS ?n) WHERE { ?s a osr:Senatore; osr:mandato ?a. ?a ?p ?o } GROUP BY ?p")
+q("SELECT ?a ?p ?o WHERE { ?s a osr:Senatore; osr:afferisce ?a. ?a ?p ?o } LIMIT 12")

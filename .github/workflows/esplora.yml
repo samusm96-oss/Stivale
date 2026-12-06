@@ -11,5 +11,5 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
-      - run: pip install -q pyarrow pandas
+      - run: pip install -q pyarrow pandas shapely pyproj
       - run: python3 scripts/esplora.py

@@ -26,6 +26,13 @@ def get(url, tries=4):
             time.sleep(5 * (i + 1))
 
 
+def ha(v):
+    try:
+        return round(float(str(v).replace(",", ".")))
+    except (TypeError, ValueError):
+        return 0
+
+
 def scarica(servizio, campi):
     meta = get(G + servizio + "/FeatureServer/0?f=json")
     feats, off = [], 0
@@ -59,7 +66,7 @@ def main():
             continue
         out.append({"type": "Feature", "geometry": f["geometry"], "properties": {
             "g": "e", "t": (p.get("TIPO") or "").strip(), "n": (p.get("NOME_GAZZE") or "").strip(),
-            "c": p.get("CODICE_ARE"), "eg": (p.get("ENTE_GESTO") or "").strip()[:80], "ha": round(p.get("AREA_HA") or 0)}})
+            "c": p.get("CODICE_ARE"), "eg": (p.get("ENTE_GESTO") or "").strip()[:80], "ha": ha(p.get("AREA_HA"))}})
     # Natura 2000: un sito può essere sia SIC/ZSC sia ZPS (tipo C) e comparire in entrambi i servizi: lo tengo una volta
     for src, fs in (("s", sic), ("z", zps)):
         for f in fs:
@@ -72,7 +79,7 @@ def main():
                 continue
             o = {"type": "Feature", "geometry": f["geometry"], "properties": {
                 "g": "n", "k": "c" if p.get("TIPO_SITO") == "C" else src, "n": (p.get("DENOMINAZI") or "").strip().title(),
-                "c": k, "ha": round(p.get("HECTARES") or 0)}}
+                "c": k, "ha": ha(p.get("HECTARES"))}}
             visti[k] = o
             out.append(o)
     stat = {}

@@ -44,6 +44,10 @@ jobs:
         if: github.event.inputs.modo != 'esplora'
         continue-on-error: true
         run: python3 scripts/elezioni.py
+      - name: Senato in carica (dati.senato.it)
+        if: github.event.inputs.modo != 'esplora'
+        continue-on-error: true
+        run: python3 scripts/senato.py
       - name: Farmacie (Ministero della Salute)
         if: github.event.inputs.modo != 'esplora'
         continue-on-error: true
@@ -60,4 +64,4 @@ jobs:
         if: github.event.inputs.modo != 'esplora'
         run: |
           python3 scripts/salva.py "Dati periodici del $(date -u +%F): ISTAT, OpenStreetMap, orario Trenitalia" \
-            --file popolazione.csv lavoro.csv lavoro_aree.json farmacie.csv sanita.csv elezioni.csv collegi.json europee.csv aree_protette.json stazioni.csv aeroporti.csv porti.csv ospedali.csv treni_stazioni.csv treni_rete.json --chiavi popolazione lavoro farmacie sanita elezioni europee aree_protette osm treni
+            --file popolazione.csv lavoro.csv lavoro_aree.json farmacie.csv sanita.csv elezioni.csv collegi.json europee.csv senato.json aree_protette.json stazioni.csv aeroporti.csv porti.csv ospedali.csv treni_stazioni.csv treni_rete.json --chiavi popolazione lavoro farmacie sanita elezioni europee senato aree_protette osm treni

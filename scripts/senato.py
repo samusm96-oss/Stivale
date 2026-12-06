@@ -42,7 +42,9 @@ def main():
             grp[a["s"]] = (a["g"], a["inizio"])
     out = {}
     for s in sen:
-        g = grp.get(s["s"], ("", ""))[0]
+        if s["s"] not in grp:  # mandato senza data di fine ma nessun gruppo attuale: non più in carica
+            continue
+        g = grp[s["s"]][0]
         out[s["s"]] = {"n": f"{s['nome'].strip().title()} {s['cognome'].strip().title()}", "g": nomi.get(g, ("", ""))[0] or "n.d.",
                        "r": (s.get("reg") or "").strip().title(), "t": (s.get("tipo") or "").strip()}
     gruppi = {}

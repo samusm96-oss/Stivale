@@ -3,4 +3,4 @@
 import sys
 sys.path.insert(0, "scripts")
 import aree_protette
-aree_protette.main()
+sys.argv.append("--forza"); aree_protette.main()

@@ -32,6 +32,10 @@ jobs:
         if: github.event.inputs.modo != 'esplora'
         continue-on-error: true
         run: python3 scripts/lavoro.py
+      - name: Aree protette e Natura 2000 (MASE via GSE)
+        if: github.event.inputs.modo != 'esplora'
+        continue-on-error: true
+        run: pip install -q shapely pyproj && python3 scripts/aree_protette.py
       - name: Farmacie (Ministero della Salute)
         if: github.event.inputs.modo != 'esplora'
         continue-on-error: true
@@ -48,4 +52,4 @@ jobs:
         if: github.event.inputs.modo != 'esplora'
         run: |
           python3 scripts/salva.py "Dati periodici del $(date -u +%F): ISTAT, OpenStreetMap, orario Trenitalia" \
-            --file popolazione.csv lavoro.csv lavoro_aree.json farmacie.csv stazioni.csv aeroporti.csv porti.csv ospedali.csv treni_stazioni.csv treni_rete.json --chiavi popolazione lavoro farmacie osm treni
+            --file popolazione.csv lavoro.csv lavoro_aree.json farmacie.csv aree_protette.json stazioni.csv aeroporti.csv porti.csv ospedali.csv treni_stazioni.csv treni_rete.json --chiavi popolazione lavoro farmacie aree_protette osm treni

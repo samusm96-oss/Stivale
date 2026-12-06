@@ -17,24 +17,16 @@ def get(url, n=600, show=True):
         print(f"ERR {url[:160]} -> {e}")
 
 
-print("== GSE ArcGIS servizi")
-b = get("https://services2.arcgis.com/pROHh69WvVijk4nR/ArcGIS/rest/services?f=json", show=False)
-if b:
-    for s in json.loads(b).get("services", []):
-        if re.search(r"euap|sic|zps|natura|protett|parc|zsc", s["name"], re.I):
-            print("  ", s["name"], s["type"])
-print("== EEA Natura 2000 / CDDA")
-get("https://bio.discomap.eea.europa.eu/arcgis/rest/services/ProtectedSites/Natura2000Sites/MapServer?f=json", n=500)
-get("https://bio.discomap.eea.europa.eu/arcgis/rest/services/ProtectedSites?f=json", n=800)
-print("== Salute: dataset ospedali/posti letto")
-t = get("https://www.dati.salute.gov.it/sitemap-0.xml", show=False)
-if t:
-    for u in sorted(set(re.findall(r"<loc>([^<]+)</loc>", t.decode())))[:400]:
-        if re.search(r"dataset", u):
-            print("  ", u)
-for i in [5, 18, 19, 20, 96, 97, 98]:
-    h = get(f"https://www.dati.salute.gov.it/dati/dettaglioDataset.jsp?menu=dati&idPag={i}", show=False)
-    if h:
-        h = h.decode("utf-8", "replace")
-        tt = re.search(r"<title[^>]*>([^<]+)", h)
-        print("  ", i, tt.group(1) if tt else "", sorted(set(re.findall(r"/sites/default/files/opendata/[^\"']+\.csv", h)))[:3])
+G = "https://services2.arcgis.com/pROHh69WvVijk4nR/ArcGIS/rest/services/"
+for s in ["Aree_EUAP", "SIC", "ZPS"]:
+    b = get(G + s + "/FeatureServer/0?f=json", show=False)
+    if b:
+        j = json.loads(b)
+        print(s, j.get("name"), j.get("geometryType"), j.get("editingInfo"), [f["name"] for f in j.get("fields", [])], j.get("description", "")[:300], j.get("copyrightText"))
+    get(G + s + "/FeatureServer/0/query?where=1%3D1&returnCountOnly=true&f=json")
+    get(G + s + "/FeatureServer/0/query?where=1%3D1&outFields=*&returnGeometry=false&resultRecordCount=2&f=json", n=900)
+print("== Salute: sitemap filtrata")
+t = get("https://www.dati.salute.gov.it/sitemap-0.xml", show=False).decode()
+for u in sorted(set(re.findall(r"<loc>([^<]+)</loc>", t))):
+    if re.search(r"posti-letto|medic|pediatr|pronto|guardia|struttur|ospedal|asl|ricovero", u):
+        print("  ", u)

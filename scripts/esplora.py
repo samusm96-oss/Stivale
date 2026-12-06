@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Sonde sulle fonti candidate (solo lettura): elezioni e Parlamento."""
-import io, re, urllib.parse, urllib.request, zipfile
+import re, time, urllib.parse, urllib.request
 
 UA = {"User-Agent": "stivale-open-data/1.0 (+https://github.com/samusm96-oss/Stivale)"}
 
@@ -17,23 +17,14 @@ def get(url, n=500, show=True, h=None):
         print(f"ERR {url[:160]} -> {e}")
 
 
-print("== Eligendo / elezionistorico")
-h = get("https://elezionistorico.interno.gov.it/eligendo/opendata.php", show=False)
-if h:
-    print(sorted(set(re.findall(r'href="([^"]+\.zip)"', h.decode("utf-8", "replace"))))[:80])
-h = get("https://eligendo.interno.gov.it/opendata.php", show=False)
-if h:
-    print(sorted(set(re.findall(r'href="([^"]+\.zip)"', h.decode("utf-8", "replace"))))[:80])
-print("== Camera SPARQL")
-q = """SELECT ?gruppo (COUNT(DISTINCT ?d) AS ?n) WHERE {
- ?d a <http://dati.camera.it/ocd/deputato>; <http://dati.camera.it/ocd/rif_leg> <http://dati.camera.it/ocd/legislatura.rdf/repubblica_19>;
-    <http://dati.camera.it/ocd/rif_mandatoCamera> ?m. FILTER NOT EXISTS {?m <http://dati.camera.it/ocd/endDate> ?e}
- ?d <http://dati.camera.it/ocd/aderisce> ?a. ?a <http://www.w3.org/2000/01/rdf-schema#label> ?gruppo. FILTER NOT EXISTS {?a <http://dati.camera.it/ocd/endDate> ?f}
-} GROUP BY ?gruppo ORDER BY DESC(?n)"""
-get("https://dati.camera.it/sparql?" + urllib.parse.urlencode({"query": q, "format": "text/csv"}), n=1500)
-print("== Senato SPARQL")
-q2 = """PREFIX osr: <http://dati.senato.it/osr/>
-SELECT ?gruppo (COUNT(DISTINCT ?s) AS ?n) WHERE { ?s a osr:Senatore. ?s osr:mandato ?m. ?m osr:legislatura 19. FILTER NOT EXISTS {?m osr:fine ?f}
- ?ad osr:senatore ?s; osr:gruppo ?g; osr:legislatura 19. FILTER NOT EXISTS {?ad osr:fine ?x} ?g osr:denominazione ?dn. ?dn osr:titolo ?gruppo. FILTER NOT EXISTS {?dn osr:fine ?y}
-} GROUP BY ?gruppo ORDER BY DESC(?n)"""
-get("https://dati.senato.it/sparql?" + urllib.parse.urlencode({"query": q2, "format": "text/csv"}), n=1500)
+h = get("https://elezionistorico.interno.gov.it/eligendo/opendata.php", show=False).decode("utf-8", "replace")
+links = sorted(set(re.findall(r'(?:href|src|data-[a-z]+)="([^"]+)"', h)))
+print([l for l in links if re.search(r"2022|camera|politic|zip|download|\.php", l, re.I)][:60])
+i = h.find("2022"); print(h[i - 800:i + 1200] if i > 0 else "")
+print("== Camera SPARQL semplice")
+time.sleep(5)
+get("https://dati.camera.it/sparql?" + urllib.parse.urlencode({"query": "SELECT * WHERE {?s ?p ?o} LIMIT 2", "format": "text/csv"}), n=600)
+get("https://dati.camera.it/ocd-sparql-endpoint", n=300)
+print("== Senato: classi")
+get("https://dati.senato.it/sparql?" + urllib.parse.urlencode({"query": "PREFIX osr: <http://dati.senato.it/osr/> SELECT ?p (COUNT(*) AS ?n) WHERE { ?s a osr:Senatore; ?p ?o } GROUP BY ?p", "format": "text/csv"}), n=1500)
+get("https://dati.senato.it/sparql?" + urllib.parse.urlencode({"query": "PREFIX osr: <http://dati.senato.it/osr/> SELECT ?p (COUNT(*) AS ?n) WHERE { ?s a osr:Adesione; ?p ?o } GROUP BY ?p", "format": "text/csv"}), n=1500)

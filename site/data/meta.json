@@ -103,5 +103,17 @@
    "AANP": 171,
    "PNR": 134
   }
+ },
+ "sanita": {
+  "anno_asl": 2022,
+  "anno_letti": 2023,
+  "anno_comuni": 2024,
+  "asl": 106,
+  "mmg": 39366,
+  "pediatri": 6962,
+  "scelte_per_mmg": 1301,
+  "scelte_per_ped": 891,
+  "posti_letto": 212768,
+  "pl_1000": 3.75
  }
 }

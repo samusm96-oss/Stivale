@@ -23,6 +23,7 @@ Mappa interattiva dell'Italia ispirata a SpainOS: un'unica mappa con livelli di 
 | Aree protette EUAP (876) e siti Natura 2000 (2.639) | Ministero dell'Ambiente via servizio cartografico GSE (`scripts/aree_protette.py`) | dati del 17/04/2025, controllo settimanale | citazione della fonte |
 | Sanità territoriale: assistiti per medico di base e pediatra, guardia medica (per ASL), posti letto (per provincia) | Ministero della Salute, open data (`scripts/sanita.py`) | medici 2022, letti 2023, controllo settimanale | IODL 2.0 |
 | Treni in tempo reale (posizioni stimate e ritardi) | Feed GTFS-RT di [BusOne](https://proxy.busone.app/trenitalia/) da ViaggiaTreno, letto dal browser (non ufficiale) | ogni 30 secondi | licenza BusOne gratuita non commerciale, attribuzione |
+| Elezioni politiche 2022, Camera: affluenza, voti di lista per comune, eletti nei collegi uninominali | Ministero dell'Interno, [Eligendo open data](https://elezionistorico.interno.gov.it/eligendo/opendata.php) (`scripts/elezioni.py`) | dati definitivi | IODL 2.0 |
 | Farmacie attive | [Ministero della Salute, open data](https://www.dati.salute.gov.it/dati/dettaglioDataset.jsp?menu=dati&idPag=5) (`scripts/farmacie.py`) | ogni settimana | IODL 2.0 |
 | Confini comuni, province, regioni | ISTAT 1/1/2026 via [openpolis/geojson-italy](https://github.com/openpolis/geojson-italy) | 2026 | CC BY 4.0 |
 

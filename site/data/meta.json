@@ -80,5 +80,28 @@
    "Dispensario Stagionale": 33,
    "Dispensario stagionale": 36
   }
+ },
+ "aree_protette": {
+  "euap_km2": 58119,
+  "natura_km2": 74018,
+  "totale_km2": 98995,
+  "terra_km2": 301407,
+  "protetta_terra_km2": 65689,
+  "euap_terra_km2": 31654,
+  "natura_terra_km2": 58626,
+  "euap": 876,
+  "natura": 2639,
+  "dati": "2025-04-17",
+  "tipi": {
+   "GAPN": 3,
+   "PNZ_m": 2,
+   "MAR": 27,
+   "PNZ": 24,
+   "RNR_m": 3,
+   "RNS": 147,
+   "RNR": 365,
+   "AANP": 171,
+   "PNR": 134
+  }
  }
 }

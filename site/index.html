@@ -303,6 +303,7 @@ button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid var(-
       <div class="src-i"><h3>Frane e alluvioni per comune</h3><p>Indicatori di rischio idrogeologico dell'<a href="https://idrogeo.isprambiente.it/" target="_blank" rel="noopener">ISPRA, piattaforma IdroGEO</a>: residenti e superficie nelle aree a pericolosità da frana elevata e molto elevata (P3+P4, mosaicatura nazionale dei Piani di assetto idrogeologico) e nelle aree a pericolosità idraulica media (P2, alluvioni con tempo di ritorno tra 100 e 200 anni). Residenti dal censimento ISTAT 2021. Le classi dipendono dalle mappe delle Autorità di bacino, che non sono omogenee: due comuni simili possono differire per come sono state mappate le aree.</p><p class="meta">CC BY 4.0 · riletto due volte l'anno</p></div>
       <div class="src-i"><h3>Aree protette e Natura 2000</h3><p>Parchi nazionali e regionali, riserve, aree marine e altre aree dell'Elenco ufficiale delle aree protette (EUAP) e siti della Rete Natura 2000 (ZSC/SIC e ZPS), dalla cartografia del Ministero dell'Ambiente nella copia pubblicata come <a href="https://services2.arcgis.com/pROHh69WvVijk4nR/ArcGIS/rest/services" target="_blank" rel="noopener">servizio cartografico aperto dal GSE</a>. L'elenco EUAP ufficiale è fermo al 6° aggiornamento (2010), le aree istituite dopo possono mancare. Confini semplificati a circa 150 m; la quota di territorio protetto è calcolata unendo le aree, senza contare due volte quelle sovrapposte, e solo sulla terraferma.</p><p class="meta">Riuso con citazione della fonte · controllato ogni settimana</p></div>
       <div class="src-i"><h3>Elezioni politiche 2022</h3><p>Scrutini della Camera dei deputati del 25 settembre 2022 a livello di comune, dall'<a href="https://elezionistorico.interno.gov.it/eligendo/opendata.php" target="_blank" rel="noopener">open data di Eligendo, Ministero dell'Interno</a>. Percentuali sui voti dati direttamente alle liste: i voti al solo candidato uninominale, che la legge ripartisce poi tra le liste collegate, non sono inclusi, per questo i totali nazionali differiscono di qualche decimale da quelli ufficiali; in Valle d'Aosta si vota solo nel collegio uninominale, quindi lì c'è solo l'eletto del collegio. L'eletto di ogni collegio uninominale è il candidato con più voti sommando i comuni (147 collegi, compresa la Valle d'Aosta); non sono contati i subentri e le elezioni suppletive successive. I comuni nati da fusioni dopo il 2022 restano senza dato.</p><p class="meta">Licenza IODL 2.0 · dati definitivi, non cambiano</p></div>
+      <div class="src-i"><h3>Europee 2024 e Senato</h3><p>Voti di lista delle elezioni europee del 9 giugno 2024 per comune, dallo stesso <a href="https://elezionistorico.interno.gov.it/eligendo/opendata.php" target="_blank" rel="noopener">open data di Eligendo</a> (esclusi i voti degli elettori fuori sede). Senatori in carica e loro gruppo parlamentare attuale dall'<a href="https://dati.senato.it/" target="_blank" rel="noopener">endpoint SPARQL del Senato</a>, letto ogni settimana; la regione è quella di elezione, i senatori a vita non ne hanno una.</p><p class="meta">IODL 2.0 · Senato: CC BY 3.0</p></div>
       <div class="src-i"><h3>Treni in tempo reale</h3><p>Posizioni e ritardi dei treni Trenitalia dai feed GTFS-Realtime di <a href="https://busone.app" target="_blank" rel="noopener">BusOne</a>, che abbina i rilevamenti di ViaggiaTreno all'orario ufficiale NeTEx del NAP. Non sono dati ufficiali: Trenitalia e RFI non pubblicano ancora un flusso aperto in tempo reale. Le posizioni sono stimate lungo il percorso in base all'avanzamento e al ritardo, non vengono da GPS. Il tuo browser legge i feed direttamente, ogni 30 secondi, solo mentre il livello è acceso e la pagina è visibile.</p><p class="meta">Licenza BusOne gratuita per uso non commerciale · attribuzione "BusOne (https://busone.app) e fonte originale"</p></div>
       <div class="src-i"><h3>Sanità territoriale</h3><p>Dal portale <a href="https://www.dati.salute.gov.it/" target="_blank" rel="noopener">open data del Ministero della Salute</a>: medici di medicina generale, pediatri e punti di guardia medica per ASL (dataset "Strutture e attività ASL"), assegnati a ogni comune con la tabella di corrispondenza ASL-comuni; posti letto delle strutture di ricovero pubbliche e private accreditate, sommati per provincia e divisi per i residenti. Le "scelte" sono gli assistiti iscritti: il massimale ordinario è 1.500 per medico. Le ASL riorganizzate dopo l'anno dei dati restano senza valore. I grandi ospedali servono anche le province vicine, quindi i posti letto per provincia vanno letti insieme a quelli delle province intorno.</p><p class="meta">IODL 2.0 · controllato ogni settimana, il Ministero aggiorna una volta l'anno</p></div>
       <div class="src-i"><h3>Farmacie</h3><p>Elenco delle farmacie del <a href="https://www.dati.salute.gov.it/dati/dettaglioDataset.jsp?menu=dati&amp;idPag=5" target="_blank" rel="noopener">Ministero della Salute</a>: solo quelle ancora attive (senza data di chiusura). Le coordinate sono quelle del dataset e in qualche caso sono imprecise o mancano; le farmacie senza posizione valida non sono in mappa.</p><p class="meta">IODL 2.0 · aggiornato ogni settimana</p></div>
@@ -347,8 +348,8 @@ const nf=(v,d=0)=>v==null||isNaN(v)?'–':v.toLocaleString('it-IT',{minimumFract
 const eur=v=>nf(v,3).replace(/,(\d{3})$/,',$1');
 
 /* ---------- caricamento con avanzamento ---------- */
-const FILES={meta:'data/meta.json',topo:'data/italia.topo.json',red:'data/reddito.csv',carb:'data/carburanti.csv',terr:'data/terremoti.csv',cent:'data/centrali.csv',col:'data/colonnine.csv',rin:'data/rinnovabili.csv',pnrr:'data/pnrr.csv',pop:'data/popolazione.csv',inc:'data/incendi.csv',sta:'data/stazioni.csv',aer:'data/aeroporti.csv',por:'data/porti.csv',osp:'data/ospedali.csv',tst:'data/treni_stazioni.csv',tre:'data/treni_rete.json',aria:'data/aria.csv',lav:'data/lavoro.csv',lava:'data/lavoro_aree.json',idg:'data/idrogeo.csv',far:'data/farmacie.csv',san:'data/sanita.csv',ele:'data/elezioni.csv',col2:'data/collegi.json'};
-const OPT=new Set(['lav','lava','idg','far','san','ele','col2']);
+const FILES={meta:'data/meta.json',topo:'data/italia.topo.json',red:'data/reddito.csv',carb:'data/carburanti.csv',terr:'data/terremoti.csv',cent:'data/centrali.csv',col:'data/colonnine.csv',rin:'data/rinnovabili.csv',pnrr:'data/pnrr.csv',pop:'data/popolazione.csv',inc:'data/incendi.csv',sta:'data/stazioni.csv',aer:'data/aeroporti.csv',por:'data/porti.csv',osp:'data/ospedali.csv',tst:'data/treni_stazioni.csv',tre:'data/treni_rete.json',aria:'data/aria.csv',lav:'data/lavoro.csv',lava:'data/lavoro_aree.json',idg:'data/idrogeo.csv',far:'data/farmacie.csv',san:'data/sanita.csv',ele:'data/elezioni.csv',col2:'data/collegi.json',eu:'data/europee.csv',sen:'data/senato.json'};
+const OPT=new Set(['lav','lava','idg','far','san','ele','col2','eu','sen']);
 const TOTAL=8.6e6; let got=0;
 async function load(u){
   const r=await fetch(u); if(!r.ok) throw new Error(u+' '+r.status);
@@ -407,11 +408,17 @@ const SA={mmg:{t:'Assistiti per medico di base',u:'scelte per medico di medicina
  gm:{t:'Guardia medica',u:'punti ogni 100.000 residenti, per ASL',T:[3,5,7,9,12,15,20,30],C:SA_W,d:1,s:'ASL'},
  pl:{t:'Posti letto ospedalieri',u:'ogni 1.000 residenti, per provincia',T:[2,2.5,3,3.3,3.6,4,4.5,5.5],C:SA_W,d:2,s:'provincia'}};
 let sam='mmg';
-const PARTY={FDI:['#2b5fb4',"Fratelli d'Italia"],PD:['#e0473c','Partito democratico'],M5S:['#f0c330','Movimento 5 Stelle'],LEGA:['#2f9e4f','Lega'],FI:['#5fb0f0','Forza Italia'],AZIV:['#9a62d8','Azione - Italia viva'],AVS:['#86c142','Alleanza Verdi Sinistra'],PE:['#e79ac8','+Europa'],NM:['#3f7fbf','Noi moderati'],SVP:['#a7adb5','SVP'],IC:['#4fb3a5','Impegno civico'],IX:['#7a6a55','Italexit'],UP:['#b03a48','Unione popolare'],ISP:['#5d5d74','Italia sovrana e popolare'],ALTRI:['#7d828b','Altre liste']};
+const PARTY={FDI:['#2b5fb4',"Fratelli d'Italia"],PD:['#e0473c','Partito democratico'],M5S:['#f0c330','Movimento 5 Stelle'],LEGA:['#2f9e4f','Lega'],FI:['#5fb0f0','Forza Italia'],AZIV:['#9a62d8','Azione - Italia viva'],AVS:['#86c142','Alleanza Verdi Sinistra'],PE:['#e79ac8','+Europa'],NM:['#3f7fbf','Noi moderati'],SVP:['#a7adb5','SVP'],IC:['#4fb3a5','Impegno civico'],IX:['#7a6a55','Italexit'],UP:['#b03a48','Unione popolare'],ISP:['#5d5d74','Italia sovrana e popolare'],SUE:['#e79ac8',"Stati Uniti d'Europa"],AZ:['#3f6fd8','Azione'],PTD:['#b03a48','Pace terra dignità'],LIB:['#7a6a55','Libertà'],ALTRI:['#7d828b','Altre liste']};
 const SCH={cdx:['#2b5fb4','Centrodestra'],csx:['#e0473c','Centrosinistra'],m5s:['#f0c330','M5S'],aziv:['#9a62d8','Azione - IV'],svp:['#a7adb5','SVP-PATT'],altri:['#7d828b','Altri']};
-const EL={p1:{t:'Primo partito',u:'voto di lista, Camera'},aff:{t:'Affluenza',u:'% votanti sugli elettori'},coll:{t:'Collegi uninominali',u:'schieramento del candidato eletto'},
- ...Object.fromEntries(['FDI','PD','M5S','LEGA','FI','AZIV','AVS'].map(k=>[k,{t:PARTY[k][1],u:'% dei voti validi di lista',l:k}]))};
+const ELX={pol:{t:'Politiche 2022 · Camera',k:['FDI','PD','M5S','LEGA','FI','AZIV','AVS']},eu:{t:'Europee 2024',k:['FDI','PD','M5S','FI','LEGA','AVS','SUE','AZ']}};
+let elx='pol';
+const elOpts=()=>({p1:{t:'Primo partito',u:'voto di lista'},aff:{t:'Affluenza',u:'% votanti sugli elettori'},...(elx==='pol'?{coll:{t:'Collegi uninominali',u:'schieramento del candidato eletto'}}:{}),
+ ...Object.fromEntries(ELX[elx].k.map(k=>[k,{t:elx==='eu'&&k==='FI'?'Forza Italia - Noi moderati':PARTY[k][1],u:'% dei voti validi di lista'}]))});
 let elm='p1';
+const elData=()=>elx==='eu'?D.eu:D.ele, elMetaX=()=>(elx==='eu'?D.euMeta:D.elMeta)||{};
+const SEN_C=[[/Fratelli/,'#2b5fb4'],[/Democratico/,'#e0473c'],[/Lega/,'#2f9e4f'],[/MoVimento|5 Stelle/i,'#f0c330'],[/Forza Italia/,'#5fb0f0'],[/Civici|Noi Moderati/,'#3f7fbf'],[/Italia Viva|Azione/,'#9a62d8'],[/Autonomie/,'#a7adb5'],[/Verdi|Sinistra/,'#86c142'],[/Misto/,'#7d828b']];
+const senCol=g=>(SEN_C.find(([r])=>r.test(g))||[0,'#5d6470'])[1];
+const nreg=x=>(x||'').toLowerCase().normalize('NFD').replace(/[^a-z]/g,'').slice(0,8);
 const mix=(a,b,t)=>{const h=x=>[1,3,5].map(i=>parseInt(x.slice(i,i+2),16));const A=h(a),B=h(b);return '#'+A.map((v,i)=>Math.round(v+(B[i]-v)*t).toString(16).padStart(2,'0')).join('');};
 const ramp=c=>Array.from({length:9},(_,i)=>mix('#1b1d22',c,(i+1)/9));
 const AFF_C=ramp('#7fd1c7'),AFF_T=[50,55,60,63,66,69,72,76];
@@ -564,15 +571,21 @@ function legends(){
     <p>Fonte: Ministero della Salute · open data Farmacie · IODL 2.0</p></div>`);
   }
   if(on.has('elezioni')&&D.ele.size){
-    const M=EL[elm],N=D.elMeta;let body='';
-    if(elm==='p1'){const cnt={};for(const v of D.ele.values())if(v.p1)cnt[v.p1]=(cnt[v.p1]||0)+1;body=`<div class="keys" style="flex-direction:column;align-items:flex-start;gap:3px">${Object.entries(cnt).sort((a,b)=>b[1]-a[1]).map(([k,n])=>`<span><i style="background:${PARTY[k]?.[0]||'#555'}"></i>${esc(PARTY[k]?.[1]||k)} <span class="mono" style="color:var(--mut)">${nf(n)} comuni</span></span>`).join('')}</div>`;}
+    const EL=elOpts();if(!EL[elm])elm='p1';const M=EL[elm],N=elMetaX(),DD=elData();let body='';
+    if(elm==='p1'){const cnt={};for(const v of DD.values())if(v.p1)cnt[v.p1]=(cnt[v.p1]||0)+1;body=`<div class="keys" style="flex-direction:column;align-items:flex-start;gap:3px">${Object.entries(cnt).sort((a,b)=>b[1]-a[1]).map(([k,n])=>`<span><i style="background:${PARTY[k]?.[0]||'#555'}"></i>${esc(EL[k]?.t||PARTY[k]?.[1]||k)} <span class="mono" style="color:var(--mut)">${nf(n)} comuni</span></span>`).join('')}</div>`;}
     else if(elm==='coll'){body=`<div class="keys" style="flex-direction:column;align-items:flex-start;gap:3px">${Object.entries(N.collegi).sort((a,b)=>b[1]-a[1]).map(([k,n])=>`<span><i style="background:${SCH[k]?.[0]}"></i>${esc(SCH[k]?.[1]||k)} <span class="mono" style="color:var(--mut)">${n} collegi</span></span>`).join('')}</div><p>147 deputati eletti nei collegi uninominali su 400; gli altri vengono dalle liste proporzionali e dall'estero.</p>`;}
-    else{const C=elm==='aff'?AFF_C:ramp(PARTY[elm][0]),T=elm==='aff'?AFF_T:elT(elm);body=`<div class="ramp">${C.map(c=>`<i style="background:${c}"></i>`).join('')}</div><div class="ends mono"><span>&lt; ${T[0]} %</span><span>${T[4]} %</span><span>&gt; ${T[7]} %</span></div>`;}
+    else{const C=elm==='aff'?AFF_C:ramp(PARTY[elm][0]),T=elm==='aff'?(elx==='eu'?AFF_T.map(t=>t-14):AFF_T):elT(elm);body=`<div class="ramp">${C.map(c=>`<i style="background:${c}"></i>`).join('')}</div><div class="ends mono"><span>&lt; ${T[0]} %</span><span>${T[4]} %</span><span>&gt; ${T[7]} %</span></div>`;}
     h.push(`<div class="card lg"><h3>${esc(M.t)} <span class="u">· ${esc(M.u)}</span></h3>
+    <div class="seg" role="group" aria-label="Elezione" style="display:flex;gap:4px;margin:6px 0">${Object.entries(ELX).map(([k,v])=>`<button type="button" class="chip" data-elx="${k}" aria-pressed="${k===elx}" style="flex:1;padding:5px 6px;border-radius:7px;border:1px solid var(--line);background:${k===elx?'var(--line)':'transparent'};color:inherit;font:inherit;font-size:12px;cursor:pointer">${esc(v.t)}</button>`).join('')}</div>
     <label class="sr" for="elm">Indicatore</label><select id="elm" class="sel">${Object.entries(EL).map(([k,v])=>`<option value="${k}" ${k===elm?'selected':''}>${esc(v.t)}</option>`).join('')}</select>
     ${body}
-    <p>Italia: affluenza <b class="mono">${nf(N.aff,1)} %</b> · ${['FDI','PD','M5S','LEGA','FI','AZIV'].map(k=>`${esc(PARTY[k][1])} <b class="mono">${nf(N.liste[k],1)} %</b>`).join(' · ')}</p>
-    <p>Elezioni politiche del 25 settembre 2022, Camera, voti di lista per comune (esclusi Valle d'Aosta ed estero). Gli eletti nei collegi sono quelli del 2022: non contano subentri ed elezioni suppletive. Fonte: Ministero dell'Interno · Eligendo open data</p></div>`);
+    <p>Italia: affluenza <b class="mono">${nf(N.aff,1)} %</b> · ${ELX[elx].k.slice(0,6).map(k=>`${esc(EL[k].t)} <b class="mono">${nf(N.liste?.[k],1)} %</b>`).join(' · ')}</p>
+    <p>${elx==='eu'?"Elezioni europee del 9 giugno 2024, voti di lista per comune (esclusi i voti all'estero e fuori sede).":"Elezioni politiche del 25 settembre 2022, Camera, voti di lista per comune (esclusi Valle d'Aosta ed estero). Gli eletti nei collegi sono quelli del 2022: non contano subentri ed elezioni suppletive."} Fonte: Ministero dell'Interno · Eligendo open data</p></div>`);
+    if(D.sen.length){const g={};for(const x of D.sen)g[x.g]=(g[x.g]||0)+1;const o=Object.entries(g).sort((a,b)=>b[1]-a[1]);
+      h.push(`<div class="card lg"><h3>Senato oggi <span class="u">· ${D.sen.length} senatori in carica</span></h3>
+      <div style="display:flex;height:12px;border-radius:4px;overflow:hidden;margin:8px 0">${o.map(([k,n])=>`<i title="${esc(k)}: ${n}" style="flex:${n};background:${senCol(k)}"></i>`).join('')}</div>
+      <div class="keys" style="flex-direction:column;align-items:flex-start;gap:3px">${o.map(([k,n])=>`<span><i style="background:${senCol(k)}"></i>${esc(k.length>48?k.slice(0,46)+'…':k)} <span class="mono" style="color:var(--mut)">${n}</span></span>`).join('')}</div>
+      <p>Gruppi attuali, compresi i senatori a vita. Fonte: Senato della Repubblica · dati.senato.it, letto il ${esc(D.senD)}</p></div>`);}
   }
   if(on.has('sanita')&&D.san.size){
     const M=SA[sam],N=D.saMeta;
@@ -678,6 +691,7 @@ function legends(){
   $$('[data-aq]').forEach(b=>b.addEventListener('click',()=>{aq=b.dataset.aq;paintAq();legends();}));
   $('#pom')?.addEventListener('change',e=>{pom=e.target.value;paintPo();legends();});
   $('#lav')?.addEventListener('change',e=>{lav=e.target.value;paintLa();legends();});
+  $$('[data-elx]').forEach(b=>b.addEventListener('click',()=>{elx=b.dataset.elx;if(!elOpts()[elm])elm='p1';paintEl();legends();}));
   $('#elm')?.addEventListener('change',e=>{elm=e.target.value;paintEl();legends();});
   $('#sam')?.addEventListener('change',e=>{sam=e.target.value;paintSa();legends();});
   $('#igm')?.addEventListener('change',e=>{igm=e.target.value;paintIg();legends();});
@@ -692,12 +706,14 @@ const laExpr=()=>{const M=LAV[lav];return ['case',['==',['get','la_'+lav],null],
 function paintLa(){map.setPaintProperty('la-fill','fill-color',laExpr());}
 const igExpr=()=>{const C=IG[igm].C;return ['case',['==',['get','ig_'+igm],null],'#2a2d33',['==',['get','ig_'+igm],0],'#1c1e23',['step',['get','ig_'+igm],C[0],...IG_T.flatMap((t,i)=>[t,C[i+1]])]];};
 const saExpr=()=>{const M=SA[sam];return ['case',['==',['get','sa_'+sam],null],'#2a2d33',['step',['get','sa_'+sam],M.C[0],...M.T.flatMap((t,i)=>[t,M.C[i+1]])]];};
-const elT=k=>{const it=D.elMeta?.liste?.[k]||10;return it>12?[8,12,16,20,24,28,32,38]:it>5?[3,5,7,9,11,13,16,20]:[1,2,3,4,5,6,8,10];};
+const elT=k=>{const it=elMetaX().liste?.[k]||10;return it>12?[8,12,16,20,24,28,32,38]:it>5?[3,5,7,9,11,13,16,20]:[1,2,3,4,5,6,8,10];};
 const elExpr=()=>{
-  if(elm==='p1') return ['match',['coalesce',['get','el_p1'],''],...Object.entries(PARTY).flatMap(([k,[c]])=>[k,c]),'#2a2d33'];
+  const pf=elx==='eu'?'eu_':'el_';
+  if(elm==='p1') return ['match',['coalesce',['get',pf+'p1'],''],...Object.entries(PARTY).flatMap(([k,[c]])=>[k,c]),'#2a2d33'];
   if(elm==='coll') return ['match',['coalesce',['get','el_cs'],''],...Object.entries(SCH).flatMap(([k,[c]])=>[k,c]),'#2a2d33'];
-  if(elm==='aff') return ['case',['==',['get','el_aff'],null],'#2a2d33',['step',['get','el_aff'],AFF_C[0],...AFF_T.flatMap((t,i)=>[t,AFF_C[i+1]])]];
-  const C=ramp(PARTY[elm][0]),T=elT(elm);return ['case',['==',['get','el_'+elm],null],'#2a2d33',['step',['get','el_'+elm],C[0],...T.flatMap((t,i)=>[t,C[i+1]])]];
+  const AT=elx==='eu'?AFF_T.map(t=>t-14):AFF_T;
+  if(elm==='aff') return ['case',['==',['get',pf+'aff'],null],'#2a2d33',['step',['get',pf+'aff'],AFF_C[0],...AT.flatMap((t,i)=>[t,AFF_C[i+1]])]];
+  const C=ramp(PARTY[elm][0]),T=elT(elm);return ['case',['==',['get',pf+elm],null],'#2a2d33',['step',['get',pf+elm],C[0],...T.flatMap((t,i)=>[t,C[i+1]])]];
 };
 function paintEl(){map.setPaintProperty('el-fill','fill-color',elExpr());}
 function paintSa(){map.setPaintProperty('sa-fill','fill-color',saExpr());}
@@ -718,7 +734,7 @@ const CITIES=[['Roma',12.496,41.903],['Milano',9.19,45.464],['Napoli',14.268,40.
 function initMap(topo){
   comuni=topojson.feature(topo,topo.objects.comuni);
   for(const f of comuni.features){const P=f.properties,r=D.red.get(P.c),o=D.po.get(P.c); if(r){P.rv=r.r;P.k=r.k;} if(o){P.pop=o.pop;for(const k in POP)P['po_'+k]=o[k];} const q=D.rin.get(P.c); if(q)for(const k in RIN){P[k+'_kw']=q[k+'_kw'];P[k+'_n']=q[k+'_n'];} const z=D.pn.get(P.c); if(z){for(const k in MIS)P['p_'+k]=z[k];P.pn_n=z.n;} byCode.set(P.c,f);}
-  for(const f of comuni.features){const P=f.properties,l=D.lav.get(P.c),g=D.idg.get(P.c);if(l){P.la_dis=l.dis;P.la_giov=l.giov;P.la_occ=l.occ;P.la_dv=l.dis!=null&&l.dis0!=null?+(l.dis-l.dis0).toFixed(1):null;P.la_a=l.area;}if(g)for(const k in IG)P['ig_'+k]=g[k];const el=D.ele.get(P.c);if(el){P.el_p1=el.p1;P.el_aff=el.aff;P.el_cs=D.coll[el.coll]?.s;for(const k of ['FDI','PD','M5S','LEGA','FI','AZIV','AVS'])P['el_'+k]=el[k];}const sa=D.san.get(P.c);if(sa){for(const k in SA)P['sa_'+k]=sa[k];P.sa_asl=sa.asl;}}
+  for(const f of comuni.features){const P=f.properties,l=D.lav.get(P.c),g=D.idg.get(P.c);if(l){P.la_dis=l.dis;P.la_giov=l.giov;P.la_occ=l.occ;P.la_dv=l.dis!=null&&l.dis0!=null?+(l.dis-l.dis0).toFixed(1):null;P.la_a=l.area;}if(g)for(const k in IG)P['ig_'+k]=g[k];const el=D.ele.get(P.c);if(el){P.el_p1=el.p1;P.el_aff=el.aff;P.el_cs=D.coll[el.coll]?.s;for(const k of ['FDI','PD','M5S','LEGA','FI','AZIV','AVS'])P['el_'+k]=el[k];}const eu=D.eu.get(P.c);if(eu){P.eu_p1=eu.p1;P.eu_aff=eu.aff;for(const k of ELX.eu.k)P['eu_'+k]=eu[k];}const sa=D.san.get(P.c);if(sa){for(const k in SA)P['sa_'+k]=sa[k];P.sa_asl=sa.asl;}}
   const prov=topojson.mesh(topo,topo.objects.prov,(a,b)=>a!==b), reg=topojson.mesh(topo,topo.objects.reg,(a,b)=>a!==b), coast=topojson.mesh(topo,topo.objects.reg,(a,b)=>a===b);
   const pts=(arr,f)=>({type:'FeatureCollection',features:arr.map((d,i)=>({type:'Feature',id:i,geometry:{type:'Point',coordinates:[d.lon,d.lat]},properties:f(d,i)}))});
   map=new maplibregl.Map({container:'map',attributionControl:false,center:[12.4,41.9],zoom:5,minZoom:3,maxZoom:15,maxBounds:[[-2,32],[27,50.5]],dragRotate:false,pitchWithRotate:false,
@@ -833,8 +849,8 @@ function tipHtml(f){
   switch(f.layer.id){
     case 'po-fill':{const c=byCode.get(p.c)?.properties,v=p['po_'+pom],M=POP[pom];return `<b>${esc(c?.n)}</b><span class="m">${esc(c?.p)} · ${nf(+p.pop||0)} residenti</span><br>${v!=null?`<span class="mono">${pom==='var'&&v>0?'+':''}${nf(+v,pom==='vec'?0:1)}${pom==='eta'?' anni':pom==='vec'?'':' %'}</span> <span class="m">${esc(M.t.toLowerCase())}</span>`:'<span class="m">senza dato</span>'}`;}
     case 'la-fill':{const c=byCode.get(p.c)?.properties,v=p['la_'+lav],M=LAV[lav],a=D.lavAree[p.la_a];return `<b>${esc(a?.n||c?.p)}</b><span class="m">provincia · ${esc(M.t.toLowerCase())}</span><br>${v!=null?`<span class="mono">${lav==='dv'&&v>0?'+':''}${nf(+v,1)}${lav==='dv'?' punti':' %'}</span> <span class="m">· ${esc(c?.n)}</span>`:'<span class="m">senza dato</span>'}`;}
-    case 'el-fill':{const c=byCode.get(p.c)?.properties,e=D.ele.get(p.c);if(!e)return `<b>${esc(c?.n)}</b><br><span class="m">senza dato</span>`;const k=D.coll[e.coll];
-      const v=elm==='p1'?`${esc(PARTY[e.p1]?.[1]||e.p1)} <span class="mono">${nf(e[e.p1],1)} %</span>`:elm==='aff'?`affluenza <span class="mono">${nf(e.aff,1)} %</span>`:elm==='coll'?`${esc(k?.e||'')} <span class="m">(${esc(SCH[k?.s]?.[1]||'')}, ${nf(k?.p,1)} %)</span>`:`${esc(PARTY[elm][1])} <span class="mono">${nf(e[elm],1)} %</span>`;
+    case 'el-fill':{const c=byCode.get(p.c)?.properties,e=elData().get(p.c);if(!e)return `<b>${esc(c?.n)}</b><br><span class="m">senza dato</span>`;const k=elx==='pol'?D.coll[e.coll]:null;
+      const v=elm==='p1'?`${esc(PARTY[e.p1]?.[1]||e.p1)} <span class="mono">${nf(e[e.p1],1)} %</span>`:elm==='aff'?`affluenza <span class="mono">${nf(e.aff,1)} %</span>`:elm==='coll'&&elx==='pol'?`${esc(k?.e||'')} <span class="m">(${esc(SCH[k?.s]?.[1]||'')}, ${nf(k?.p,1)} %)</span>`:`${esc(PARTY[elm][1])} <span class="mono">${nf(e[elm],1)} %</span>`;
       return `<b>${esc(c?.n)}</b><span class="m"> ${esc(c?.p||'')}</span><br>${v}`;}
     case 'sa-fill':{const c=byCode.get(p.c)?.properties,v=p['sa_'+sam],M=SA[sam];return `<b>${esc(M.s==='ASL'?'ASL '+(p.sa_asl||'n.d.'):'Provincia '+(c?.p||''))}</b><span class="m"> · ${esc(c?.n)}</span><br>${v!=null?`<span class="mono">${nf(+v,M.d)}</span> <span class="m">${esc(M.t.toLowerCase())}</span>`:'<span class="m">senza dato</span>'}`;}
     case 'ig-fill':{const c=byCode.get(p.c)?.properties,v=p['ig_'+igm];return `<b>${esc(c?.n)}</b><span class="m">${esc(c?.p)} · ${esc(IG[igm].t.toLowerCase())}</span><br>${v!=null?`<span class="mono">${nf(+v,1)} %</span>`:'<span class="m">senza dato</span>'}`;}
@@ -898,6 +914,10 @@ function showComune(code,fly){
   const el=D.ele.get(code);
   if(el){const k=D.coll[el.coll],top=['FDI','PD','M5S','LEGA','FI','AZIV','AVS'].map(x=>[x,el[x]]).sort((a,b)=>b[1]-a[1]).slice(0,4);
     h+=`<dl style="margin-top:12px;padding-top:10px;border-top:1px solid var(--line)"><dt>Affluenza 2022</dt><dd class="mono">${nf(el.aff,1)} % <span style="color:var(--mut)">(Italia ${nf(D.elMeta.aff,1)})</span></dd>${top.map(([x,v])=>`<dt><i style="display:inline-block;width:8px;height:8px;border-radius:50%;background:${PARTY[x][0]};margin-right:6px"></i>${esc(PARTY[x][1])}</dt><dd class="mono">${nf(v,1)} %</dd>`).join('')}${k?`<dt>Eletto nel collegio</dt><dd>${esc(k.e)} <span style="color:var(--mut)">${esc(SCH[k.s]?.[1]||'')}</span></dd>`:''}</dl><div class="note" style="font-size:11px;margin-top:4px">Camera, 25/9/2022 · ${esc(el.coll.replace(/^.* - U/,'collegio U'))}${el.nc>1?' (il comune è diviso in più collegi: mostro il principale)':''} · Ministero dell'Interno</div>`;}
+  const eu=D.eu.get(code);
+  if(eu){const top=ELX.eu.k.map(x=>[x,eu[x]]).sort((a,b)=>b[1]-a[1]).slice(0,3);h+=`<dl style="margin-top:8px"><dt>Affluenza europee 2024</dt><dd class="mono">${nf(eu.aff,1)} %</dd>${top.map(([x,v])=>`<dt style="padding-left:14px">${esc(x==='FI'?'FI - Noi moderati':PARTY[x][1])}</dt><dd class="mono">${nf(v,1)} %</dd>`).join('')}</dl>`;}
+  const rg=byCode.get(code)?.properties?.r;const ss=rg?D.sen.filter(x=>x.r&&nreg(x.r)===nreg(rg)):[];
+  if(ss.length)h+=`<details style="margin-top:8px"><summary style="cursor:pointer;color:var(--mut);font-size:12px">${ss.length} senatori eletti in ${esc(rg.split('/')[0])}</summary><ul style="margin:6px 0 0;padding-left:16px;font-size:12px">${ss.map(x=>`<li><i style="display:inline-block;width:7px;height:7px;border-radius:50%;background:${senCol(x.g)};margin-right:5px"></i>${esc(x.n)} <span style="color:var(--mut)">${esc(x.g.split(' - ')[0].split(' (')[0])}</span></li>`).join('')}</ul></details>`;
   const sa=D.san.get(code);
   if(sa){h+=`<dl style="margin-top:12px;padding-top:10px;border-top:1px solid var(--line)"><dt>Assistiti per medico di base</dt><dd class="mono">${nf(sa.mmg)}</dd><dt>Bambini per pediatra</dt><dd class="mono">${nf(sa.ped)}</dd><dt>Posti letto <span style="color:var(--dim)">prov.</span></dt><dd class="mono">${nf(sa.pl,2)} ‰</dd></dl><div class="note" style="font-size:11px;margin-top:4px">ASL ${esc(sa.asl||'n.d.')} · Ministero della Salute (medici ${D.saMeta.anno_asl}, letti ${D.saMeta.anno_letti})</div>`;}
   if(ig){h+=`<dl style="margin-top:12px;padding-top:10px;border-top:1px solid var(--line)"><dt>Residenti a rischio frana</dt><dd class="mono" title="${nf(ig.frn)} residenti">${nf(ig.fr,1)} %</dd><dt>In aree alluvionabili</dt><dd class="mono" title="${nf(ig.aln)} residenti">${nf(ig.al,1)} %</dd><dt>Superficie a rischio frana</dt><dd class="mono">${nf(ig.afr,1)} %</dd><dt>Superficie alluvionabile</dt><dd class="mono">${nf(ig.aal,1)} %</dd></dl><div class="note" style="font-size:11px;margin-top:4px">${nf(ig.frn)} residenti a rischio frana, ${nf(ig.aln)} in aree alluvionabili · ISPRA IdroGEO</div>`;}
@@ -968,7 +988,7 @@ $('.ph h2').addEventListener('click',()=>{if(innerWidth<=700)$('#panel').classLi
 /* ---------- avvio ---------- */
 (async()=>{
   try{
-    const [metaT,topo,red,carb,terr,cent,col,rinT,pnT,poT,incT,staT,aerT,porT,ospT,tstT,treT,ariaT,lavT,lavaT,idgT,farT,sanT,eleT,col2T]=await Promise.all(Object.entries(FILES).map(([k,u])=>OPT.has(k)?load(u).catch(()=>''):load(u)));
+    const [metaT,topo,red,carb,terr,cent,col,rinT,pnT,poT,incT,staT,aerT,porT,ospT,tstT,treT,ariaT,lavT,lavaT,idgT,farT,sanT,eleT,col2T,euT,senT]=await Promise.all(Object.entries(FILES).map(([k,u])=>OPT.has(k)?load(u).catch(()=>''):load(u)));
     const meta=JSON.parse(metaT), dd=(iso,o)=>new Date(iso).toLocaleDateString('it-IT',{timeZone:'Europe/Rome',...o});
     D.dC=dd(meta.carburanti.estrazione+'T12:00:00Z',{day:'numeric',month:'short',year:'numeric'}); D.dCs=dd(meta.carburanti.estrazione+'T12:00:00Z',{day:'numeric',month:'short'});
     D.tRange=dd(meta.terremoti.da,{day:'numeric',month:'short'})+' – '+dd(meta.terremoti.a,{day:'numeric',month:'short',year:'numeric'});
@@ -986,6 +1006,8 @@ $('.ph h2').addEventListener('click',()=>{if(innerWidth<=700)$('#panel').classLi
     D.idg=new Map(csv(idgT).map(r=>[r.c,{fr:num(r.fr),al:num(r.al),frn:num(r.frn),aln:num(r.aln),afr:num(r.afr),aal:num(r.aal)}]));
     D.igMeta={frn:0,aln:0};for(const g of D.idg.values()){D.igMeta.frn+=g.frn||0;D.igMeta.aln+=g.aln||0;}
     D.ele=new Map(csv(eleT).map(r=>[r.c,{aff:num(r.aff),p1:r.p1,coll:r.coll,nc:+r.ncoll,...Object.fromEntries(Object.keys(PARTY).map(k=>[k,num(r[k])]))}]));D.coll=col2T?JSON.parse(col2T):{};D.elMeta=meta.elezioni||{};
+    D.eu=new Map(csv(euT).map(r=>[r.c,{aff:num(r.aff),p1:r.p1,...Object.fromEntries(Object.keys(PARTY).map(k=>[k,num(r[k])]))}]));D.euMeta=meta.europee||{};
+    D.sen=senT?JSON.parse(senT):[];D.senD=meta.senato?.letto?new Date(meta.senato.letto+'T12:00:00Z').toLocaleDateString('it-IT',{day:'numeric',month:'short',year:'numeric'}):'';
     D.san=new Map(csv(sanT).map(r=>[r.c,{asl:r.asl,mmg:num(r.mmg),ped:num(r.ped),gm:num(r.gm),pl:num(r.pl)}]));D.saMeta=meta.sanita||{};
     D.far=P(farT); D.farMeta=meta.farmacie; D.dFar=meta.farmacie?new Date(meta.farmacie.estrazione+'T12:00:00Z').toLocaleDateString('it-IT',{day:'numeric',month:'short',year:'numeric'}):'';
     D.apMeta=meta.aree_protette; D.dAp=meta.aree_protette?.dati?'dati del '+new Date(meta.aree_protette.dati+'T12:00:00Z').toLocaleDateString('it-IT',{day:'numeric',month:'short',year:'numeric'}):'';

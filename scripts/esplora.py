@@ -18,22 +18,18 @@ def get(url, headers=None, n=600, show=True):
         print(f"ERR {url[:150]} -> {e}")
 
 
-print("== ISPRA open-data page assets")
-h = get("https://idrogeo.isprambiente.it/app/page/open-data", show=False).decode("utf-8", "replace")
-js = re.findall(r'(?:src|href)="([^"]+\.(?:js|css))"', h)
-print(js)
-for j in js:
-    if j.endswith(".js"):
-        u = j if j.startswith("http") else "https://idrogeo.isprambiente.it" + (j if j.startswith("/") else "/app/" + j)
-        b = get(u, show=False)
-        if b:
-            t = b.decode("utf-8", "replace")
-            for m in sorted(set(re.findall(r'["\'`]([^"\'`]*(?:opendata|open-data|download|\.zip|\.xlsx)[^"\'`]*)["\'`]', t)))[:60]:
-                if len(m) < 200:
-                    print("   ", m)
-print("== ISTAT disoccupazione province (151_914)")
-get("https://esploradati.istat.it/SDMXWS/rest/dataflow/IT1/151_914/1.0?references=datastructure", n=300)
-get("https://esploradati.istat.it/SDMXWS/rest/data/IT1,151_914,1.0/A.IT+ITH31+023.UNEM_R.N.9.Y15-74.....?startPeriod=2023",
-    headers={"Accept": "application/vnd.sdmx.data+csv;version=1.0.0"}, n=1500)
-get("https://esploradati.istat.it/SDMXWS/rest/data/IT1,151_914,1.0/A..UNEM_R?startPeriod=2024",
-    headers={"Accept": "application/vnd.sdmx.data+csv;version=1.0.0"}, n=1500)
+print("== ISPRA endpoint pir")
+t = get("https://idrogeo.isprambiente.it/app/main-UKBC36ST.js", show=False).decode("utf-8", "replace")
+t += get("https://idrogeo.isprambiente.it/app/chunk-NHJMASR2.js", show=False).decode("utf-8", "replace")
+for m in sorted(set(re.findall(r'["\'`](/?(?:api/)?pir[^"\'`]{0,80}|[^"\'`]{0,60}indicator[^"\'`]{0,60})["\'`]', t)))[:60]:
+    print("   ", m)
+i = t.find("api:{")
+print(t[i:i + 1500])
+for u in ["https://idrogeo.isprambiente.it/api/pir/regioni/5", "https://idrogeo.isprambiente.it/api/pir/province/23"]:
+    get(u, n=400)
+print("== ISTAT DSD 151_914")
+x = get("https://esploradati.istat.it/SDMXWS/rest/dataflow/IT1/151_914/1.0?references=datastructure", show=False).decode()
+print(re.findall(r'<structure:Dimension id="([^"]+)"[^>]*position="(\d+)"', x))
+print(re.findall(r'<structure:Dimension id="([^"]+)"', x))
+d = get("https://esploradati.istat.it/SDMXWS/rest/data/IT1,151_914,1.0/A.ITH31+ITC11.......?startPeriod=2024",
+        headers={"Accept": "application/vnd.sdmx.data+csv;version=1.0.0"}, n=3000)

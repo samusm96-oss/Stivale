@@ -144,5 +144,39 @@
    "csx": 12
   },
   "comuni": 7890
+ },
+ "europee": {
+  "data": "2024-06-09",
+  "aff": 49.67,
+  "liste": {
+   "FDI": 28.82,
+   "PD": 24.08,
+   "M5S": 9.99,
+   "FI": 9.61,
+   "LEGA": 9.0,
+   "AVS": 6.71,
+   "SUE": 3.76,
+   "AZ": 3.34,
+   "PTD": 2.21,
+   "LIB": 1.22,
+   "SVP": 0.51,
+   "ALTRI": 0.73
+  },
+  "comuni": 7895
+ },
+ "senato": {
+  "letto": "2026-12-06",
+  "senatori": 205,
+  "gruppi": {
+   "MoVimento 5 Stelle": 25,
+   "Partito Democratico - Italia Democratica e Progressista": 35,
+   "Lega Salvini Premier - Partito Sardo d'Azione": 30,
+   "Misto": 11,
+   "Fratelli d'Italia": 63,
+   "Forza Italia - Berlusconi Presidente - PPE": 18,
+   "Civici d'Italia - UDC - Noi Moderati (Noi con l'Italia, Coraggio Italia, Italia al Centro) - MAIE - Centro Popolare - Sud chiama Nord": 8,
+   "Per le Autonomie (SVP-PATT, Campobase)": 7,
+   "Italia Viva - Casa Riformista": 8
+  }
  }
 }

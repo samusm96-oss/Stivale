@@ -73,7 +73,7 @@ def main():
     sostegno = defaultdict(set)
     for f, r in righe:
         g = lambda *k: next((r[x] for x in k if x in r and r[x] not in (None, "")), "")
-        circ, coll, com = g("CIRC-REG", "CIRCOSCRIZIONE"), g("COLLUNINOM", "COLLEGIO UNINOMINALE"), g("COMUNE")
+        circ, coll, com = g("CIRC-REG", "CIRCOSCRIZIONE", "REGIONE"), g("COLLUNINOM", "COLLEGIO UNINOMINALE", "COLLEGIO"), g("COMUNE")
         if not com:
             continue
         k = (circ, coll, com)
@@ -83,7 +83,7 @@ def main():
             c["liste"][lista(ds)] += n(g("VOTILISTA"))
         nome = (g("NOME") + " " + g("COGNOME")).strip().title()
         if nome:
-            c["cand"][nome] = n(g("VOTICANDIDATO"))
+            c["cand"][nome] = n(g("VOTICANDIDATO", "TOTVOTI"))
             if ds:
                 sostegno[(coll or circ, nome)].add(lista(ds))
     for (circ, coll, com), c in C.items():
@@ -115,6 +115,9 @@ def main():
     for (circ, coll, com), c in C.items():
         rc = reg_of(circ)
         cands = byreg.get((rc, norm(com))) or (bynat.get(norm(com)) if len(bynat.get(norm(com), [])) == 1 else None)
+        if not cands:  # nomi bilingui o abbreviati: prefisso unico nella regione
+            pre = [c2 for (r2, nm), cs in byreg.items() if r2 == rc and (nm.startswith(norm(com)) or norm(com).startswith(nm)) for c2 in cs]
+            cands = pre if len(pre) == 1 else None
         if not cands or len(cands) != 1:
             persi.append(com); continue
         code = cands[0]

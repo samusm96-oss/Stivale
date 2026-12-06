@@ -40,6 +40,6 @@ Prossimi candidati (fonti italiane aperte, in ordine di valore/fattibilità):
 1. ~~Qualità dell'aria (EEA, ogni 3 ore)~~ fatto il 6/12.
 2. ~~Treni: stazioni e rete Trenitalia per treni al giorno~~ fatto il 6/12; ritardi in diretta senza fonte aperta (ViaggiaTreno blocca i server).
 3. ~~Incendi attivi (NASA FIRMS)~~ fatto il 5/12; allerte GDACS.
-4. Aree protette (EUAP/Natura 2000); ~~rischio idrogeologico per comune (ISPRA IdroGEO)~~ fatto il 6/12.
+4. ~~Aree protette (EUAP/Natura 2000)~~ fatto il 6/12; ~~rischio idrogeologico per comune (ISPRA IdroGEO)~~ fatto il 6/12.
 5. ~~Aeroporti, porti, stazioni, ospedali (OpenStreetMap)~~ fatto il 5/12; ~~farmacie (Ministero della Salute)~~ fatto il 6/12; autovelox, scuole.
 6. ~~Lavoro per provincia (ISTAT forze di lavoro)~~ fatto il 6/12; sanità, Parlamento.

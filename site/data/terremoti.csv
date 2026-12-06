@@ -1,4 +1,10 @@
 t,lat,lon,depth,mag,mt,luogo
+2026-12-06T09:04Z,43.949,11.909,7.4,2.0,ML,Santa Sofia (FC)
+2026-12-06T08:00Z,38.362,15.239,112.2,2.5,ML,Costa Siciliana nord-orientale (Messina)
+2026-12-06T06:26Z,43.944,11.908,7.7,2.2,ML,Santa Sofia (FC)
+2026-12-06T05:41Z,44.305,10.691,6.8,2.1,ML,3 km W Lama Mocogno (MO)
+2026-12-06T02:51Z,37.761,15.019,0.4,2.1,ML,10 km W Milo (CT)
+2026-12-06T02:36Z,38.280,14.441,206.5,2.8,ML,Costa Siciliana nord-orientale (Messina)
 2026-12-05T17:13Z,42.434,13.377,10.7,2.5,ML,7 km E Pizzoli (AQ)
 2026-12-05T15:41Z,38.668,15.394,236.5,3.3,ML,Tirreno Meridionale [Mare]
 2026-12-05T14:51Z,38.541,14.534,8.5,2.3,ML,Isole Eolie (Messina)
@@ -211,5 +217,3 @@ t,lat,lon,depth,mag,mt,luogo
 2026-11-06T17:49Z,42.718,12.477,8.9,2.1,ML,6 km W Acquasparta (TR)
 2026-11-06T15:34Z,39.316,15.604,4.9,2.1,ML,Tirreno Meridionale [Mare]
 2026-11-06T12:41Z,38.055,14.273,11.1,2.3,ML,Costa Siciliana nord-orientale (Messina)
-2026-11-06T00:51Z,38.470,15.509,128.9,2.7,ML,Tirreno Meridionale [Mare]
-2026-11-05T20:55Z,42.914,12.870,10.3,2.0,ML,5 km NW Sellano (PG)

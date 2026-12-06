@@ -56,5 +56,29 @@
   "pop_frane_p": 2.17678655747,
   "pop_alluvioni": 6818375,
   "pop_alluvioni_p": 11.4722286383
+ },
+ "lavoro": {
+  "anno": 2025,
+  "base": 2019,
+  "dis_it": 6.147805,
+  "dis_it0": 9.934087,
+  "occ_it": 62.526358,
+  "giov_it": 20.564626,
+  "province": 107,
+  "comuni": 7896
+ },
+ "farmacie": {
+  "estrazione": "2026-12-04",
+  "attive": 20782,
+  "in_mappa": 18941,
+  "senza_coordinate": 1841,
+  "tipi": {
+   "Ordinaria": 18132,
+   "-": 107,
+   "Dispensario": 548,
+   "Succursale": 85,
+   "Dispensario Stagionale": 33,
+   "Dispensario stagionale": 36
+  }
  }
 }

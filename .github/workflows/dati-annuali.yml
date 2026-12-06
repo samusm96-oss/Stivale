@@ -40,7 +40,7 @@ jobs:
         if: github.event.inputs.modo != 'esplora'
         continue-on-error: true
         run: python3 scripts/sanita.py
-      - name: Elezioni politiche 2022 (Ministero dell'Interno, una tantum)
+      - name: Elezioni politiche 2022 ed europee 2024 (Ministero dell'Interno, una tantum)
         if: github.event.inputs.modo != 'esplora'
         continue-on-error: true
         run: python3 scripts/elezioni.py
@@ -60,4 +60,4 @@ jobs:
         if: github.event.inputs.modo != 'esplora'
         run: |
           python3 scripts/salva.py "Dati periodici del $(date -u +%F): ISTAT, OpenStreetMap, orario Trenitalia" \
-            --file popolazione.csv lavoro.csv lavoro_aree.json farmacie.csv sanita.csv elezioni.csv collegi.json aree_protette.json stazioni.csv aeroporti.csv porti.csv ospedali.csv treni_stazioni.csv treni_rete.json --chiavi popolazione lavoro farmacie sanita elezioni aree_protette osm treni
+            --file popolazione.csv lavoro.csv lavoro_aree.json farmacie.csv sanita.csv elezioni.csv collegi.json europee.csv aree_protette.json stazioni.csv aeroporti.csv porti.csv ospedali.csv treni_stazioni.csv treni_rete.json --chiavi popolazione lavoro farmacie sanita elezioni europee aree_protette osm treni

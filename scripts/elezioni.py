@@ -18,7 +18,7 @@ LISTE = [("FDI", r"FRATELLI D'ITALIA"), ("PD", r"PARTITO DEMOCRATICO"), ("M5S", 
          ("LEGA", r"^LEGA"), ("FI", r"FORZA ITALIA"), ("AZIV", r"AZIONE"), ("AVS", r"ALLEANZA VERDI"),
          ("PE", r"\+EUROPA|PIU' EUROPA"), ("NM", r"NOI MODERATI"), ("SVP", r"SVP|SÜDTIROLER|SUDTIROLER"),
          ("IC", r"IMPEGNO CIVICO"), ("IX", r"ITALEXIT"), ("UP", r"UNIONE POPOLARE"), ("ISP", r"ITALIA SOVRANA")]
-REG = {"PIEMONTE": "01", "VALLE D'AOSTA": "02", "LOMBARDIA": "03", "TRENTINO": "04", "VENETO": "05", "FRIULI": "06",
+REG = {"PIEMONTE": "01", "VALLE D'AOSTA": "02", "VALLE D`AOSTA": "02", "VALLE DAOSTA": "02", "LOMBARDIA": "03", "TRENTINO": "04", "VENETO": "05", "FRIULI": "06",
        "LIGURIA": "07", "EMILIA": "08", "TOSCANA": "09", "UMBRIA": "10", "MARCHE": "11", "LAZIO": "12", "ABRUZZO": "13",
        "MOLISE": "14", "CAMPANIA": "15", "PUGLIA": "16", "BASILICATA": "17", "CALABRIA": "18", "SICILIA": "19", "SARDEGNA": "20"}
 
@@ -54,7 +54,7 @@ def n(v):
 
 
 def reg_of(circ):
-    c = circ.upper()
+    c = circ.upper().replace("TRENTINO-ALTO ADIGE", "TRENTINO").replace("FRIULI-VENEZIA GIULIA", "FRIULI")
     return next((v for k, v in REG.items() if c.startswith(k)), None)
 
 
@@ -152,5 +152,57 @@ def main():
     print(meta["elezioni"])
 
 
+LISTE_EU = [("FDI", r"FRATELLI D'ITALIA"), ("PD", r"PARTITO DEMOCRATICO"), ("M5S", r"MOVIMENTO 5 STELLE"),
+            ("FI", r"FORZA ITALIA"), ("LEGA", r"^LEGA"), ("AVS", r"ALLEANZA VERDI"), ("SUE", r"STATI UNITI D'EUROPA"),
+            ("AZ", r"AZIONE"), ("PTD", r"PACE TERRA DIGNIT"), ("LIB", r"^LIBERTA"), ("SVP", r"SVP|SUDTIROLER")]
+
+
+def europee():
+    """Europee 9 giugno 2024 per comune -> site/data/europee.csv"""
+    if (OUT / "europee.csv").exists() and "--forza" not in sys.argv:
+        print("europee 2024 già presenti"); return
+    rd = list(csv.DictReader(io.StringIO(get("europee-2024-italia-livcomune.csv")), delimiter=";"))
+    print("europee righe", len(rd))
+    lk = lambda d: next((k for k, rx in LISTE_EU if re.search(rx, d.upper())), "ALTRI")
+    C = {}
+    for r in rd:
+        k = (r["DESCREGIONE"], r["DESCPROVINCIA"], r["DESCCOMUNE"])
+        c = C.setdefault(k, {"el": n(r["ELETTORI"]), "vo": n(r["VOTANTI"]), "l": defaultdict(int)})
+        c["l"][lk(r["DESCLISTA"])] += n(r["NUMVOTI"])
+    topo = json.loads((OUT / "italia.topo.json").read_text())
+    gp = {g["properties"]["c"]: g["properties"] for g in topo["objects"]["comuni"]["geometries"]}
+    byreg = defaultdict(list)
+    for c, p in gp.items():
+        byreg[(p["rc"], norm(p["n"]))].append(c)
+    keys = [k for k, _ in LISTE_EU] + ["ALTRI"]
+    out, persi, tot, el_it, vo_it = {}, [], defaultdict(int), 0, 0
+    for (reg, prov, com), c in C.items():
+        rc = reg_of(reg)
+        cs = byreg.get((rc, norm(com)))
+        if not cs:
+            pre = [c2 for (r2, nm), x in byreg.items() if r2 == rc and (nm.startswith(norm(com)) or norm(com).startswith(nm)) for c2 in x]
+            cs = pre if len(pre) == 1 else None
+        if not cs or len(cs) != 1:
+            persi.append(com); continue
+        tv = sum(c["l"].values()) or 1
+        el_it += c["el"]; vo_it += c["vo"]
+        for l, v in c["l"].items():
+            tot[l] += v
+        out[cs[0]] = [cs[0], f"{c['vo'] / c['el'] * 100:.1f}" if c["el"] else "", max(c["l"].items(), key=lambda x: x[1])[0]] + \
+                     [f"{c['l'].get(k, 0) / tv * 100:.1f}" for k in keys]
+    print("europee: comuni", len(out), "non abbinati", len(persi), persi[:15])
+    if len(out) < 7500:
+        sys.exit("europee: troppi pochi comuni")
+    with open(OUT / "europee.csv", "w", newline="") as fh:
+        w = csv.writer(fh); w.writerow(["c", "aff", "p1"] + keys); w.writerows(sorted(out.values()))
+    tv = sum(tot.values())
+    mp = OUT / "meta.json"
+    meta = json.loads(mp.read_text())
+    meta["europee"] = {"data": "2024-06-09", "aff": round(vo_it / el_it * 100, 2), "liste": {k: round(tot.get(k, 0) / tv * 100, 2) for k in keys}, "comuni": len(out)}
+    mp.write_text(json.dumps(meta, ensure_ascii=False))
+    print(meta["europee"])
+
+
 if __name__ == "__main__":
     main()
+    europee()

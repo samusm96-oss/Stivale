@@ -1,0 +1,24 @@
+name: Rischio frane e alluvioni (ISPRA IdroGEO)
+
+on:
+  schedule:
+    - cron: "41 4 3 2,8 *"   # due volte l'anno: gli indicatori ISPRA cambiano ogni qualche anno
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: dati-periodici
+  cancel-in-progress: false
+
+jobs:
+  idrogeo:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v7
+      - name: Indicatori ISPRA per comune
+        run: python3 scripts/idrogeo.py
+      - name: Salva
+        run: python3 scripts/salva.py "Rischio frane e alluvioni ISPRA del $(date -u +%F)" --file idrogeo.csv --chiavi idrogeo

@@ -28,6 +28,10 @@ jobs:
         if: github.event.inputs.modo != 'esplora'
         continue-on-error: true
         run: python3 scripts/istat.py
+      - name: Lavoro per provincia (ISTAT)
+        if: github.event.inputs.modo != 'esplora'
+        continue-on-error: true
+        run: python3 scripts/lavoro.py
       - name: Stazioni, aeroporti, porti, ospedali (OpenStreetMap)
         if: github.event.inputs.modo != 'esplora'
         continue-on-error: true
@@ -40,4 +44,4 @@ jobs:
         if: github.event.inputs.modo != 'esplora'
         run: |
           python3 scripts/salva.py "Dati periodici del $(date -u +%F): ISTAT, OpenStreetMap, orario Trenitalia" \
-            --file popolazione.csv stazioni.csv aeroporti.csv porti.csv ospedali.csv treni_stazioni.csv treni_rete.json --chiavi popolazione osm treni
+            --file popolazione.csv lavoro.csv lavoro_aree.json stazioni.csv aeroporti.csv porti.csv ospedali.csv treni_stazioni.csv treni_rete.json --chiavi popolazione lavoro osm treni

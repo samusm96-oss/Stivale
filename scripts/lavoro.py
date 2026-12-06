@@ -57,9 +57,18 @@ def serie(flow, tipo, eta, da):
 
 
 def nomi_aree():
-    x = get(f"{WS}/codelist/IT1/CL_ITTER107").decode("utf-8")
-    return {m.group(1): m.group(2) for m in re.finditer(
-        r'<structure:Code id="([^"]+)"[^>]*>\s*<common:Name xml:lang="it">([^<]+)</common:Name>', x)}
+    """Nomi dei territori dal codelist collegato al dataflow (struttura SDMX completa)."""
+    x = get(f"{WS}/dataflow/IT1/151_914/1.0?references=all").decode("utf-8")
+    out = {}
+    for blk in re.findall(r"<structure:Codelist\b.*?</structure:Codelist>", x, re.S):
+        if "ITTER" not in blk[:300]:
+            continue
+        for m in re.finditer(r'<structure:Code\b[^>]*\bid="([^"]+)"[^>]*>(.*?)</structure:Code>', blk, re.S):
+            n = re.search(r'<common:Name xml:lang="it">([^<]+)</common:Name>', m.group(2))
+            if n:
+                out[m.group(1)] = n.group(1)
+    print("nomi territori:", len(out), list(out.items())[:3])
+    return out
 
 
 def main():

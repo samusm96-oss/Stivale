@@ -1,4 +1,4 @@
-name: Dati periodici (ISTAT, OpenStreetMap, orario Trenitalia)
+name: Dati periodici (ISTAT, Salute, OpenStreetMap, orario Trenitalia)
 
 on:
   schedule:
@@ -32,6 +32,10 @@ jobs:
         if: github.event.inputs.modo != 'esplora'
         continue-on-error: true
         run: python3 scripts/lavoro.py
+      - name: Farmacie (Ministero della Salute)
+        if: github.event.inputs.modo != 'esplora'
+        continue-on-error: true
+        run: python3 scripts/farmacie.py
       - name: Stazioni, aeroporti, porti, ospedali (OpenStreetMap)
         if: github.event.inputs.modo != 'esplora'
         continue-on-error: true
@@ -44,4 +48,4 @@ jobs:
         if: github.event.inputs.modo != 'esplora'
         run: |
           python3 scripts/salva.py "Dati periodici del $(date -u +%F): ISTAT, OpenStreetMap, orario Trenitalia" \
-            --file popolazione.csv lavoro.csv lavoro_aree.json stazioni.csv aeroporti.csv porti.csv ospedali.csv treni_stazioni.csv treni_rete.json --chiavi popolazione lavoro osm treni
+            --file popolazione.csv lavoro.csv lavoro_aree.json farmacie.csv stazioni.csv aeroporti.csv porti.csv ospedali.csv treni_stazioni.csv treni_rete.json --chiavi popolazione lavoro farmacie osm treni

@@ -48,5 +48,13 @@
    "20261121",
    "20271211"
   ]
+ },
+ "idrogeo": {
+  "comuni": 7894,
+  "letto": "2026-12-06",
+  "pop_frane": 1284960,
+  "pop_frane_p": 2.17678655747,
+  "pop_alluvioni": 6818375,
+  "pop_alluvioni_p": 11.4722286383
  }
 }

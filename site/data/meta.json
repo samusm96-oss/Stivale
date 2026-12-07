@@ -165,7 +165,7 @@
   "comuni": 7895
  },
  "senato": {
-  "letto": "2026-12-06",
+  "letto": "2026-12-07",
   "senatori": 205,
   "gruppi": {
    "MoVimento 5 Stelle": 25,
@@ -178,5 +178,14 @@
    "Per le Autonomie (SVP-PATT, Campobase)": 7,
    "Italia Viva - Casa Riformista": 8
   }
+ },
+ "scuole": {
+  "anno": "2026/27",
+  "anno_alunni": "2024/25",
+  "sedi": 51044,
+  "alunni": 6515638,
+  "apc": 18.8,
+  "stra": 12.0,
+  "senza_primaria": 1657
  }
 }

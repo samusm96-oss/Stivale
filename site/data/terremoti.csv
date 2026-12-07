@@ -1,4 +1,10 @@
 t,lat,lon,depth,mag,mt,luogo
+2026-12-07T11:42Z,43.381,12.652,24.8,2.5,ML,3 km SW Scheggia e Pascelupo (PG)
+2026-12-07T02:22Z,38.258,14.865,130.2,2.6,ML,Costa Siciliana nord-orientale (Messina)
+2026-12-06T19:58Z,45.720,10.998,8.5,2.0,ML,4 km S Ala (TN)
+2026-12-06T19:50Z,40.455,16.110,17.2,2.0,ML,6 km SW Accettura (MT)
+2026-12-06T18:44Z,40.450,16.116,29.2,2.2,ML,6 km SW Accettura (MT)
+2026-12-06T11:56Z,40.837,14.086,2.3,2.2,Md,Campi Flegrei
 2026-12-06T09:04Z,43.949,11.909,7.4,2.0,ML,Santa Sofia (FC)
 2026-12-06T08:00Z,38.362,15.239,112.2,2.5,ML,Costa Siciliana nord-orientale (Messina)
 2026-12-06T06:26Z,43.944,11.908,7.7,2.2,ML,Santa Sofia (FC)
@@ -207,13 +213,3 @@ t,lat,lon,depth,mag,mt,luogo
 2026-11-08T06:14Z,38.731,14.128,9.2,2.0,ML,Tirreno Meridionale [Mare]
 2026-11-08T01:21Z,38.778,14.136,9.4,2.0,ML,Tirreno Meridionale [Mare]
 2026-11-07T16:24Z,38.748,14.163,29.0,2.5,ML,Tirreno Meridionale [Mare]
-2026-11-07T13:04Z,43.026,13.357,21.6,2.4,ML,5 km E Sarnano (MC)
-2026-11-07T09:27Z,41.786,15.881,24.1,2.1,ML,7 km S Carpino (FG)
-2026-11-07T08:57Z,38.760,14.200,28.3,2.4,ML,Tirreno Meridionale [Mare]
-2026-11-07T06:56Z,40.264,15.710,8.8,2.3,ML,2 km SE Montesano sulla Marcellana (SA)
-2026-11-07T03:09Z,38.750,14.101,3.3,2.0,ML,Tirreno Meridionale [Mare]
-2026-11-07T02:40Z,38.424,15.327,131.6,2.2,ML,Tirreno Meridionale [Mare]
-2026-11-06T22:27Z,38.410,15.387,118.0,2.4,ML,Tirreno Meridionale [Mare]
-2026-11-06T17:49Z,42.718,12.477,8.9,2.1,ML,6 km W Acquasparta (TR)
-2026-11-06T15:34Z,39.316,15.604,4.9,2.1,ML,Tirreno Meridionale [Mare]
-2026-11-06T12:41Z,38.055,14.273,11.1,2.3,ML,Costa Siciliana nord-orientale (Messina)

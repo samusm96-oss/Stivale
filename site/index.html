@@ -409,12 +409,7 @@ const SA={mmg:{t:'Assistiti per medico di base',u:'scelte per medico di medicina
  gm:{t:'Guardia medica',u:'punti ogni 100.000 residenti, per ASL',T:[3,5,7,9,12,15,20,30],C:SA_W,d:1,s:'ASL'},
  pl:{t:'Posti letto ospedalieri',u:'ogni 1.000 residenti, per provincia',T:[2,2.5,3,3.3,3.6,4,4.5,5.5],C:SA_W,d:2,s:'provincia'}};
 let sam='mmg';
-const SC_C=['#141a2a','#18233d','#1d2e52','#243a68','#2e4880','#3b5899','#5070b4','#6f8fcf','#9cb6ea'];
-const SC={sc:{t:'Sedi scolastiche',u:'statali e paritarie, dall\'infanzia alle superiori',T:[1,2,3,5,8,15,40,120],C:SC_C,d:0},
- s2:{t:'Scuole superiori',u:'sedi di secondaria di secondo grado',T:[1,2,3,5,10,20,40,100],C:SC_C,d:0},
- apc:{t:'Alunni per classe',u:'media, primaria e secondarie',T:[12,14,16,17,18,19,20,22],C:LA_SEQ,d:1},
- stra:{t:'Alunni stranieri',u:'% con cittadinanza non italiana, scuole statali',T:[2,4,6,8,10,13,16,22],C:ramp('#c77dff'),d:1}};
-let scm='sc';
+
 const PARTY={FDI:['#2b5fb4',"Fratelli d'Italia"],PD:['#e0473c','Partito democratico'],M5S:['#f0c330','Movimento 5 Stelle'],LEGA:['#2f9e4f','Lega'],FI:['#5fb0f0','Forza Italia'],AZIV:['#9a62d8','Azione - Italia viva'],AVS:['#86c142','Alleanza Verdi Sinistra'],PE:['#e79ac8','+Europa'],NM:['#3f7fbf','Noi moderati'],SVP:['#a7adb5','SVP'],IC:['#4fb3a5','Impegno civico'],IX:['#7a6a55','Italexit'],UP:['#b03a48','Unione popolare'],ISP:['#5d5d74','Italia sovrana e popolare'],SUE:['#e79ac8',"Stati Uniti d'Europa"],AZ:['#3f6fd8','Azione'],PTD:['#b03a48','Pace terra dignità'],LIB:['#7a6a55','Libertà'],ALTRI:['#7d828b','Altre liste']};
 const SCH={cdx:['#2b5fb4','Centrodestra'],csx:['#e0473c','Centrosinistra'],m5s:['#f0c330','M5S'],aziv:['#9a62d8','Azione - IV'],svp:['#a7adb5','SVP-PATT'],altri:['#7d828b','Altri']};
 const ELX={pol:{t:'Politiche 2022 · Camera',k:['FDI','PD','M5S','LEGA','FI','AZIV','AVS']},eu:{t:'Europee 2024',k:['FDI','PD','M5S','FI','LEGA','AVS','SUE','AZ']}};
@@ -442,6 +437,12 @@ const nreg=x=>(x||'').toLowerCase().normalize('NFD').replace(/[^a-z]/g,'').slice
 const mix=(a,b,t)=>{const h=x=>[1,3,5].map(i=>parseInt(x.slice(i,i+2),16));const A=h(a),B=h(b);return '#'+A.map((v,i)=>Math.round(v+(B[i]-v)*t).toString(16).padStart(2,'0')).join('');};
 const ramp=c=>Array.from({length:9},(_,i)=>mix('#1b1d22',c,(i+1)/9));
 const AFF_C=ramp('#7fd1c7'),AFF_T=[50,55,60,63,66,69,72,76];
+const SC_C=['#141a2a','#18233d','#1d2e52','#243a68','#2e4880','#3b5899','#5070b4','#6f8fcf','#9cb6ea'];
+const SC={sc:{t:'Sedi scolastiche',u:'statali e paritarie, dall\'infanzia alle superiori',T:[1,2,3,5,8,15,40,120],C:SC_C,d:0},
+ s2:{t:'Scuole superiori',u:'sedi di secondaria di secondo grado',T:[1,2,3,5,10,20,40,100],C:SC_C,d:0},
+ apc:{t:'Alunni per classe',u:'media, primaria e secondarie',T:[12,14,16,17,18,19,20,22],C:LA_SEQ,d:1},
+ stra:{t:'Alunni stranieri',u:'% con cittadinanza non italiana, scuole statali',T:[2,4,6,8,10,13,16,22],C:ramp('#c77dff'),d:1}};
+let scm='sc';
 const AP={PNZ:['#2fbf5f','Parco nazionale'],PNZ_m:['#2fbf5f','Parco nazionale'],PNR:['#8fd36b','Parco regionale'],RNS:['#c9dd5a','Riserva statale'],RNR:['#c9dd5a','Riserva regionale'],RNR_m:['#3fb5d0','Riserva regionale marina'],MAR:['#3fb5d0','Area marina protetta'],GAPN:['#3fb5d0','Parco sommerso'],AANP:['#7fa889','Altra area protetta']};
 const apC=['match',['get','t'],...Object.entries(AP).flatMap(([k,[c]])=>[k,c]),'#7fa889'];
 const N2K={s:'ZSC / SIC (habitat)',z:'ZPS (uccelli)',c:'ZSC e ZPS insieme'};
@@ -860,7 +861,8 @@ let hov=null,apHov=null;
 function interact(){
   const tip=$('#tip'), st=$('.stage');
   const FILLS=['comuni-fill','rin-fill','pn-fill','po-fill','la-fill','ig-fill','sa-fill','el-fill','sc-fill'];
-  const pick=['aree-e','aree-n','live','terremoti','incendi','aria','aeroporti','porti','treni','ospedali','farmacie','centrali','carburanti','colonnine',...FILLS];
+  document.querySelectorAll('[data-view],[data-v]').forEach(el=>{const v=el.dataset.view||el.dataset.v;el.style.setProperty('--h',`var(--c-${v},var(--acc))`);});
+const pick=['aree-e','aree-n','live','terremoti','incendi','aria','aeroporti','porti','treni','ospedali','farmacie','centrali','carburanti','colonnine',...FILLS];
   map.on('mousemove',e=>{
     const fs=map.queryRenderedFeatures(e.point,{layers:pick.filter(l=>map.getLayer(l)&&map.getLayoutProperty(l,'visibility')!=='none')});
     const f=fs[0];
@@ -940,7 +942,7 @@ function showInfo(h){const i=$('#info');i.innerHTML=h;i.style.display='block';i.
 function showComune(code,fly){
   const f=byCode.get(code); if(!f) return; const p=f.properties, r=D.red.get(code);
   if(fly){const b=bbox(f);map.fitBounds(b,{padding:120,maxZoom:11,duration:900});}
-  let h=`<button class="x" type="button" aria-label="Chiudi">✕</button><h3>${esc(p.n)}</h3><div class="sub">Provincia ${esc(p.p)} · ${esc(p.r)}</div>`;
+  let h=`<button class="x" type="button" aria-label="Chiudi">✕</button><h3>${esc(p.n)}</h3><div class="sub">Provincia ${esc(p.p)} · ${esc(p.r)}</div><a class="open-c" href="comune.html?c=${code}">Apri la scheda completa <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>`;
   const o=D.po.get(code);
   if(o)h+=`<dl style="margin-bottom:12px;padding-bottom:10px;border-bottom:1px solid var(--line)"><dt>Residenti</dt><dd class="mono">${nf(o.pop)}${o.var!=null?` <span style="color:${o.var>=0?'var(--down)':'var(--up)'}">${o.var>=0?'+':'−'}${nf(Math.abs(o.var),1)} % dal 2019</span>`:''}</dd><dt>Età media</dt><dd class="mono">${nf(o.eta,1)} <span style="color:var(--mut)">(Italia ${nf(D.poNaz.eta,1)})</span></dd><dt>Over 65 ogni 100 under 15</dt><dd class="mono">${nf(o.vec)} <span style="color:var(--mut)">(Italia ${nf(D.poNaz.vec)})</span></dd></dl>`;
   if(r){
@@ -1105,6 +1107,54 @@ $('.ph h2').addEventListener('click',()=>{if(innerWidth<=700)$('#panel').classLi
 .city{font-size:11.5px;color:#e7e9ee;text-shadow:0 0 3px #000,0 0 6px #000;pointer-events:none;white-space:nowrap;font-weight:500;display:none}
 .city::before{content:"";display:inline-block;width:4px;height:4px;border-radius:50%;background:#fff;margin-right:5px;vertical-align:middle;box-shadow:0 0 0 2px #0008}
 .zcity .city{display:block}
+</style>
+<style>
+/* TEMA 2: più colore e più movimento. Ogni sezione ha la sua tinta (--h), usata da menu, viste, indicatori e schede. */
+:root{--bg:#0a0b10;--map:#0c0e14;--pan:#13151c;--pan2:#1a1d26;--line:#262a35;--r:18px;--glow:0 24px 60px -18px #000c;
+  --c-riepilogo:#6aa8ff;--c-societa:#b58cff;--c-economia:#3fd0a0;--c-lavoro:#ff9f43;--c-ritardi:#3fd07a;--c-parlamento:#5f8dff;--c-energia:#ffd447;
+  --c-trasporti:#4fd1ff;--c-opere:#2ec4b6;--c-servizi:#ff6b9a;--c-sanita:#ff6b9a;--c-aria:#7bd88f;--c-rischi:#ff6b5a;--c-scuole:#7f9cff}
+body{background:radial-gradient(1200px 700px at 85% -10%,#1b2140 0,transparent 60%),radial-gradient(900px 600px at -10% 110%,#2a1630 0,transparent 55%),var(--bg)}
+.side{background:linear-gradient(180deg,#0e1018 0%,#0a0b10 100%)}
+.brand b{background:linear-gradient(92deg,#8fc1ff 0%,#b58cff 45%,#ff8fa3 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.srch input{background:#151823;border-color:#272c3a;transition:border-color .25s,box-shadow .25s}
+.srch input:focus{border-color:#6aa8ff;box-shadow:0 0 0 4px #6aa8ff22;outline:none}
+.nav a{position:relative;transition:background .25s,transform .25s;--h:var(--acc)}
+.nav a svg{color:var(--h);opacity:1;filter:drop-shadow(0 0 6px color-mix(in srgb,var(--h) 45%,transparent))}
+.nav a:hover{background:color-mix(in srgb,var(--h) 10%,transparent);transform:translateX(2px)}
+.nav a.on{background:linear-gradient(90deg,color-mix(in srgb,var(--h) 24%,transparent),color-mix(in srgb,var(--h) 6%,transparent))}
+.nav a.on::before{content:"";position:absolute;left:-10px;top:8px;bottom:8px;width:3px;border-radius:3px;background:var(--h);box-shadow:0 0 12px var(--h)}
+.nav a i{background:var(--h);box-shadow:0 0 8px var(--h)}
+.kpis{background:linear-gradient(180deg,#0e1018,#0b0c12)}
+.kpi{position:relative;transition:background .3s;--h:var(--acc)}
+.kpi::before{content:"";position:absolute;left:18px;right:18px;top:0;height:2px;border-radius:0 0 2px 2px;background:linear-gradient(90deg,var(--h),transparent);opacity:.9}
+.kpi:hover{background:linear-gradient(180deg,color-mix(in srgb,var(--h) 12%,transparent),transparent)}
+.kpi .l{color:color-mix(in srgb,var(--h) 55%,#9aa0ab)}
+.stage{background:radial-gradient(900px 600px at 60% 40%,#121726 0,var(--map) 70%)}
+.panel,.card{border-radius:var(--r);border:1px solid transparent;
+  background:linear-gradient(color-mix(in srgb,var(--pan) 92%,transparent),color-mix(in srgb,var(--pan) 92%,transparent)) padding-box,
+             linear-gradient(160deg,#3a4160,#20232d 40%,#2a2238) border-box;backdrop-filter:blur(16px) saturate(140%);box-shadow:var(--glow)}
+.card{animation:sv-in .35s cubic-bezier(.2,.8,.2,1) both}
+.info{animation:sv-in .3s cubic-bezier(.2,.8,.2,1) both}
+@keyframes sv-in{from{opacity:0;transform:translateY(8px) scale(.985)}to{opacity:1;transform:none}}
+.views button{position:relative;--h:var(--acc);transition:transform .2s,border-color .2s,background .25s;background:linear-gradient(180deg,#1b1f2a,#161922)}
+.views button svg{color:var(--h)}
+.views button:hover{transform:translateY(-2px);border-color:color-mix(in srgb,var(--h) 55%,transparent)}
+.views button[aria-pressed=true]{background:linear-gradient(160deg,var(--h),color-mix(in srgb,var(--h) 55%,#1b1d26));color:#0b0c10;border-color:transparent;box-shadow:0 8px 22px -8px var(--h)}
+.views button[aria-pressed=true] svg{color:#0b0c10}
+.allbtns button,.sel{transition:border-color .2s,background .2s}
+.allbtns button:hover{border-color:#4a5168;background:#20242f}
+.row{transition:background .2s}
+.row input{transition:background .2s,border-color .2s,transform .15s}
+.row input:checked{background:linear-gradient(135deg,#6aa8ff,#b58cff);border-color:transparent}
+.row input:active{transform:scale(.9)}
+.ic{box-shadow:0 0 0 3px #ffffff08,0 4px 12px -4px currentColor}
+.cnt{background:linear-gradient(135deg,#6aa8ff,#b58cff)}
+.ramp i:first-child{border-radius:4px 0 0 4px}.ramp i:last-child{border-radius:0 4px 4px 0}
+.pb,.info,.legs{scrollbar-width:thin;scrollbar-color:#343a4c transparent}
+.maplibregl-canvas{transition:filter .4s}
+.open-c{display:flex;align-items:center;justify-content:center;gap:8px;margin:12px 0 2px;padding:10px 12px;border-radius:12px;font-weight:600;font-size:13px;color:#0b0c10;text-decoration:none;
+  background:linear-gradient(100deg,#8fc1ff,#b58cff 55%,#ff8fa3);box-shadow:0 10px 26px -12px #b58cff;transition:transform .2s,box-shadow .2s}
+.open-c:hover{transform:translateY(-1px);box-shadow:0 14px 30px -10px #b58cff}
 </style>
 </body>
 </html>

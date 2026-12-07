@@ -1,26 +1,16 @@
 #!/usr/bin/env python3
-"""Sonde: ortofoto storiche del Geoportale nazionale (WMS) e immagini recenti, per la scheda del comune."""
-import re, urllib.request
+"""Sonda: scarica le foto aeree che userebbe la scheda del comune (stesso riquadro) per controllarle a vista."""
+import math, os, urllib.request
 UA = {"User-Agent": "stivale-open-data/1.0 (+https://github.com/samusm96-oss/Stivale)"}
-B = (10.97, 45.43, 11.01, 45.45)  # Verona centro
-
-
-def get(u, show=True):
-    try:
+os.makedirs("ext/esplora", exist_ok=True)
+PCN = "https://wms.pcn.minambiente.it/ogc?map=/ms_ogc/WMS_v1.3/raster/{m}.map&SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&STYLES=&SRS=EPSG:4326&FORMAT=image/jpeg&LAYERS=OI.ORTOIMMAGINI.{y}.32,OI.ORTOIMMAGINI.{y}.33&BBOX={b}&WIDTH={w}&HEIGHT={h}"
+for nome, (lon, lat) in {"verona": (10.9916, 45.4384), "zevio": (11.1294, 45.3722), "matera": (16.6043, 40.6664)}.items():
+    km, W, H = 2.4, 1000, 625
+    dx = km / (111.32 * math.cos(lat * math.pi / 180)) / 2; dy = km * H / W / 110.57 / 2
+    b = f"{lon-dx:.6f},{lat-dy:.6f},{lon+dx:.6f},{lat+dy:.6f}"
+    urls = {"1988": PCN.format(m="ortofoto_bn_88", y=1988, b=b, w=W, h=H), "2006": PCN.format(m="ortofoto_colore_06", y=2006, b=b, w=W, h=H),
+            "oggi": f"https://services.arcgisonline.com/arcgis/rest/services/World_Imagery/MapServer/export?bbox={b}&bboxSR=4326&imageSR=4326&size={W},{H}&format=jpg&f=image"}
+    for k, u in urls.items():
         with urllib.request.urlopen(urllib.request.Request(u, headers=UA), timeout=90) as r:
-            b = r.read(); print("OK", r.status, len(b), r.headers.get("Content-Type"), {k: v for k, v in r.headers.items() if k.lower().startswith("access-control")}, u[:150]); return b
-    except Exception as e:
-        print("ERR", u[:150], e)
-
-
-for m in ["ortofoto_bn_88", "ortofoto_bn_94", "ortofoto_colore_00", "ortofoto_colore_06", "ortofoto_colore_12"]:
-    for sch in ["https", "http"]:
-        b = get(f"{sch}://wms.pcn.minambiente.it/ogc?map=/ms_ogc/WMS_v1.3/raster/{m}.map&service=wms&request=getCapabilities&version=1.3.0", False)
-        if b:
-            t = b.decode("utf-8", "replace")
-            print("   layer:", re.findall(r"<Name>([^<]+)</Name>", t)[:12])
-            lay = ",".join(x for x in re.findall(r"<Name>([^<]+)</Name>", t) if "ORTO" in x.upper())
-            g = get(f"{sch}://wms.pcn.minambiente.it/ogc?map=/ms_ogc/WMS_v1.3/raster/{m}.map&SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS={lay}&STYLES=&SRS=EPSG:4326&BBOX={B[0]},{B[1]},{B[2]},{B[3]}&WIDTH=800&HEIGHT=500&FORMAT=image/jpeg", False)
-            break
-get(f"https://services.arcgisonline.com/arcgis/rest/services/World_Imagery/MapServer/export?bbox={B[0]},{B[1]},{B[2]},{B[3]}&bboxSR=4326&imageSR=3857&size=800,500&format=jpg&f=image", False)
-get("https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/MapServer?f=json", False)
+            open(f"ext/esplora/{nome}_{k}.jpg", "wb").write(r.read())
+        print(nome, k, os.path.getsize(f"ext/esplora/{nome}_{k}.jpg"))

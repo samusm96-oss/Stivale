@@ -12,13 +12,15 @@ def get(u):
         print("ERR", u, e)
 
 
-for ds in ["5322", "5320", "5319", "5318", "5317", "5316", "5323", "5324"]:
+for ds in ["5322", "5320", "5319"]:
     h = get(f"https://dati.camera.it/dataset/{ds}")
     if not h:
         continue
     t = h.decode("utf-8", "replace")
     tt = re.search(r"<h1[^>]*>\s*([^<]+)", t)
-    zs = sorted(set(re.findall(r'https?://[^"\'\s<>]+\.zip', t)))
+    hr = sorted(set(re.findall(r'href="([^"]+)"', t)))
+    print("   link:", [x for x in hr if re.search(r"resource|zip|download|files|\.rdf|\.ttl", x)][:12])
+    zs = ["https://dati.camera.it" + x if x.startswith("/") else x for x in hr if re.search(r"\.zip|download", x)]
     print("  ", ds, tt.group(1).strip() if tt else "", zs[:3])
     if zs and re.search(r"Deputat|Gruppi|Parliamentary groups|Deputies", tt.group(1) if tt else ""):
         b = get(zs[0])

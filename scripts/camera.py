@@ -46,26 +46,27 @@ def uno(G, s, *ps):
 
 def main():
     dep, man, ele, grp = triple("deputato"), triple("mandatoCamera"), triple("elezione"), triple("gruppoParlamentare")
-    gruppi = {g: (uno(grp, g, "http://purl.org/dc/elements/1.1/title", "http://www.w3.org/2000/01/rdf-schema#label"),
+    gruppi = {g: (uno(grp, g, "http://purl.org/dc/elements/1.1/title", "http://www.w3.org/2000/01/rdf-schema#label").split(" (")[0].title().replace("D'Italia", "d'Italia"),
                   uno(grp, g, "http://purl.org/dc/terms/alternative")) for g in grp if uno(grp, g, "http://www.w3.org/1999/02/22-rdf-syntax-ns#type").endswith("gruppoParlamentare")}
     print("gruppi:", list(gruppi.values()))
     out, senza = [], 0
     pred_adesione = set()
-    for d, P in dep.items():
+    for d, P in list(dep.items()):
         if not uno(dep, d, "http://www.w3.org/1999/02/22-rdf-syntax-ns#type").endswith("/deputato"):
             continue
         mandati = P.get(O + "rif_mandatoCamera", [])
-        attivo = [m for m in mandati if not man[m].get(O + "endDate")]
+        attivo = [m for m in mandati if m in man and not man[m].get(O + "endDate")]
         if not attivo:
             continue
         m = attivo[0]
         e = uno(man, m, O + "rif_elezione")
         g_att = ""
         for a in P.get(O + "aderisce", []):
-            pred_adesione |= set(dep[a].keys())
-            if dep[a].get(O + "endDate"):
+            A = dep.get(a, {})
+            pred_adesione |= set(A.keys())
+            if A.get(O + "endDate"):
                 continue
-            g_att = next((v for k, vs in dep[a].items() for v in vs if "gruppoParlamentare.rdf" in v), "")
+            g_att = next((v for k, vs in A.items() for v in vs if "gruppoParlamentare.rdf" in v), "") or g_att
         if not g_att:
             senza += 1
         cov = uno(ele, e, "http://purl.org/dc/elements/1.1/coverage")
@@ -78,6 +79,8 @@ def main():
     conta = defaultdict(int)
     for x in out:
         conta[x["g"]] += 1
+    if senza > 20:
+        sys.exit(f"{senza} deputati senza gruppo attuale: struttura cambiata, non salvo")
     print("deputati in carica:", len(out), "senza gruppo:", senza, sorted(conta.items(), key=lambda x: -x[1]))
     print("esempio:", out[:2], "senza regione:", sum(1 for x in out if not x["r"]))
     if not 380 <= len(out) <= 400:

@@ -250,7 +250,7 @@ async function main(){
     if(b)sezioni.push(sec('voto','08','Voto e rappresentanti','--c8',`<div class="grid">${b}</div>`,`Ministero dell'Interno, Eligendo (IODL 2.0) · Camera dei deputati (CC BY-SA 4.0) · Senato della Repubblica (CC BY 3.0)`));}
 
   // 09 Foto e 10 Vicini (riempiti dopo)
-  sezioni.push(`<section id="foto" style="--h:var(--c10)"><div class="sh"><span class="n">09</span><h2>Foto</h2></div><div class="gal" id="gal"><div class="empty">Cerco le foto su Wikimedia Commons…</div></div><div class="src">Foto da Wikimedia Commons, con autore e licenza su ogni immagine.</div></section>`);
+  sezioni.push(`<section id="foto" style="--h:var(--c10)"><div class="sh"><span class="n">09</span><h2>Foto</h2></div><div class="gal" id="gal"><div class="empty">Cerco le foto su Wikimedia Commons…</div></div><div class="src">Foto da Wikimedia Commons, con autore e licenza su ogni immagine: prima la foto scelta su Wikidata per il comune, poi i luoghi del comune (monumenti, chiese, piazze) e le immagini della voce di Wikipedia. Strade, autostrade, cartelli, mappe e stemmi sono esclusi.</div></section>`);
   const nbIdx=topojson.neighbors(geoms)[idx]||[];
   const nbs=nbIdx.map(i=>feats[i]).sort((a,b)=>(+PO.get(b.properties.c)?.pop||0)-(+PO.get(a.properties.c)?.pop||0));
   sezioni.push(sec('vicini','10','Comuni confinanti','--c1',`<div class="mapbox"><div id="mini"></div><div class="nb" style="grid-template-columns:1fr">${nbs.slice(0,8).map(f=>{const q=f.properties,o=PO.get(q.c),r=RE.get(q.c);return `<a href="comune.html?c=${q.c}"><b>${esc(q.n)}</b><span>${esc(q.p)} · ${nf(+o?.pop)} residenti · ${nf(+r?.reddito)} €</span></a>`;}).join('')}</div></div>`,''));
@@ -299,18 +299,41 @@ async function wiki(p){
   if(sub.length)$('#wsub').innerHTML+=' · '+sub.join(' · ');
   if(wp){try{const t=decodeURIComponent(wp.split('/wiki/')[1]);const s=await get('https://it.wikipedia.org/api/rest_v1/page/summary/'+encodeURIComponent(t),1);
     if(s.extract)$('#intro').innerHTML=`${esc(s.extract)}<span class="src">Da <a href="${esc(wp)}" target="_blank" rel="noopener">Wikipedia</a>, CC BY-SA 4.0</span>`;}catch(e){}}
-  // immagini: P18 + categoria Commons
-  const API='https://commons.wikimedia.org/w/api.php?origin=*&format=json&action=query&prop=imageinfo&iiprop=url|extmetadata|mime&iiextmetadatafilter=Artist|LicenseShortName|LicenseUrl&';
+  // Immagini, dalla fonte più curata alla meno curata:
+  // 1) foto principale del comune su Wikidata (P18); 2) foto dei luoghi che Wikidata colloca nel comune (chiese, piazze,
+  // castelli…), ordinate per notorietà; 3) immagini usate nella voce di Wikipedia; 4) solo come ultima risorsa la
+  // categoria Commons. Strade, autostrade, cartelli, mappe e stemmi vengono scartati.
+  const API='https://commons.wikimedia.org/w/api.php?origin=*&format=json&action=query&prop=imageinfo&iiprop=url|extmetadata|mime|size&iiextmetadatafilter=Artist|LicenseShortName|LicenseUrl|ImageDescription&';
+  const NO=/autostrad|motorway|highway|autobahn|superstrad|tangenzial|svincol|uscita|casello|\bexit\b|\bA\d{1,2}\b|\bSS\s?\d|\bSP\s?\d|strada statale|strada provinciale|road ?sign|cartell|segnal|traffic|rotatori|roundabout|parcheggio|parking|distributor|benzin|cantier|map\b|mappa|locator|confini|stemma|coat of arms|\bCoA\b|wappen|blason|flag|bandiera|gonfalon|logo|diagram|grafico|chart|svg|panorama tecnico|targa|plate|treno|train|\bbus\b|autobus/i;
+  const ok=t=>!NO.test(t.replace(/_/g,' '));
+  const NOD=/autostrad|motorway|highway|autobahn|svincol|casello|road sign|cartello stradale|coat of arms|stemma|map of|mappa di/i;
+  const item=v('item')?.split('/').pop();
+  const caption=new Map();
+  const titles=[];const push=(f,c)=>{const t='File:'+f.replace(/^File:/,'');if(ok(t)&&!titles.includes(t)){titles.push(t);if(c)caption.set(t,c);}};
+  imgs.forEach(f=>push(f,p.n));
+  if(item){try{const q2=`SELECT ?x ?xLabel ?img ?sl WHERE { ?x wdt:P131 wd:${item}; wdt:P18 ?img; wikibase:sitelinks ?sl.
+      FILTER NOT EXISTS { ?x wdt:P31 ?t. VALUES ?t { wd:Q34442 wd:Q46622 wd:Q83620 wd:Q79007 wd:Q2143825 wd:Q1248784 wd:Q55488 wd:Q728937 } }
+      SERVICE wikibase:label{bd:serviceParam wikibase:language "it,en"} } ORDER BY DESC(?sl) LIMIT 40`;
+    const r2=await get('https://query.wikidata.org/sparql?format=json&query='+encodeURIComponent(q2),1);
+    const usati=new Set();for(const b of r2.results.bindings){if(usati.has(b.x.value))continue;usati.add(b.x.value);push(decodeURIComponent(b.img.value.split('/').pop()),b.xLabel?.value);}}catch(e){}}
+  if(titles.length<9&&wp){try{const t=decodeURIComponent(wp.split('/wiki/')[1]);const j=await get('https://it.wikipedia.org/w/api.php?origin=*&format=json&action=query&prop=images&imlimit=60&titles='+encodeURIComponent(t),1);
+    for(const pg of Object.values(j.query?.pages||{}))for(const im of pg.images||[])if(/\.(jpe?g)$/i.test(im.title))push(im.title.replace(/^[^:]+:/,''));}catch(e){}}
   let files=[];
-  if(imgs.length){const j=await get(API+'iiurlwidth=1800&titles='+encodeURIComponent(imgs.slice(0,3).map(f=>'File:'+f).join('|')),1);files.push(...Object.values(j.query?.pages||{}));}
+  const info=async(ts,w)=>{for(let k=0;k<ts.length;k+=45){const j=await get(API+`iiurlwidth=${w}&titles=`+encodeURIComponent(ts.slice(k,k+45).join('|')),1);files.push(...Object.values(j.query?.pages||{}));}};
+  if(titles.length) await info(titles.slice(0,1),1800);
+  if(titles.length>1) await info(titles.slice(1,40),640);
   const cat=v('cat');
-  if(cat){try{const j=await get(API+'iiurlwidth=640&generator=categorymembers&gcmtype=file&gcmlimit=24&gcmtitle='+encodeURIComponent('Category:'+cat),1);files.push(...Object.values(j.query?.pages||{}));}catch(e){}}
-  const seen=new Set();files=files.filter(f=>{const ii=f.imageinfo?.[0];if(!ii||!/jpeg|png/.test(ii.mime)||seen.has(f.title))return false;seen.add(f.title);return true;});
-  const strip=h=>{const d=document.createElement('div');d.innerHTML=h||'';return d.textContent.trim().replace(/\s+/g,' ').slice(0,80);};
-  const credit=f=>{const m=f.imageinfo[0].extmetadata||{},a=strip(m.Artist?.value)||'autore sconosciuto',l=m.LicenseShortName?.value||'';return `<a href="${esc(f.imageinfo[0].descriptionurl)}" target="_blank" rel="noopener">${esc(a)}</a>${l?`, ${m.LicenseUrl?`<a href="${esc(m.LicenseUrl.value)}" target="_blank" rel="noopener">${esc(l)}</a>`:esc(l)}`:''} · Wikimedia Commons`;};
-  if(files[0]){const f=files[0],ii=f.imageinfo[0],im=new Image();im.alt=`Foto di ${p.n}`;im.onload=()=>im.classList.add('ok');im.src=ii.thumburl||ii.url;$('#ph').appendChild(im);$('#credit').innerHTML='Foto: '+credit(f);$('#sil').style.display='none';}
+  if(files.length<9&&cat){try{const j=await get(API+'iiurlwidth=640&generator=categorymembers&gcmtype=file&gcmlimit=40&gcmtitle='+encodeURIComponent('Category:'+cat),1);files.push(...Object.values(j.query?.pages||{}).filter(f=>ok(f.title)));}catch(e){}}
+  const strip=h=>{const d=document.createElement('div');d.innerHTML=h||'';return d.textContent.trim().replace(/\s+/g,' ');};
+  const seen=new Set();files=files.filter(f=>{const ii=f.imageinfo?.[0];if(!ii||!/jpeg|png/.test(ii.mime)||seen.has(f.title))return false;
+    if(ii.width&&ii.height&&(ii.width<500||ii.height<350||ii.width/ii.height>3.2))return false; // miniature e strisce panoramiche estreme
+    if(NOD.test(strip(ii.extmetadata?.ImageDescription?.value||'')))return false;seen.add(f.title);return true;});
+  files.sort((a,b)=>titles.indexOf(a.title)>=0&&titles.indexOf(b.title)>=0?titles.indexOf(a.title)-titles.indexOf(b.title):(titles.indexOf(b.title)>=0)-(titles.indexOf(a.title)>=0));
+  const credit=f=>{const m=f.imageinfo[0].extmetadata||{},a=strip(m.Artist?.value).slice(0,80)||'autore sconosciuto',l=m.LicenseShortName?.value||'';return `<a href="${esc(f.imageinfo[0].descriptionurl)}" target="_blank" rel="noopener">${esc(a)}</a>${l?`, ${m.LicenseUrl?`<a href="${esc(m.LicenseUrl.value)}" target="_blank" rel="noopener">${esc(l)}</a>`:esc(l)}`:''} · Wikimedia Commons`;};
+  const cap=f=>caption.get(f.title)||f.title.replace(/^File:|\.\w+$/g,'').replace(/_/g,' ').replace(/\s*\d{4}[-_ ]\d{2}.*$/,'').slice(0,60);
+  if(files[0]){const f=files[0],ii=f.imageinfo[0],im=new Image();im.alt=cap(f);im.onload=()=>im.classList.add('ok');im.src=ii.thumburl||ii.url;$('#ph').appendChild(im);$('#credit').innerHTML=`${esc(cap(f))} · foto: `+credit(f);$('#sil').style.display='none';}
   const g=files.slice(files[0]?1:0,13);
-  $('#gal').innerHTML=g.length?g.map(f=>{const ii=f.imageinfo[0];return `<figure><img loading="lazy" src="${esc(ii.thumburl||ii.url)}" alt="${esc(f.title.replace(/^File:|\.\w+$/g,''))}"><figcaption>${credit(f)}</figcaption></figure>`;}).join(''):'<div class="empty">Nessuna altra foto in Wikimedia Commons per questo comune.</div>';
+  $('#gal').innerHTML=g.length?g.map(f=>{const ii=f.imageinfo[0];return `<figure><img loading="lazy" src="${esc(ii.thumburl||ii.url)}" alt="${esc(cap(f))}"><figcaption><b style="display:block;font-size:12px;margin-bottom:2px">${esc(cap(f))}</b>${credit(f)}</figcaption></figure>`;}).join(''):'<div class="empty">Nessuna altra foto adatta su Wikimedia Commons per questo comune.</div>';
 }
 
 function search(feats,PO){

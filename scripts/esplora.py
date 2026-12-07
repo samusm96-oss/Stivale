@@ -13,7 +13,13 @@ for n in ["deputato-19", "gruppoParlamentare-19", "adesioneGruppo-19", "mandatoC
         print("ERR", n, e); continue
     z = zipfile.ZipFile(io.BytesIO(b)); names = z.namelist()
     print("OK", n, len(b), names[:3])
-    g = rdflib.Graph(); g.parse(data=z.read(names[0]), format="xml")
+    raw = z.read(names[0]); print("  inizio:", raw[:400])
+    g = rdflib.Graph()
+    for fmt in ("xml", "turtle", "nt", "json-ld"):
+        try:
+            g.parse(data=raw, format=fmt); print("  formato", fmt); break
+        except Exception as e:
+            print("  non", fmt, str(e)[:80])
     print("  triple", len(g))
     print("  tipi", Counter(str(o) for o in g.objects(None, rdflib.RDF.type)).most_common(8))
     print("  predicati", Counter(str(p) for p in g.predicates()).most_common(40))

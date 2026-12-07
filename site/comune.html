@@ -311,6 +311,10 @@ async function main(){
 
 // Foto aeree: Geoportale nazionale (MASE) per 1988-2012, Esri World Imagery per oggi. Stesso riquadro e stessa
 // dimensione per tutte, così le immagini combaciano pixel per pixel.
+// Il server del Geoportale, dai browser in Italia, rimanda le richieste https a http e il browser le riporta a https:
+// il ciclo blocca l'immagine. Le foto passano quindi da images.weserv.nl, un servizio pubblico che le scarica e le
+// restituisce in https (con cache); se il servizio non risponde si riprova l'indirizzo diretto.
+const viaProxy=u=>'https://images.weserv.nl/?url='+encodeURIComponent(u.replace(/^https?:\/\//,''))+'&output=jpg&q=82';
 const PCN=m=>`https://wms.pcn.minambiente.it/ogc?map=/ms_ogc/WMS_v1.3/raster/${m}.map&SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&STYLES=&SRS=EPSG:4326&FORMAT=image/jpeg`;
 const AIR={
   '1988':{t:'1988-89',d:'1988-89, ortofoto in bianco e nero',src:'Geoportale nazionale, Ministero dell\'Ambiente',u:(b,w,h)=>PCN('ortofoto_bn_88')+`&LAYERS=OI.ORTOIMMAGINI.1988.32,OI.ORTOIMMAGINI.1988.33&BBOX=${b}&WIDTH=${w}&HEIGHT=${h}`},
@@ -325,13 +329,18 @@ function aerial(c,p){
   AV.c=c;const A=$('#airA'),B=$('#airB');if(!A)return;
   A.innerHTML=['1988','1994','2000','2006','2012'].map(k=>`<option value="${k}">${AIR[k].t} · ${AIR[k].src.startsWith('Geo')?'Geoportale':'Esri'}</option>`).join('');
   B.innerHTML=['oggi','2012','2006','2000'].map(k=>`<option value="${k}">${AIR[k].t} · ${k==='oggi'?'Esri':'Geoportale'}</option>`).join('');
-  const draw=()=>{const box=$('#air'),W=Math.min(1600,Math.round(box.clientWidth*Math.min(2,devicePixelRatio||1))),H=Math.round(W*10/16);
+  const draw=()=>{const box=$('#air'),W=Math.min(1400,Math.round(box.clientWidth*Math.min(2,devicePixelRatio||1))),H=Math.round(W*10/16);
     const lat=AV.c[1],dx=AV.km/(111.32*Math.cos(lat*Math.PI/180))/2,dy=AV.km*(H/W)/110.57/2;
     const bb=[AV.c[0]-dx,lat-dy,AV.c[0]+dx,lat+dy].map(v=>v.toFixed(6)).join(',');
     for(const [im,k,ch,cap,side] of [[$('#imA'),AV.a,$('#chA'),$('#capA'),'Sinistra'],[$('#imB'),AV.b,$('#chB'),$('#capB'),'Destra']]){
-      const u=AIR[k].u(bb,W,H);if(im.dataset.u===u)continue;im.dataset.u=u;im.classList.add('ld');
-      im.onload=()=>{im.classList.remove('ld');$('#airM').textContent='';};im.onerror=()=>{im.classList.remove('ld');$('#airM').textContent='Una delle due immagini non è disponibile per quest\'area: prova un altro anno.';};
-      im.src=u;im.alt=`${p.n} dall'alto, ${AIR[k].t}`;ch.textContent=AIR[k].t;cap.innerHTML=`<b>${side}:</b> ${AIR[k].d} · ${AIR[k].src}`;}
+      const u=AIR[k].u(bb,W,H);if(im.dataset.u===u)continue;im.dataset.u=u;im.classList.add('ld');$('#airM').textContent='Carico le foto aeree…';
+      const tent=u.includes('wms.pcn')?[viaProxy(u),u]:[u];
+      const prova=()=>{if(im.dataset.u!==u)return;const x=tent.shift();if(!x){im.classList.remove('ld');
+          im.src='data:image/svg+xml,'+encodeURIComponent(`<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000"><rect width="100%" height="100%" fill="#151823"/><text x="${side==='Sinistra'?400:1200}" y="500" fill="#8d929b" font-family="sans-serif" font-size="34" text-anchor="middle">Foto ${AIR[k].t} non disponibile qui</text></svg>`);
+          $('#airM').textContent='La foto '+AIR[k].t+' non è disponibile per quest\'area o il servizio non risponde: prova un altro anno.';return;}
+        im.src=x;};
+      im.onload=()=>{if(im.src.startsWith('data:'))return;im.classList.remove('ld');if(!$$('.air img.ld').length)$('#airM').textContent='';};
+      im.onerror=prova;prova();im.alt=`${p.n} dall'alto, ${AIR[k].t}`;ch.textContent=AIR[k].t;cap.innerHTML=`<b>${side}:</b> ${AIR[k].d} · ${AIR[k].src}`;}
     $('#airS').textContent=`${nf(AV.km,1)} km di lato`;};
   A.onchange=()=>{AV.a=A.value;draw();};B.onchange=()=>{AV.b=B.value;draw();};
   $('#zin').onclick=()=>{AV.km=Math.max(.4,AV.km/1.6);draw();};$('#zout').onclick=()=>{AV.km=Math.min(25,AV.km*1.6);draw();};

@@ -49,8 +49,19 @@ def main():
     gruppi = {g: (uno(grp, g, "http://purl.org/dc/elements/1.1/title", "http://www.w3.org/2000/01/rdf-schema#label").split(" (")[0].title().replace("D'Italia", "d'Italia"),
                   uno(grp, g, "http://purl.org/dc/terms/alternative")) for g in grp if uno(grp, g, "http://www.w3.org/1999/02/22-rdf-syntax-ns#type").endswith("gruppoParlamentare")}
     print("gruppi:", list(gruppi.values()))
+    # composizione: gruppo -siComponeDi-> nodo con il deputato e le date; adesione attuale = senza data di fine
+    membri, pred_adesione = {}, set()
+    for g in gruppi:
+        for b in grp[g].get(O + "siComponeDi", []):
+            B = grp.get(b, {})
+            pred_adesione |= set(B.keys())
+            if B.get(O + "endDate"):
+                continue
+            for vs in B.values():
+                for v in vs:
+                    if "deputato.rdf" in v:
+                        membri[re.sub(r"_\d+$", "", v) + "_19" if not v.endswith("_19") else v] = g
     out, senza = [], 0
-    pred_adesione = set()
     for d, P in list(dep.items()):
         if not uno(dep, d, "http://www.w3.org/1999/02/22-rdf-syntax-ns#type").endswith("/deputato"):
             continue
@@ -60,13 +71,7 @@ def main():
             continue
         m = attivo[0]
         e = uno(man, m, O + "rif_elezione")
-        g_att = ""
-        for a in P.get(O + "aderisce", []):
-            A = dep.get(a, {})
-            pred_adesione |= set(A.keys())
-            if A.get(O + "endDate"):
-                continue
-            g_att = next((v for k, vs in A.items() for v in vs if "gruppoParlamentare.rdf" in v), "") or g_att
+        g_att = membri.get(d, "")
         if not g_att:
             senza += 1
         cov = uno(ele, e, "http://purl.org/dc/elements/1.1/coverage")

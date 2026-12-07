@@ -1,31 +1,22 @@
 #!/usr/bin/env python3
-"""Sonde: dataset Camera (zip di triple) raggiungibili da GitHub?"""
-import io, re, urllib.request, zipfile
+"""Sonde: dump RDF della Camera (XIX legislatura)."""
+import io, urllib.request, zipfile
+from collections import Counter
+import rdflib
 UA = {"User-Agent": "stivale-open-data/1.0 (+https://github.com/samusm96-oss/Stivale)"}
-
-
-def get(u):
+for n in ["deputato-19", "gruppoParlamentare-19", "adesioneGruppo-19", "mandatoCamera-19", "elezione-19"]:
+    u = f"https://dati.camera.it/ocd/dump/{n}.rdf.zip"
     try:
-        with urllib.request.urlopen(urllib.request.Request(u, headers=UA), timeout=180) as r:
-            b = r.read(); print("OK", len(b), r.headers.get("Content-Type"), u); return b
+        with urllib.request.urlopen(urllib.request.Request(u, headers=UA), timeout=300) as r:
+            b = r.read()
     except Exception as e:
-        print("ERR", u, e)
-
-
-for ds in ["5322", "5320", "5319"]:
-    h = get(f"https://dati.camera.it/dataset/{ds}")
-    if not h:
-        continue
-    t = h.decode("utf-8", "replace")
-    tt = re.search(r"<h1[^>]*>\s*([^<]+)", t)
-    hr = sorted(set(re.findall(r'href="([^"]+)"', t)))
-    print("   link:", [x for x in hr if re.search(r"resource|zip|download|files|\.rdf|\.ttl", x)][:12])
-    zs = ["https://dati.camera.it" + x if x.startswith("/") else x for x in hr if re.search(r"\.zip|download", x)]
-    print("  ", ds, tt.group(1).strip() if tt else "", zs[:3])
-    if zs and re.search(r"Deputat|Gruppi|Parliamentary groups|Deputies", tt.group(1) if tt else ""):
-        b = get(zs[0])
-        if b:
-            z = zipfile.ZipFile(io.BytesIO(b))
-            for n in z.namelist()[:5]:
-                print("    ", n, z.getinfo(n).file_size)
-                print("    ", z.read(n)[:800].decode("utf-8", "replace").replace("\n", " | "))
+        print("ERR", n, e); continue
+    z = zipfile.ZipFile(io.BytesIO(b)); names = z.namelist()
+    print("OK", n, len(b), names[:3])
+    g = rdflib.Graph(); g.parse(data=z.read(names[0]), format="xml")
+    print("  triple", len(g))
+    print("  tipi", Counter(str(o) for o in g.objects(None, rdflib.RDF.type)).most_common(8))
+    print("  predicati", Counter(str(p) for p in g.predicates()).most_common(40))
+    s = next(iter(g.subjects(rdflib.RDF.type, None)))
+    for p, o in list(g.predicate_objects(s))[:25]:
+        print("   ", p, "=>", str(o)[:120])

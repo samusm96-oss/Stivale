@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Comune · Stivale</title>
+<meta name="description" content="Scheda del comune: popolazione, reddito, lavoro, servizi, trasporti, energia, rischi, opere pubbliche e voto, da dati aperti.">
+<meta name="theme-color" content="#0a0b10">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@400;500&display=swap">
+<style>
+/* Scheda del comune: una pagina lunga da leggere, con foto, numeri grandi e confronti con provincia e Italia.
+   Stessa notte di Stivale, una tinta per sezione. */
+:root{color-scheme:dark;--bg:#0a0b10;--pan:#13151c;--pan2:#1a1d26;--line:#262a35;--ink:#eceef1;--mut:#8d929b;--dim:#5d626b;--acc:#6aa8ff;--up:#ff6b5a;--down:#3fd0a0;
+  --c1:#b58cff;--c2:#3fd0a0;--c3:#ff6b9a;--c4:#4fd1ff;--c5:#ffd447;--c6:#ff6b5a;--c7:#2ec4b6;--c8:#5f8dff;--c9:#ff9f43;--c10:#7bd88f}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:radial-gradient(1100px 700px at 90% -10%,#1b2140 0,transparent 60%),radial-gradient(900px 700px at -10% 40%,#2a1630 0,transparent 55%),var(--bg);color:var(--ink);font:15px/1.55 Geist,system-ui,-apple-system,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased}
+a{color:#9cc4ff}
+.mono{font-family:"Geist Mono",ui-monospace,monospace;font-variant-numeric:tabular-nums}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.top{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:14px;padding:10px 22px;background:color-mix(in srgb,#0a0b10 78%,transparent);backdrop-filter:blur(14px);border-bottom:1px solid #ffffff0d}
+.top a.home{display:flex;align-items:center;gap:9px;color:var(--ink);text-decoration:none;font-weight:600}
+.top a.home b{background:linear-gradient(92deg,#8fc1ff,#b58cff 45%,#ff8fa3);-webkit-background-clip:text;background-clip:text;color:transparent;font-size:17px}
+.crumbs{color:var(--mut);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.crumbs a{color:var(--mut);text-decoration:none}.crumbs a:hover{color:var(--ink)}
+.top .srch{margin-left:auto;position:relative;width:260px}
+.top input{width:100%;height:36px;border-radius:10px;border:1px solid #272c3a;background:#151823;color:var(--ink);padding:0 12px;font:inherit;font-size:14px}
+.top input:focus{outline:none;border-color:#6aa8ff;box-shadow:0 0 0 4px #6aa8ff22}
+.res{position:absolute;left:0;right:0;top:40px;background:var(--pan2);border:1px solid var(--line);border-radius:12px;overflow:hidden;display:none;box-shadow:0 18px 40px #0009}
+.res a{display:flex;justify-content:space-between;padding:9px 12px;color:var(--ink);text-decoration:none;font-size:14px}.res a:hover,.res a.on{background:#ffffff10}.res span{color:var(--mut);font-size:12px}
+.hero{position:relative;min-height:440px;display:flex;align-items:flex-end;overflow:hidden;isolation:isolate}
+.hero .ph{position:absolute;inset:0;background:linear-gradient(135deg,#1b2140,#2a1630 60%,#123030);z-index:-2}
+.hero .ph img{width:100%;height:100%;object-fit:cover;opacity:0;transform:scale(1.06);transition:opacity 1.2s ease,transform 8s ease}
+.hero .ph img.ok{opacity:1;transform:scale(1)}
+.hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,#0a0b1000 0%,#0a0b1033 40%,#0a0b10e6 85%,#0a0b10 100%)}
+.hero .sil{position:absolute;right:6%;top:70px;width:280px;height:280px;opacity:.9;z-index:-1}
+.wrap{max-width:1120px;margin:0 auto;padding:0 22px}
+.hero .wrap{width:100%;padding-bottom:26px}
+.kick{display:inline-flex;gap:8px;align-items:center;font-size:13px;color:#cfd4dc;background:#ffffff14;border:1px solid #ffffff1f;padding:5px 11px;border-radius:999px;backdrop-filter:blur(8px)}
+h1{font-size:clamp(38px,6vw,68px);line-height:1;letter-spacing:-.035em;margin:12px 0 6px;font-weight:700;text-shadow:0 4px 30px #0008}
+.sub{color:#c9ced6;font-size:16px}
+.credit{position:absolute;right:14px;bottom:10px;font-size:11px;color:#c9ced6aa;max-width:46%;text-align:right}
+.credit a{color:inherit}
+.tiles{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:22px}
+.tile{background:linear-gradient(160deg,#ffffff12,#ffffff06);border:1px solid #ffffff1a;border-radius:16px;padding:13px 15px;backdrop-filter:blur(12px)}
+.tile .l{font-size:12px;color:#b9bfca}.tile .v{font-size:26px;font-weight:600;letter-spacing:-.02em}.tile .v small{font-size:13px;color:var(--mut);margin-left:3px;font-weight:400}.tile .d{font-size:12px;color:var(--mut)}
+.acts{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.btn{display:inline-flex;align-items:center;gap:7px;padding:9px 14px;border-radius:11px;border:1px solid #ffffff22;background:#ffffff10;color:var(--ink);text-decoration:none;font:inherit;font-size:13.5px;font-weight:500;cursor:pointer;transition:transform .2s,background .2s}
+.btn:hover{transform:translateY(-1px);background:#ffffff1c}
+.btn.pri{background:linear-gradient(100deg,#8fc1ff,#b58cff 55%,#ff8fa3);color:#0b0c10;border:0;font-weight:600}
+.toc{display:flex;gap:6px;overflow-x:auto;padding:14px 0 4px;scrollbar-width:none;position:sticky;top:57px;z-index:10;background:linear-gradient(180deg,#0a0b10 70%,#0a0b1000)}
+.toc a{flex:none;font-size:13px;color:var(--mut);text-decoration:none;padding:6px 11px;border-radius:999px;border:1px solid var(--line);transition:all .2s}
+.toc a:hover,.toc a.on{color:#0b0c10;background:var(--h);border-color:transparent}
+.intro{margin:22px 0 6px;font-size:17px;line-height:1.65;color:#d3d7de;max-width:820px}
+.intro .src{display:block;font-size:12px;color:var(--dim);margin-top:6px}
+section{padding:34px 0 8px;scroll-margin-top:110px}
+.sh{display:flex;align-items:baseline;gap:12px;margin-bottom:14px}
+.sh .n{font-family:"Geist Mono",monospace;color:var(--h);font-size:13px}
+.sh h2{margin:0;font-size:26px;letter-spacing:-.02em}
+.sh h2::after{content:"";display:block;height:3px;width:56px;border-radius:3px;margin-top:8px;background:linear-gradient(90deg,var(--h),transparent)}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.grid.g2{grid-template-columns:repeat(2,minmax(0,1fr))}
+.card{background:linear-gradient(var(--pan),var(--pan)) padding-box,linear-gradient(160deg,color-mix(in srgb,var(--h) 45%,#2a2f3e),#20232d 45%,#262033) border-box;border:1px solid transparent;border-radius:18px;padding:15px 16px;
+  opacity:0;transform:translateY(12px);transition:opacity .6s ease,transform .6s cubic-bezier(.2,.8,.2,1)}
+.card.in{opacity:1;transform:none}
+.card h3{margin:0 0 4px;font-size:13px;font-weight:500;color:color-mix(in srgb,var(--h) 60%,#aeb3bd)}
+.big{font-size:30px;font-weight:600;letter-spacing:-.025em;line-height:1.15}
+.big.t{font-size:20px;letter-spacing:-.01em}
+.big small{font-size:14px;color:var(--mut);font-weight:400;margin-left:4px}
+.cmp{margin-top:10px;display:grid;gap:5px;font-size:12.5px;color:var(--mut)}
+.cmp div{display:grid;grid-template-columns:74px 1fr 62px;align-items:center;gap:8px}
+.cmp i{display:block;height:6px;border-radius:3px;background:#ffffff12;position:relative;overflow:hidden}
+.cmp i b{position:absolute;left:0;top:0;bottom:0;border-radius:3px;background:var(--h);transition:width 1s cubic-bezier(.2,.8,.2,1)}
+.cmp i.it b{background:#8d929b}
+.cmp span{text-align:right;font-family:"Geist Mono",monospace;color:var(--ink)}
+.rank{font-size:12px;color:var(--mut);margin-top:3px}
+.bars{display:grid;gap:7px;margin-top:6px}
+.bar{display:grid;grid-template-columns:minmax(0,150px) 1fr 58px;gap:10px;align-items:center;font-size:13px}
+.bar i{height:9px;border-radius:5px;background:#ffffff10;overflow:hidden}.bar i b{display:block;height:100%;border-radius:5px;width:0;transition:width 1.1s cubic-bezier(.2,.8,.2,1)}
+.bar span{text-align:right;font-family:"Geist Mono",monospace}
+.list{margin:6px 0 0;padding:0;list-style:none;display:grid;gap:5px;font-size:13.5px}
+.list li{display:flex;justify-content:space-between;gap:10px;border-bottom:1px solid #ffffff0a;padding-bottom:5px}
+.list li span{color:var(--mut);font-size:12.5px;text-align:right}
+.note{font-size:12.5px;color:var(--mut);margin:8px 0 0}
+.src{font-size:12px;color:var(--dim);margin-top:12px;border-top:1px dashed #ffffff12;padding-top:8px}
+.empty{color:var(--dim);font-size:13.5px}
+details summary{cursor:pointer;color:var(--mut);font-size:13px;margin-top:8px}
+.gal{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.gal figure{margin:0;border-radius:14px;overflow:hidden;position:relative;aspect-ratio:4/3;background:#151823}
+.gal img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.gal figure:hover img{transform:scale(1.05)}
+.gal figcaption{position:absolute;left:0;right:0;bottom:0;padding:16px 8px 6px;font-size:10.5px;color:#d9dde4;background:linear-gradient(180deg,transparent,#000b)}
+.gal figcaption a{color:inherit}
+.nb{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.nb a{display:block;padding:12px 13px;border-radius:14px;background:var(--pan);border:1px solid var(--line);color:var(--ink);text-decoration:none;transition:transform .2s,border-color .2s}
+.nb a:hover{transform:translateY(-2px);border-color:var(--h)}
+.nb b{display:block;font-size:14.5px}.nb span{font-size:12px;color:var(--mut)}
+.mapbox{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:14px;align-items:start}
+svg.mini{width:100%;height:auto;max-height:420px;background:radial-gradient(circle at 50% 40%,#151a2a,#0d0f15);border-radius:18px;border:1px solid var(--line)}
+svg.mini path{transition:fill .2s}
+svg.mini path.nbp{fill:#232838;stroke:#3a4157;stroke-width:.6;cursor:pointer}
+svg.mini path.nbp:hover{fill:#33405f}
+svg.mini path.me{fill:url(#mg);stroke:#fff;stroke-width:1.2}
+.load{position:fixed;inset:0;display:grid;place-items:center;background:var(--bg);z-index:50;transition:opacity .5s}
+.load.out{opacity:0;pointer-events:none}
+.load div{width:220px;text-align:center;color:var(--mut);font-size:13px}
+.load i{display:block;height:3px;border-radius:2px;margin-top:10px;background:linear-gradient(90deg,#6aa8ff,#b58cff,#ff8fa3);background-size:200% 100%;animation:sh 1.2s linear infinite}
+@keyframes sh{to{background-position:-200% 0}}
+footer{margin:50px 0 0;padding:22px 0 40px;border-top:1px solid var(--line);color:var(--dim);font-size:12.5px}
+@media (max-width:900px){.grid,.tiles{grid-template-columns:repeat(2,minmax(0,1fr))}.gal,.nb{grid-template-columns:repeat(2,minmax(0,1fr))}.mapbox{grid-template-columns:1fr}.top .srch{display:none}.hero .sil{display:none}.credit{max-width:90%}}
+@media (max-width:560px){.grid,.grid.g2{grid-template-columns:1fr}h1{font-size:40px}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}.card{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<div class="load" id="load"><div>Raccolgo i dati del comune…<i></i></div></div>
+<header class="top">
+  <a class="home" href="./"><svg width="26" height="26" viewBox="0 0 30 30" aria-hidden="true"><defs><radialGradient id="lg" cx="35%" cy="30%" r="75%"><stop offset="0" stop-color="#9fd0ff"/><stop offset=".55" stop-color="#3f7dff"/><stop offset="1" stop-color="#1c2f8c"/></radialGradient></defs><circle cx="15" cy="15" r="14" fill="url(#lg)"/></svg><b>Stivale</b></a>
+  <nav class="crumbs" id="crumbs" aria-label="Percorso"><a href="./">Mappa</a></nav>
+  <div class="srch"><label class="sr" for="q">Cerca un altro comune</label><input id="q" type="search" placeholder="Cerca un altro comune" autocomplete="off"><div class="res" id="res"></div></div>
+</header>
+<main id="main"></main>
+<script src="https://cdn.jsdelivr.net/npm/topojson-client@3.1.0/dist/topojson-client.min.js"></script>
+<script>
+const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const nf=(v,d=0)=>v==null||isNaN(v)?'–':(+v).toLocaleString('it-IT',{minimumFractionDigits:d,maximumFractionDigits:d});
+const num=v=>v===''||v==null?null:+v;
+function csv(t){const rows=[];let row=[],f='',q=false;
+  for(let i=0;i<t.length;i++){const c=t[i];if(q){if(c=='"'){if(t[i+1]=='"'){f+='"';i++;}else q=false;}else f+=c;}
+    else if(c=='"')q=true;else if(c==','){row.push(f);f='';}else if(c=='\n'){row.push(f);rows.push(row);row=[];f='';}else if(c!='\r')f+=c;}
+  if(f||row.length){row.push(f);rows.push(row);}const h=rows.shift();return rows.filter(r=>r.length===h.length).map(r=>Object.fromEntries(h.map((k,i)=>[k,r[i]])));}
+const get=(u,j)=>fetch(u).then(r=>{if(!r.ok)throw new Error(u+' '+r.status);return j?r.json():r.text();});
+const opt=(u,j)=>get(u,j).catch(()=>j?null:'');
+const median=a=>{const b=a.filter(x=>x!=null&&!isNaN(x)).sort((x,y)=>x-y);if(!b.length)return null;const m=b.length>>1;return b.length%2?b[m]:(b[m-1]+b[m])/2;};
+const norm=s=>(s||'').toLowerCase().normalize('NFD').replace(/[^a-z]/g,'');
+const PARTY={FDI:['#2b5fb4',"Fratelli d'Italia"],PD:['#e0473c','Partito democratico'],M5S:['#f0c330','Movimento 5 Stelle'],LEGA:['#2f9e4f','Lega'],FI:['#5fb0f0','Forza Italia'],AZIV:['#9a62d8','Azione - Italia viva'],AVS:['#86c142','Alleanza Verdi Sinistra'],PE:['#e79ac8','+Europa'],NM:['#3f7fbf','Noi moderati'],SVP:['#a7adb5','SVP'],SUE:['#e79ac8',"Stati Uniti d'Europa"],AZ:['#3f6fd8','Azione'],PTD:['#b03a48','Pace terra dignità'],LIB:['#7a6a55','Libertà'],ALTRI:['#7d828b','Altre liste']};
+const SCH={cdx:'Centrodestra',csx:'Centrosinistra',m5s:'M5S',aziv:'Azione - IV',svp:'SVP-PATT',altri:'Altri'};
+const MIS={m1:['Digitalizzazione, cultura, turismo','#6aa8ff'],m2:['Transizione ecologica','#3fd0a0'],m3:['Mobilità sostenibile','#4fd1ff'],m4:['Istruzione e ricerca','#b58cff'],m5:['Inclusione e coesione','#ff9f43'],m6:['Salute','#ff6b9a'],m7:['REPowerEU','#ffd447']};
+const code=new URLSearchParams(location.search).get('c')||(location.hash.match(/c=(\d{6})/)||[])[1]||'023091';
+
+// punto nel poligono (anello esterno e buchi), su coordinate lon/lat
+function inRing(x,y,r){let s=false;for(let i=0,j=r.length-1;i<r.length;j=i++){const [xi,yi]=r[i],[xj,yj]=r[j];if((yi>y)!=(yj>y)&&x<(xj-xi)*(y-yi)/(yj-yi)+xi)s=!s;}return s;}
+function inGeom(x,y,g){const P=g.type==='Polygon'?[g.coordinates]:g.coordinates;return P.some(p=>inRing(x,y,p[0])&&!p.slice(1).some(h=>inRing(x,y,h)));}
+const bboxOf=g=>{let a=[180,90,-180,-90];const w=c=>typeof c[0]==='number'?(a=[Math.min(a[0],c[0]),Math.min(a[1],c[1]),Math.max(a[2],c[0]),Math.max(a[3],c[1])]):c.forEach(w);w(g.coordinates);return a;};
+const km=(a,b,c,d)=>{const R=6371,t=Math.PI/180,x=(d-b)*t*Math.cos((a+c)/2*t),y=(c-a)*t;return Math.sqrt(x*x+y*y)*R;};
+
+async function main(){
+  const [metaT,topo,poT,redT,lavT,lavaT,idgT,sanT,scuT,eleT,colT,euT,rinT,pnT,senT,camT,carT,farT,tstT,ospT,terT,ariaT,colnT]=await Promise.all([
+    get('data/meta.json',1),get('data/italia.topo.json',1),get('data/popolazione.csv'),get('data/reddito.csv'),opt('data/lavoro.csv'),opt('data/lavoro_aree.json',1),opt('data/idrogeo.csv'),opt('data/sanita.csv'),opt('data/scuole.csv'),
+    opt('data/elezioni.csv'),opt('data/collegi.json',1),opt('data/europee.csv'),opt('data/rinnovabili.csv'),opt('data/pnrr.csv'),opt('data/senato.json',1),opt('data/camera.json',1),
+    opt('data/carburanti.csv'),opt('data/farmacie.csv'),opt('data/treni_stazioni.csv'),opt('data/ospedali.csv'),opt('data/terremoti.csv'),opt('data/aria.csv'),opt('data/colonnine.csv')]);
+  const meta=metaT;
+  const geoms=topo.objects.comuni.geometries, idx=geoms.findIndex(g=>g.properties.c===code);
+  if(idx<0){$('#main').innerHTML='<div class="wrap"><h1>Comune non trovato</h1><p><a href="./">Torna alla mappa</a></p></div>';$('#load').classList.add('out');return;}
+  const feats=topojson.feature(topo,topo.objects.comuni).features, F=feats[idx], p=F.properties;
+  const byC=t=>new Map(csv(t||'').map(r=>[r.c,r]));
+  const PO=byC(poT),RE=byC(redT),LA=byC(lavT),IG=byC(idgT),SA=byC(sanT),SC=byC(scuT),EL=byC(eleT),EU=byC(euT),RI=byC(rinT),PN=byC(pnT);
+  const inProv=c=>feats.find(f=>f.properties.c===c)?.properties.p===p.p;
+  const provCodes=new Set(feats.filter(f=>f.properties.p===p.p).map(f=>f.properties.c));
+  document.title=`${p.n}: popolazione, reddito, servizi · Stivale`;
+  $('#crumbs').innerHTML=`<a href="./">Mappa</a> / ${esc(p.r.split('/')[0])} / ${esc(p.p)} / <b style="color:var(--ink)">${esc(p.n)}</b>`;
+
+  // valore, posizione in Italia e confronto con le mediane di provincia e Italia
+  function stat(M,key,{d=0,unit='',hi=true}={}){
+    const all=[...M.values()].map(r=>num(r[key])).filter(v=>v!=null), v=num(M.get(code)?.[key]);
+    if(v==null) return null;
+    const pv=[...M.entries()].filter(([c])=>provCodes.has(c)).map(([,r])=>num(r[key]));
+    const sorted=[...all].sort((a,b)=>hi?b-a:a-b), rank=sorted.findIndex(x=>hi?x<=v:x>=v)+1;
+    const mx=Math.max(v,median(pv)||0,median(all)||0)*1.15||1;
+    return {v,rank,n:all.length,mp:median(pv),mi:median(all),
+      html:`<div class="cmp"><div>Comune<i><b style="width:${v/mx*100}%"></b></i><span>${nf(v,d)}${unit}</span></div><div>Prov. ${esc(p.p)}<i class="it"><b style="width:${(median(pv)||0)/mx*100}%;background:color-mix(in srgb,var(--h) 45%,#555)"></b></i><span>${nf(median(pv),d)}${unit}</span></div><div>Italia<i class="it"><b style="width:${(median(all)||0)/mx*100}%"></b></i><span>${nf(median(all),d)}${unit}</span></div></div><div class="rank">${rank}° su ${nf(all.length)} comuni · mediane</div>`};
+  }
+  const card=(t,body,cls='')=>`<div class="card ${cls}"><h3>${esc(t)}</h3>${body}</div>`;
+  const sec=(id,n,t,h,body,src)=>`<section id="${id}" style="--h:var(${h})"><div class="sh"><span class="n">${n}</span><h2>${esc(t)}</h2></div>${body}${src?`<div class="src">Fonti: ${src}</div>`:''}</section>`;
+  const bars=(rows,max)=>`<div class="bars">${rows.map(([l,v,c,suf='%',d=1])=>`<div class="bar"><span style="text-align:left;font-family:inherit">${esc(l)}</span><i><b data-w="${Math.max(0,(v||0)/max*100)}" style="background:${c}"></b></i><span>${nf(v,d)}${suf?' '+suf:''}</span></div>`).join('')}</div>`;
+
+  const po=PO.get(code), re=RE.get(code);
+  const sPop=stat(PO,'pop'), sRed=stat(RE,'reddito',{unit:' €'}), sEta=stat(PO,'eta',{d:1,hi:false});
+  const area=(()=>{let A=0;const t=Math.PI/180;const ring=r=>{let s=0;for(let i=0,j=r.length-1;i<r.length;j=i++){s+=(r[j][0]-r[i][0])*t*(2+Math.sin(r[j][1]*t)+Math.sin(r[i][1]*t));}return Math.abs(s)*6371*6371/2;};
+    const P=F.geometry.type==='Polygon'?[F.geometry.coordinates]:F.geometry.coordinates;P.forEach(pp=>{A+=ring(pp[0]);pp.slice(1).forEach(h=>A-=ring(h));});return A;})();
+  const sezioni=[];
+  let SP=0,SE=0;for(const r of PO.values()){const n=+r.pop||0;SP+=n;SE+=n*(+r.eta||0);} const itEta=SE/SP;
+  let SPN=0;for(const r of PN.values())SPN+=+r.pnrr||0; const itPnrr=SPN/SP;
+
+  // 01 Persone
+  if(po){const o65=num(po.o65),u15=num(po.u15);
+    sezioni.push(sec('persone','01','Persone','--c1',`<div class="grid">
+      ${card('Residenti',`<div class="big mono">${nf(+po.pop)}</div><div class="rank" style="color:${num(po.var)>=0?'var(--down)':'var(--up)'}">${num(po.var)>=0?'+':'−'}${nf(Math.abs(num(po.var)),1)} % dal 2019</div>${sPop.html}`)}
+      ${card('Età media',`<div class="big mono">${nf(+po.eta,1)}<small>anni</small></div>${sEta.html}`)}
+      ${card('Struttura per età',`<div class="big mono">${nf(+po.vecchiaia)}<small>over 65 ogni 100 under 15</small></div>${bars([['Under 15',u15,'var(--c4)'],['15-64 anni',100-u15-o65,'var(--c1)'],['Over 65',o65,'var(--c9)']],100)}<div class="note">Densità: <b class="mono">${nf(+po.pop/area,0)}</b> abitanti per km² su ${nf(area,1)} km²</div>`)}
+    </div>`,`ISTAT, popolazione residente al 1° gennaio (demo.istat.it), CC BY 4.0`));}
+
+  // 02 Economia e lavoro
+  {const la=LA.get(code), aree=lavaT||{};let b='';
+    if(re) b+=card('Reddito medio per contribuente',`<div class="big mono">${nf(+re.reddito)}<small>€ l'anno</small></div>${sRed.html}<div class="note">${nf(+re.contribuenti)} contribuenti, ${nf(+re.contribuenti/+re.popolazione*100,0)} % dei residenti</div>`);
+    if(la){const L=meta.lavoro||{};b+=card(`Lavoro · provincia di ${aree[la.area]?.n||p.p}`,`<div class="big mono">${nf(+la.dis,1)}<small>% disoccupati</small></div>${bars([['Disoccupazione',+la.dis,'var(--c9)'],['Italia',L.dis_it,'#8d929b'],['Giovani 15-24',+la.giov,'var(--c6)'],['Italia',L.giov_it,'#8d929b']],Math.max(+la.giov,L.giov_it||0)*1.1)}<div class="note">Occupazione 15-64: <b class="mono">${nf(+la.occ,1)} %</b> (Italia ${nf(L.occ_it,1)} %). Stima provinciale ${L.anno}.</div>`);}
+    if(b) sezioni.push(sec('economia','02','Economia e lavoro','--c2',`<div class="grid g2">${b}</div>`,`MEF, dichiarazioni IRPEF anno d'imposta 2024 · ISTAT, Rilevazione forze di lavoro`));}
+
+  // 03 Servizi
+  {const sc=SC.get(code), sa=SA.get(code);let b='';
+    if(sc){const M=meta.scuole||{};b+=card('Scuole',`<div class="big mono">${nf(+sc.sc)}<small>sedi</small></div>${bars([['Infanzia',+sc.inf,'var(--c3)','',0],['Primaria',+sc.pri,'var(--c1)','',0],['Medie',+sc.s1,'var(--c4)','',0],['Superiori',+sc.s2,'var(--c5)','',0]],Math.max(1,+sc.inf,+sc.pri,+sc.s1,+sc.s2))}${+sc.alu?`<div class="note"><b class="mono">${nf(+sc.alu)}</b> alunni dalla primaria alle superiori · <b class="mono">${nf(+sc.apc,1)}</b> per classe (Italia ${nf(M.apc,1)}) · stranieri <b class="mono">${nf(num(sc.stra),1)} %</b> (Italia ${nf(M.stra,1)} %)</div>`:''}${+sc.pri===0?'<div class="note" style="color:var(--c9)">Nel comune non c\'è una scuola primaria.</div>':''}`);}
+    if(sa){const M=meta.sanita||{};b+=card('Medici e ospedali',`<div class="big mono">${nf(+sa.mmg)}<small>assistiti per medico di base</small></div><div class="cmp"><div>ASL<i><b style="width:${Math.min(100,+sa.mmg/1800*100)}%"></b></i><span>${nf(+sa.mmg)}</span></div><div>Italia<i class="it"><b style="width:${(M.scelte_per_mmg||0)/1800*100}%"></b></i><span>${nf(M.scelte_per_mmg)}</span></div><div>Massimale<i class="it"><b style="width:${1500/1800*100}%;background:#ff6b5a88"></b></i><span>1.500</span></div></div><div class="note">Bambini per pediatra <b class="mono">${nf(+sa.ped)}</b> · posti letto in provincia <b class="mono">${nf(+sa.pl,2)}</b> ogni 1.000 (Italia ${nf(M.pl_1000,2)}) · ${esc(sa.asl||'')}</div>`);}
+    const far=csv(farT||'').filter(f=>norm(f.comune)===norm(p.n)&&(!f.prov||f.prov===p.p));
+    const osp=csv(ospT||'').filter(o=>inGeom(+o.lon,+o.lat,F.geometry)&&o.name&&o.name!=='118');
+    b+=card('Farmacie e ospedali',`<div class="big mono">${nf(far.length)}<small>farmacie</small></div>${far.length?`<details><summary>Elenco</summary><ul class="list">${far.slice(0,60).map(f=>`<li>${esc(f.nome)}<span>${f.tipo==='d'?'dispensario':f.tipo==='s'?'succursale':''}</span></li>`).join('')}</ul></details>`:''}<div class="note">${osp.length?`Ospedali e cliniche mappati: ${osp.slice(0,6).map(o=>esc(o.name)).join(', ')}${osp.length>6?'…':''}`:'Nessun ospedale mappato nel comune.'}</div>`);
+    sezioni.push(sec('servizi','03','Servizi','--c3',`<div class="grid">${b}</div>`,`Ministero dell'Istruzione e del Merito · Ministero della Salute (IODL 2.0) · ospedali © OpenStreetMap contributors (ODbL)`));}
+
+  // 04 Muoversi
+  {let b='';
+    const st=csv(tstT||'').filter(s=>inGeom(+s.lon,+s.lat,F.geometry)).sort((a,b)=>b.treni-a.treni);
+    b+=card('Treni',st.length?`<div class="big mono">${nf(st.reduce((a,s)=>a+ +s.treni,0))}<small>treni al giorno</small></div><ul class="list">${st.slice(0,8).map(s=>`<li>${esc(s.nome)}<span class="mono">${nf(+s.treni)} · AV ${nf(+s.av)} · reg ${nf(+s.reg)}</span></li>`).join('')}</ul><div class="note"><a href="./#c=${code}">Treni in tempo reale sulla mappa</a></div>`:`<div class="big t">Nessuna stazione</div><div class="note">${(()=>{const all=csv(tstT||'');const c=[(F.bb=bboxOf(F.geometry))[0]/2+F.bb[2]/2,F.bb[1]/2+F.bb[3]/2];const n=all.map(s=>[s,km(c[1],c[0],+s.lat,+s.lon)]).sort((a,b)=>a[1]-b[1])[0];return n?`La più vicina: <b>${esc(n[0].nome)}</b>, circa ${nf(n[1],0)} km in linea d'aria (${nf(+n[0].treni)} treni al giorno)`:''})()}</div>`);
+    const ca=csv(carT||'').filter(f=>norm(f.comune)===norm(p.n)&&(!f.prov||f.prov===p.p));
+    const bz=ca.map(f=>num(f.b)).filter(Boolean),gs=ca.map(f=>num(f.g)).filter(Boolean),it=meta.carburanti||{};
+    b+=card('Distributori',ca.length?`<div class="big mono">${nf(ca.length)}<small>impianti</small></div><ul class="list"><li>Benzina self, la più bassa<span class="mono">${nf(Math.min(...bz),3)} €/l</span></li><li>Benzina self, mediana<span class="mono">${nf(median(bz),3)} €/l</span></li><li>Gasolio self, mediana<span class="mono">${nf(median(gs),3)} €/l</span></li></ul><div class="note">Prezzi comunicati al MIMIT, aggiornati ogni giorno.</div>`:'<div class="big t">Nessun distributore</div>');
+    const cl=csv(colnT||'').filter(f=>norm(f.comune)===norm(p.n));
+    b+=card('Ricarica elettrica',`<div class="big mono">${nf(cl.reduce((a,c)=>a+ +c.n,0))}<small>punti di ricarica</small></div><div class="note">${nf(cl.length)} stazioni · ${nf(cl.filter(c=>+c.kw>=50).length)} veloci (50 kW e oltre). Dati della Piattaforma unica nazionale, settembre 2024.</div>`);
+    sezioni.push(sec('muoversi','04','Muoversi','--c4',`<div class="grid">${b}</div>`,`orario Trenitalia (GTFS da NeTEx del NAP, CC BY 4.0) · MIMIT, prezzi carburanti (IODL 2.0) · PUN, Piattaforma unica nazionale ricarica`));}
+
+  // 05 Energia
+  {const r=RI.get(code);if(r){const tot=+r.tot_kw,popn=num(po?.pop)||1;const T=[['Solare',+r.sol_kw,'var(--c5)'],['Idroelettrico',+r.idro_kw,'var(--c4)'],['Eolico',+r.eol_kw,'var(--c2)'],['Bioenergie e altro',+r.ter_kw+ +r.alt_kw+ +r.geo_kw,'var(--c9)']].filter(x=>x[1]>0);
+    sezioni.push(sec('energia','05','Energia','--c5',`<div class="grid g2">${card('Rinnovabili installate',`<div class="big mono">${nf(tot/1000,1)}<small>MW</small></div><div class="note">${nf(+r.tot_n)} impianti · ${nf(tot*1000/popn,0)} W per abitante</div>${(stat(RI,'tot_kw')||{}).html?`<div class="rank">${stat(RI,'tot_kw').rank}° comune d'Italia per potenza installata</div>`:''}`)}
+      ${card('Per fonte',bars(T.map(([l,v,c])=>[l,v/1000,c,'MW',1]),Math.max(...T.map(x=>x[1]/1000),1))+`<div class="note">${nf(+r.sol_n)} impianti solari, in gran parte sui tetti.</div>`)}</div>`,`GSE, Atlaimpianti`));}}
+
+  // 06 Territorio e rischi
+  {const g=IG.get(code);let b='';
+    if(g)b+=card('Frane e alluvioni',`${bars([['Residenti a rischio frana',+g.fr,'var(--c9)'],['Superficie a rischio frana',+g.afr,'color-mix(in srgb,var(--c9) 55%,#444)'],['Residenti in aree alluvionabili',+g.al,'var(--c4)'],['Superficie alluvionabile',+g.aal,'color-mix(in srgb,var(--c4) 55%,#444)']],Math.max(10,+g.fr,+g.afr,+g.al,+g.aal))}<div class="note">${nf(+g.frn)} residenti in aree a pericolosità da frana elevata o molto elevata, ${nf(+g.aln)} in aree alluvionabili nello scenario medio.</div>`);
+    const c0=[(bboxOf(F.geometry)[0]+bboxOf(F.geometry)[2])/2,(bboxOf(F.geometry)[1]+bboxOf(F.geometry)[3])/2];
+    const te=csv(terT||'').map(t=>({...t,d:km(c0[1],c0[0],+t.lat,+t.lon)})).filter(t=>t.d<40).sort((a,b)=>b.mag-a.mag);
+    b+=card('Terremoti negli ultimi 30 giorni',`<div class="big mono">${nf(te.length)}<small>entro 40 km</small></div>${te.length?`<ul class="list">${te.slice(0,5).map(t=>`<li>M ${nf(+t.mag,1)} · ${esc(t.luogo)}<span>${new Date(t.t).toLocaleDateString('it-IT',{day:'numeric',month:'short'})} · ${nf(t.d,0)} km</span></li>`).join('')}</ul>`:'<div class="note">Nessun evento di magnitudo 2 o più.</div>'}`);
+    const ar=csv(ariaT||'').filter(a=>norm(a.comune)===norm(p.n));
+    b+=card('Aria',ar.length?`<ul class="list">${ar.map(a=>`<li>${esc(a.staz)} <span>${a.pm10?`PM10 <b class="mono">${nf(+a.pm10,0)}</b> `:''}${a.no2?`NO₂ <b class="mono">${nf(+a.no2,0)}</b> `:''}${a.o3?`O₃ <b class="mono">${nf(+a.o3,0)}</b>`:''} µg/m³</span></li>`).join('')}</ul><div class="note">Ultime misure orarie validate dall'Agenzia europea dell'ambiente.</div>`:'<div class="big t">Nessuna centralina</div><div class="note">Le stazioni di misura sono nei comuni più grandi: guarda il livello Aria sulla mappa.</div>');
+    sezioni.push(sec('territorio','06','Territorio e rischi','--c6',`<div class="grid">${b}</div>`,`ISPRA, IdroGEO (CC BY 4.0) · INGV, terremoti (CC BY 4.0) · EEA, qualità dell'aria`));}
+
+  // 07 PNRR
+  {const z=PN.get(code);if(z){const tot=+z.pnrr,popn=num(po?.pop)||1;let top=[];try{const pj=await get(`data/pnrr/${p.rc}.json`,1);top=pj[code]||[];}catch(e){}
+    const ms=Object.keys(MIS).map(k=>[MIS[k][0],+z[k]/1e6,MIS[k][1],'mln €',1]).filter(x=>x[1]>0);
+    sezioni.push(sec('opere','07','Opere pubbliche · PNRR','--c7',`<div class="grid g2">${card('Fondi PNRR nel comune',`<div class="big mono">${nf(tot/1e6,1)}<small>mln €</small></div><div class="note">${nf(+z.n)} progetti · ${nf(tot/popn,0)} € per abitante (Italia ${nf(itPnrr,0)})</div>${bars(ms,Math.max(...ms.map(x=>x[1]),0.1))}`)}
+      ${card('I progetti più grandi',top.length?`<ul class="list">${top.map(t=>`<li>${esc(t[0])}<span class="mono">${nf(t[1]/1e6,1)} mln · ${esc(t[3])}</span></li>`).join('')}</ul>`:'<div class="empty">Nessun dettaglio disponibile.</div>')}</div>`,`ItaliaDomani, Presidenza del Consiglio (CC BY 4.0)`));}}
+
+  // 08 Voto e rappresentanti
+  {const e=EL.get(code),u=EU.get(code);let b='';
+    const vb=(r,keys,M)=>bars(keys.map(k=>[k==='FI'&&M==='eu'?'FI - Noi moderati':PARTY[k][1],num(r[k]),PARTY[k][0]]).filter(x=>x[1]!=null).sort((a,b)=>b[1]-a[1]).slice(0,7),Math.max(...keys.map(k=>num(r[k])||0))*1.1);
+    if(e){const k=colT?.[e.coll];b+=card('Politiche 2022 · Camera',`<div class="big mono">${nf(num(e.aff),1)}<small>% affluenza (Italia ${nf(meta.elezioni?.aff,1)})</small></div>${vb(e,['FDI','PD','M5S','LEGA','FI','AZIV','AVS','PE','NM','SVP'],'pol')}${k?`<div class="note">Eletto nel collegio ${esc(e.coll.replace(/^.* - U/,'U'))}: <b>${esc(k.e)}</b> (${SCH[k.s]||''}, ${nf(k.p,1)} %)</div>`:''}`);}
+    if(u)b+=card('Europee 2024',`<div class="big mono">${nf(num(u.aff),1)}<small>% affluenza (Italia ${nf(meta.europee?.aff,1)})</small></div>${vb(u,['FDI','PD','M5S','FI','LEGA','AVS','SUE','AZ','PTD','LIB','SVP'],'eu')}`);
+    const rr=x=>x.r&&norm(x.r).slice(0,8)===norm(p.r).slice(0,8);
+    const sen=(senT||[]).filter(rr),dep=(camT||[]).filter(rr);
+    if(sen.length||dep.length)b+=card(`Parlamentari eletti in ${p.r.split('/')[0]}`,`<div class="big mono">${nf(dep.length)}<small>deputati</small> ${nf(sen.length)}<small>senatori</small></div><details><summary>Deputati</summary><ul class="list">${dep.map(x=>`<li>${esc(x.n)}<span>${esc(x.g||x.c)}</span></li>`).join('')}</ul></details><details><summary>Senatori</summary><ul class="list">${sen.map(x=>`<li>${esc(x.n)}<span>${esc(x.g.split(' - ')[0])}</span></li>`).join('')}</ul></details>`);
+    if(b)sezioni.push(sec('voto','08','Voto e rappresentanti','--c8',`<div class="grid">${b}</div>`,`Ministero dell'Interno, Eligendo (IODL 2.0) · Camera dei deputati (CC BY-SA 4.0) · Senato della Repubblica (CC BY 3.0)`));}
+
+  // 09 Foto e 10 Vicini (riempiti dopo)
+  sezioni.push(`<section id="foto" style="--h:var(--c10)"><div class="sh"><span class="n">09</span><h2>Foto</h2></div><div class="gal" id="gal"><div class="empty">Cerco le foto su Wikimedia Commons…</div></div><div class="src">Foto da Wikimedia Commons, con autore e licenza su ogni immagine.</div></section>`);
+  const nbIdx=topojson.neighbors(geoms)[idx]||[];
+  const nbs=nbIdx.map(i=>feats[i]).sort((a,b)=>(+PO.get(b.properties.c)?.pop||0)-(+PO.get(a.properties.c)?.pop||0));
+  sezioni.push(sec('vicini','10','Comuni confinanti','--c1',`<div class="mapbox"><div id="mini"></div><div class="nb" style="grid-template-columns:1fr">${nbs.slice(0,8).map(f=>{const q=f.properties,o=PO.get(q.c),r=RE.get(q.c);return `<a href="comune.html?c=${q.c}"><b>${esc(q.n)}</b><span>${esc(q.p)} · ${nf(+o?.pop)} residenti · ${nf(+r?.reddito)} €</span></a>`;}).join('')}</div></div>`,''));
+
+  const nav=[['persone','Persone'],['economia','Economia'],['servizi','Servizi'],['muoversi','Muoversi'],['energia','Energia'],['territorio','Territorio'],['opere','PNRR'],['voto','Voto'],['foto','Foto'],['vicini','Vicini']].filter(([id])=>sezioni.some(s=>s.includes(`id="${id}"`)));
+  const tile=(l,v,d)=>`<div class="tile"><div class="l">${l}</div><div class="v mono">${v}</div><div class="d">${d}</div></div>`;
+  $('#main').innerHTML=`<div class="hero" id="hero"><div class="ph" id="ph"></div><div id="sil"></div>
+    <div class="wrap"><span class="kick">Comune · ${esc(p.p)} · ${esc(p.r.split('/')[0])}</span><h1>${esc(p.n)}</h1><div class="sub" id="wsub">Codice ISTAT ${code}</div>
+    <div class="tiles">${tile('Residenti',nf(+po?.pop),sPop?`${sPop.rank}° comune per abitanti`:'')}${tile('Reddito medio',nf(+re?.reddito)+'<small>€</small>',sRed?`${sRed.rank}° su ${nf(sRed.n)}`:'')}${tile('Età media',nf(+po?.eta,1),`Italia ${nf(itEta,1)}`)}${tile('Superficie',nf(area,1)+'<small>km²</small>',`${nf((+po?.pop||0)/area,0)} ab./km²`)}</div>
+    <div class="acts"><a class="btn pri" href="./#c=${code}">Vedi sulla mappa</a><button class="btn" id="share" type="button">Condividi</button><span id="wlinks"></span></div></div>
+    <div class="credit" id="credit"></div></div>
+    <div class="wrap"><nav class="toc" aria-label="Sezioni">${nav.map(([id,t],i)=>`<a href="#${id}" style="--h:var(--c${i+1})">${t}</a>`).join('')}</nav><p class="intro" id="intro"></p>${sezioni.join('')}
+    <footer>Stivale mette insieme dati pubblici aperti: ogni sezione indica la sua fonte. <a href="./">Torna alla mappa</a> · <a href="https://github.com/samusm96-oss/Stivale">codice e dati su GitHub</a></footer></div>`;
+  // silhouette e mini mappa
+  const proj=(bb)=>{const k=Math.cos((bb[1]+bb[3])/2*Math.PI/180),W=bb[2]-bb[0],H=bb[3]-bb[1],s=Math.min(560/(W*k),400/H);return c=>[(c[0]-bb[0])*k*s+20,(bb[3]-c[1])*s+20];};
+  const path=(g,pr)=>{const P=g.type==='Polygon'?[g.coordinates]:g.coordinates;return P.map(pp=>pp.map(r=>'M'+r.map(c=>pr(c).map(v=>v.toFixed(1)).join(',')).join('L')+'Z').join('')).join('');};
+  {const bb=bboxOf(F.geometry),pr=proj(bb);const [w,h]=pr([bb[2],bb[1]]);
+    $('#sil').innerHTML=`<svg class="sil" viewBox="0 0 ${w+20} ${h+20}"><defs><linearGradient id="sg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8fc1ff" stop-opacity=".55"/><stop offset="1" stop-color="#ff8fa3" stop-opacity=".25"/></linearGradient></defs><path d="${path(F.geometry,pr)}" fill="url(#sg)" stroke="#ffffffaa" stroke-width="1.2"/></svg>`;
+    const all=[F,...nbs];let B=[180,90,-180,-90];all.forEach(f=>{const b=bboxOf(f.geometry);B=[Math.min(B[0],b[0]),Math.min(B[1],b[1]),Math.max(B[2],b[2]),Math.max(B[3],b[3])];});
+    const P2=proj(B),[W2,H2]=P2([B[2],B[1]]);
+    $('#mini').innerHTML=`<svg class="mini" viewBox="0 0 ${W2+20} ${H2+20}" role="img" aria-label="${esc(p.n)} e i comuni confinanti"><defs><linearGradient id="mg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8fc1ff"/><stop offset="1" stop-color="#b58cff"/></linearGradient></defs>${nbs.map(f=>`<a href="comune.html?c=${f.properties.c}"><path class="nbp" d="${path(f.geometry,P2)}"><title>${esc(f.properties.n)}</title></path></a>`).join('')}<path class="me" d="${path(F.geometry,P2)}"/></svg>`;}
+  // condivisione
+  $('#share').onclick=async()=>{const u=location.href;try{if(navigator.share)await navigator.share({title:document.title,url:u});else{await navigator.clipboard.writeText(u);$('#share').textContent='Link copiato';}}catch(e){}};
+  // animazioni all'ingresso
+  const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');x.target.querySelectorAll('.bar b').forEach(b=>b.style.width=b.dataset.w+'%');io.unobserve(x.target);}}),{threshold:.12});
+  $$('.card').forEach(c=>io.observe(c));
+  const so=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){$$('.toc a').forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+x.target.id));}}),{rootMargin:'-25% 0px -65% 0px'});
+  $$('section').forEach(s=>so.observe(s));
+  $('#load').classList.add('out');
+  wiki(p).catch(()=>{$('#gal').innerHTML='<div class="empty">Foto non disponibili in questo momento.</div>';});
+  search(feats,PO);
+}
+
+// Wikidata (codice ISTAT, P635) -> foto, pagina Wikipedia, sito, sindaco; Wikimedia Commons -> galleria con crediti
+async function wiki(p){
+  const q=`SELECT ?item ?img ?cat ?site ?wp ?ele ?sLabel WHERE { ?item wdt:P635 "${code}". OPTIONAL{?item wdt:P18 ?img} OPTIONAL{?item wdt:P373 ?cat} OPTIONAL{?item wdt:P856 ?site} OPTIONAL{?item wdt:P2044 ?ele}
+    OPTIONAL{?item p:P6 ?st. ?st ps:P6 ?s. FILTER NOT EXISTS{?st pq:P582 ?e}} OPTIONAL{?wp schema:about ?item; schema:isPartOf <https://it.wikipedia.org/>} SERVICE wikibase:label{bd:serviceParam wikibase:language "it"} } LIMIT 5`;
+  const r=await get('https://query.wikidata.org/sparql?format=json&query='+encodeURIComponent(q),1);
+  const B=r.results.bindings;if(!B.length) throw new Error('nessun elemento');
+  const v=k=>B.find(b=>b[k])?.[k]?.value;
+  const imgs=[...new Set(B.map(b=>b.img?.value).filter(Boolean))].map(u=>decodeURIComponent(u.split('/').pop()));
+  const links=[];const wp=v('wp');if(wp)links.push(`<a class="btn" href="${esc(wp)}" target="_blank" rel="noopener">Wikipedia</a>`);
+  const site=v('site');if(site)links.push(`<a class="btn" href="${esc(site)}" target="_blank" rel="noopener">Sito del comune</a>`);
+  $('#wlinks').innerHTML=links.join(' ');
+  const sub=[];if(v('ele'))sub.push(`${nf(+v('ele'))} m s.l.m.`);if(v('sLabel'))sub.push(`sindaco: ${esc(v('sLabel'))} <span style="color:var(--dim)">(Wikidata)</span>`);
+  if(sub.length)$('#wsub').innerHTML+=' · '+sub.join(' · ');
+  if(wp){try{const t=decodeURIComponent(wp.split('/wiki/')[1]);const s=await get('https://it.wikipedia.org/api/rest_v1/page/summary/'+encodeURIComponent(t),1);
+    if(s.extract)$('#intro').innerHTML=`${esc(s.extract)}<span class="src">Da <a href="${esc(wp)}" target="_blank" rel="noopener">Wikipedia</a>, CC BY-SA 4.0</span>`;}catch(e){}}
+  // immagini: P18 + categoria Commons
+  const API='https://commons.wikimedia.org/w/api.php?origin=*&format=json&action=query&prop=imageinfo&iiprop=url|extmetadata|mime&iiextmetadatafilter=Artist|LicenseShortName|LicenseUrl&';
+  let files=[];
+  if(imgs.length){const j=await get(API+'iiurlwidth=1800&titles='+encodeURIComponent(imgs.slice(0,3).map(f=>'File:'+f).join('|')),1);files.push(...Object.values(j.query?.pages||{}));}
+  const cat=v('cat');
+  if(cat){try{const j=await get(API+'iiurlwidth=640&generator=categorymembers&gcmtype=file&gcmlimit=24&gcmtitle='+encodeURIComponent('Category:'+cat),1);files.push(...Object.values(j.query?.pages||{}));}catch(e){}}
+  const seen=new Set();files=files.filter(f=>{const ii=f.imageinfo?.[0];if(!ii||!/jpeg|png/.test(ii.mime)||seen.has(f.title))return false;seen.add(f.title);return true;});
+  const strip=h=>{const d=document.createElement('div');d.innerHTML=h||'';return d.textContent.trim().replace(/\s+/g,' ').slice(0,80);};
+  const credit=f=>{const m=f.imageinfo[0].extmetadata||{},a=strip(m.Artist?.value)||'autore sconosciuto',l=m.LicenseShortName?.value||'';return `<a href="${esc(f.imageinfo[0].descriptionurl)}" target="_blank" rel="noopener">${esc(a)}</a>${l?`, ${m.LicenseUrl?`<a href="${esc(m.LicenseUrl.value)}" target="_blank" rel="noopener">${esc(l)}</a>`:esc(l)}`:''} · Wikimedia Commons`;};
+  if(files[0]){const f=files[0],ii=f.imageinfo[0],im=new Image();im.alt=`Foto di ${p.n}`;im.onload=()=>im.classList.add('ok');im.src=ii.thumburl||ii.url;$('#ph').appendChild(im);$('#credit').innerHTML='Foto: '+credit(f);$('#sil').style.display='none';}
+  const g=files.slice(files[0]?1:0,13);
+  $('#gal').innerHTML=g.length?g.map(f=>{const ii=f.imageinfo[0];return `<figure><img loading="lazy" src="${esc(ii.thumburl||ii.url)}" alt="${esc(f.title.replace(/^File:|\.\w+$/g,''))}"><figcaption>${credit(f)}</figcaption></figure>`;}).join(''):'<div class="empty">Nessuna altra foto in Wikimedia Commons per questo comune.</div>';
+}
+
+function search(feats,PO){
+  const L=feats.map(f=>f.properties).map(q=>({...q,k:norm(q.n),pop:+PO.get(q.c)?.pop||0}));
+  const inp=$('#q'),res=$('#res');let sel=0,cur=[];
+  const draw=()=>{res.innerHTML=cur.map((q,i)=>`<a href="comune.html?c=${q.c}" class="${i===sel?'on':''}">${esc(q.n)}<span>${esc(q.p)}</span></a>`).join('');res.style.display=cur.length?'block':'none';};
+  inp.oninput=()=>{const k=norm(inp.value);sel=0;cur=k.length<2?[]:L.filter(q=>q.k.startsWith(k)).concat(L.filter(q=>!q.k.startsWith(k)&&q.k.includes(k))).sort((a,b)=>(b.k.startsWith(k)-a.k.startsWith(k))||(b.pop-a.pop)).slice(0,8);draw();};
+  inp.onkeydown=e=>{if(e.key==='ArrowDown'){sel=Math.min(sel+1,cur.length-1);draw();e.preventDefault();}else if(e.key==='ArrowUp'){sel=Math.max(sel-1,0);draw();e.preventDefault();}else if(e.key==='Enter'&&cur[sel])location.href='comune.html?c='+cur[sel].c;};
+  document.addEventListener('click',e=>{if(!e.target.closest('.srch'))res.style.display='none';});
+}
+main().catch(e=>{console.error(e);$('#main').innerHTML=`<div class="wrap"><h1>Errore nel caricamento</h1><p>${esc(e.message)}</p><p><a href="./">Torna alla mappa</a></p></div>`;$('#load').classList.add('out');});
+</script>
+</body>
+</html>

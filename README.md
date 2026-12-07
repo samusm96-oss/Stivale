@@ -25,6 +25,9 @@ Mappa interattiva dell'Italia ispirata a SpainOS: un'unica mappa con livelli di 
 | Treni in tempo reale (posizioni stimate e ritardi) | Feed GTFS-RT di [BusOne](https://proxy.busone.app/trenitalia/) da ViaggiaTreno, letto dal browser (non ufficiale) | ogni 30 secondi | licenza BusOne gratuita non commerciale, attribuzione |
 | Elezioni politiche 2022, Camera: affluenza, voti di lista per comune, eletti nei collegi uninominali | Ministero dell'Interno, [Eligendo open data](https://elezionistorico.interno.gov.it/eligendo/opendata.php) (`scripts/elezioni.py`) | dati definitivi | IODL 2.0 |
 | Europee 2024 per comune; Senato: senatori in carica e gruppi attuali | Eligendo open data (`scripts/elezioni.py`); [dati.senato.it](https://dati.senato.it/) SPARQL (`scripts/senato.py`) | europee definitive; Senato ogni settimana | IODL 2.0; CC BY 3.0 |
+| Scuole per comune: sedi per grado, alunni per classe, alunni stranieri | Ministero dell'Istruzione e del Merito, [open data](https://dati.istruzione.it/opendata/) (`scripts/scuole.py`) | ogni settimana | IODL 2.0 |
+| Camera: deputati in carica e luogo di elezione | dump RDF di [dati.camera.it](https://dati.camera.it/) (`scripts/camera.py`); i gruppi attuali li chiede il browser all'endpoint SPARQL | ogni settimana | CC BY-SA 4.0 |
+| Foto e descrizione dei comuni (scheda `comune.html`) | Wikidata (codice ISTAT, P635), Wikimedia Commons, Wikipedia, letti dal browser | in diretta | CC0 / licenze delle singole foto / CC BY-SA 4.0 |
 | Farmacie attive | [Ministero della Salute, open data](https://www.dati.salute.gov.it/dati/dettaglioDataset.jsp?menu=dati&idPag=5) (`scripts/farmacie.py`) | ogni settimana | IODL 2.0 |
 | Confini comuni, province, regioni | ISTAT 1/1/2026 via [openpolis/geojson-italy](https://github.com/openpolis/geojson-italy) | 2026 | CC BY 4.0 |
 

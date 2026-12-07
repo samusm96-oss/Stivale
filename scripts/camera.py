@@ -5,7 +5,7 @@ CC BY-SA 4.0) -> site/data/camera.json
 I dump (deputato-19, mandatoCamera-19, elezione-19, gruppoParlamentare-19) sono file di triple N-Triples zippati.
 Deputato in carica = mandato senza data di fine; gruppo attuale = adesione senza data di fine.
 """
-import io, json, re, sys, time, urllib.request, zipfile
+import csv, io, json, re, sys, time, urllib.parse, urllib.request, zipfile
 from collections import defaultdict
 from pathlib import Path
 
@@ -49,18 +49,19 @@ def main():
     gruppi = {g: (uno(grp, g, "http://purl.org/dc/elements/1.1/title", "http://www.w3.org/2000/01/rdf-schema#label").split(" (")[0].title().replace("D'Italia", "d'Italia"),
                   uno(grp, g, "http://purl.org/dc/terms/alternative")) for g in grp if uno(grp, g, "http://www.w3.org/1999/02/22-rdf-syntax-ns#type").endswith("gruppoParlamentare")}
     print("gruppi:", list(gruppi.values()))
-    # composizione: gruppo -siComponeDi-> nodo con il deputato e le date; adesione attuale = senza data di fine
+    # I dump non contengono il dettaglio delle adesioni ai gruppi (nodi anonimi): il gruppo attuale si chiede
+    # all'endpoint SPARQL, che da GitHub a volte non risponde. Se non risponde, i deputati restano con la lista di elezione.
     membri, pred_adesione = {}, set()
-    for g in gruppi:
-        for b in grp[g].get(O + "siComponeDi", []):
-            B = grp.get(b, {})
-            pred_adesione |= set(B.keys())
-            if B.get(O + "endDate"):
-                continue
-            for vs in B.values():
-                for v in vs:
-                    if "deputato.rdf" in v:
-                        membri[re.sub(r"_\d+$", "", v) + "_19" if not v.endswith("_19") else v] = g
+    q = """SELECT ?d ?g WHERE { ?d a <http://dati.camera.it/ocd/deputato>; <http://dati.camera.it/ocd/rif_leg> <http://dati.camera.it/ocd/legislatura.rdf/repubblica_19>;
+      <http://dati.camera.it/ocd/aderisce> ?a. ?a <http://dati.camera.it/ocd/rif_gruppoParlamentare> ?g. FILTER NOT EXISTS { ?a <http://dati.camera.it/ocd/endDate> ?e } }"""
+    try:
+        url = "https://dati.camera.it/sparql?" + urllib.parse.urlencode({"query": q, "format": "text/csv"})
+        with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=120) as r:
+            for row in csv.DictReader(io.StringIO(r.read().decode("utf-8"))):
+                membri[row["d"]] = row["g"]
+        print("adesioni da SPARQL:", len(membri))
+    except Exception as ex:
+        print("SPARQL Camera non disponibile:", ex)
     out, senza = [], 0
     for d, P in list(dep.items()):
         if not uno(dep, d, "http://www.w3.org/1999/02/22-rdf-syntax-ns#type").endswith("/deputato"):
@@ -84,8 +85,10 @@ def main():
     conta = defaultdict(int)
     for x in out:
         conta[x["g"]] += 1
-    if senza > 20:
-        sys.exit(f"{senza} deputati senza gruppo attuale: struttura cambiata, non salvo")
+    gruppi_ok = senza <= 20
+    if not gruppi_ok:
+        for x in out:
+            x["g"], x["gs"] = "", ""
     print("deputati in carica:", len(out), "senza gruppo:", senza, sorted(conta.items(), key=lambda x: -x[1]))
     print("esempio:", out[:2], "senza regione:", sum(1 for x in out if not x["r"]))
     if not 380 <= len(out) <= 400:
@@ -93,7 +96,8 @@ def main():
     (OUT / "camera.json").write_text(json.dumps(sorted(out, key=lambda x: (x["r"], x["n"])), ensure_ascii=False, separators=(",", ":")))
     mp = OUT / "meta.json"
     meta = json.loads(mp.read_text())
-    meta["camera"] = {"letto": time.strftime("%Y-%m-%d"), "deputati": len(out), "gruppi": dict(conta)}
+    meta["camera"] = {"letto": time.strftime("%Y-%m-%d"), "deputati": len(out), "gruppi": dict(conta) if gruppi_ok else {},
+                      "gruppi_disponibili": gruppi_ok}
     mp.write_text(json.dumps(meta, ensure_ascii=False))
 
 

@@ -43,7 +43,7 @@ def grado(t):
     if "INFANZIA" in t: return "inf"
     if "PRIMARIA" in t: return "pri"
     if "PRIMO GRADO" in t: return "s1"
-    if re.search(r"LICEO|TECNIC|PROFESSION|ARTE|SECONDO GRADO|MAGISTRAL|ISTITUTO SUPERIORE|II GRADO", t): return "s2"
+    if re.search(r"LICEO|TECNIC|IST TEC|IST PROF|PROFESSION|ARTE|SECONDO GRADO|MAGISTRAL|ISTITUTO SUPERIORE|II GRADO", t): return "s2"
     return None
 
 

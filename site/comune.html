@@ -318,7 +318,8 @@ const AIR={
   '2000':{t:'2000',d:'2000, ortofoto a colori',src:'Geoportale nazionale, Ministero dell\'Ambiente',u:(b,w,h)=>PCN('ortofoto_colore_00')+`&LAYERS=OI.ORTOIMMAGINI.2000.32,OI.ORTOIMMAGINI.2000.33&BBOX=${b}&WIDTH=${w}&HEIGHT=${h}`},
   '2006':{t:'2006',d:'2006, ortofoto a colori',src:'Geoportale nazionale, Ministero dell\'Ambiente',u:(b,w,h)=>PCN('ortofoto_colore_06')+`&LAYERS=OI.ORTOIMMAGINI.2006.32,OI.ORTOIMMAGINI.2006.33&BBOX=${b}&WIDTH=${w}&HEIGHT=${h}`},
   '2012':{t:'2012',d:'2012, ortofoto a colori AGEA',src:'Geoportale nazionale, Ministero dell\'Ambiente',u:(b,w,h)=>PCN('ortofoto_colore_12')+`&LAYERS=OI.ORTOIMMAGINI.2012.32,OI.ORTOIMMAGINI.2012.33&BBOX=${b}&WIDTH=${w}&HEIGHT=${h}`},
-  'oggi':{t:'Oggi',d:'immagini satellitari e aeree recenti',src:'Esri World Imagery (Esri, Maxar, Earthstar Geographics e la comunità GIS)',u:(b,w,h)=>`https://services.arcgisonline.com/arcgis/rest/services/World_Imagery/MapServer/export?bbox=${b}&bboxSR=4326&imageSR=4326&size=${w},${h}&format=jpg&f=image`}};
+  'oggi':{t:'Oggi',d:'immagini satellitari e aeree recenti',src:'Esri World Imagery (Esri, Maxar, Earthstar Geographics e la comunità GIS)',u:(b,w,h)=>{const [x0,y0,x1,y1]=b.split(',').map(Number),R=6378137,X=l=>R*l*Math.PI/180,Y=f=>R*Math.log(Math.tan(Math.PI/4+f*Math.PI/360));
+    return `https://services.arcgisonline.com/arcgis/rest/services/World_Imagery/MapServer/export?bbox=${X(x0).toFixed(1)},${Y(y0).toFixed(1)},${X(x1).toFixed(1)},${Y(y1).toFixed(1)}&bboxSR=3857&imageSR=3857&size=${w},${h}&format=jpg&f=image`;}}};
 let AV={c:null,km:2.4,a:'1988',b:'oggi',moved:false};
 function aerial(c,p){
   AV.c=c;const A=$('#airA'),B=$('#airB');if(!A)return;

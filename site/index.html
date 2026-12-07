@@ -425,6 +425,19 @@ let elm='p1';
 const elData=()=>elx==='eu'?D.eu:D.ele, elMetaX=()=>(elx==='eu'?D.euMeta:D.elMeta)||{};
 const SEN_C=[[/Fratelli/,'#2b5fb4'],[/Democratico/,'#e0473c'],[/Lega/,'#2f9e4f'],[/MoVimento|5 Stelle/i,'#f0c330'],[/Forza Italia/,'#5fb0f0'],[/Civici|Noi Moderati/,'#3f7fbf'],[/Italia Viva|Azione/,'#9a62d8'],[/Autonomie/,'#a7adb5'],[/Verdi|Sinistra/,'#86c142'],[/Misto/,'#7d828b']];
 const senCol=g=>(SEN_C.find(([r])=>r.test(g))||[0,'#5d6470'])[1];
+const CAM_C=[[/Fratelli/,'#2b5fb4'],[/Democratico/,'#e0473c'],[/Lega/,'#2f9e4f'],[/5 Stelle/i,'#f0c330'],[/Forza Italia/,'#5fb0f0'],[/Noi Moderati/,'#3f7fbf'],[/Azione/,'#3f6fd8'],[/Italia Viva/,'#9a62d8'],[/Verdi/,'#86c142'],[/Misto/,'#7d828b']];
+const camCol=g=>(CAM_C.find(([r])=>r.test(g||''))||[0,'#5d6470'])[1];
+// gruppi attuali dei deputati: il browser prova a chiederli all'endpoint SPARQL della Camera (i server di GitHub non riescono)
+async function camGruppi(){
+  if(D.camLive!==undefined||!D.cam.length) return; D.camLive=null;
+  const q=`SELECT ?id ?g WHERE { ?d a <http://dati.camera.it/ocd/deputato>; <http://dati.camera.it/ocd/rif_leg> <http://dati.camera.it/ocd/legislatura.rdf/repubblica_19>; <http://dati.camera.it/ocd/aderisce> ?a. ?a <http://dati.camera.it/ocd/rif_gruppoParlamentare> ?gr. ?gr <http://purl.org/dc/terms/alternative> ?g. FILTER NOT EXISTS {?a <http://dati.camera.it/ocd/endDate> ?e} BIND(REPLACE(STR(?d),'^.*/d([0-9]+)_19$','$1') AS ?id) }`;
+  try{const ac=new AbortController();setTimeout(()=>ac.abort(),12000);
+    const r=await fetch('https://dati.camera.it/sparql?query='+encodeURIComponent(q)+'&format=application%2Fsparql-results%2Bjson',{signal:ac.signal});
+    if(!r.ok)throw new Error(r.status);const j=await r.json();const m=new Map(j.results.bindings.map(b=>[b.id.value,b.g.value]));
+    if(m.size>300){const SG={FDI:"Fratelli d'Italia",'PD-IDP':'Partito democratico',LEGA:'Lega',M5S:'Movimento 5 Stelle','FI-PPE':'Forza Italia',AVS:'Alleanza Verdi Sinistra','AZ-PER-RE':'Azione','IV-CR':'Italia Viva',MISTO:'Misto'};
+      for(const x of D.cam){const g=m.get(x.id);if(g){x.gs=g;x.g=SG[g]||(g.startsWith('NM')?'Noi Moderati':g);}}D.camLive=true;legends();}
+  }catch(e){D.camLive=false;}
+}
 const nreg=x=>(x||'').toLowerCase().normalize('NFD').replace(/[^a-z]/g,'').slice(0,8);
 const mix=(a,b,t)=>{const h=x=>[1,3,5].map(i=>parseInt(x.slice(i,i+2),16));const A=h(a),B=h(b);return '#'+A.map((v,i)=>Math.round(v+(B[i]-v)*t).toString(16).padStart(2,'0')).join('');};
 const ramp=c=>Array.from({length:9},(_,i)=>mix('#1b1d22',c,(i+1)/9));
@@ -589,6 +602,11 @@ function legends(){
     ${body}
     <p>Italia: affluenza <b class="mono">${nf(N.aff,1)} %</b> · ${ELX[elx].k.slice(0,6).map(k=>`${esc(EL[k].t)} <b class="mono">${nf(N.liste?.[k],1)} %</b>`).join(' · ')}</p>
     <p>${elx==='eu'?"Elezioni europee del 9 giugno 2024, voti di lista per comune (esclusi i voti all'estero e fuori sede).":"Elezioni politiche del 25 settembre 2022, Camera, voti di lista per comune (esclusi Valle d'Aosta ed estero). Gli eletti nei collegi sono quelli del 2022: non contano subentri ed elezioni suppletive."} Fonte: Ministero dell'Interno · Eligendo open data</p></div>`);
+    if(D.cam.length){camGruppi();const byG=D.cam.some(x=>x.g);const g={};for(const x of D.cam){const k=byG?(x.g||'n.d.'):(x.t==='maggioritario'?'Collegi uninominali':x.r?'Liste proporzionali':'Estero');g[k]=(g[k]||0)+1;}const o=Object.entries(g).sort((a,b)=>b[1]-a[1]);
+      h.push(`<div class="card lg"><h3>Camera oggi <span class="u">· ${D.cam.length} deputati in carica</span></h3>
+      ${byG?`<div style="display:flex;height:12px;border-radius:4px;overflow:hidden;margin:8px 0">${o.map(([k,n])=>`<i title="${esc(k)}: ${n}" style="flex:${n};background:${camCol(k)}"></i>`).join('')}</div>`:''}
+      <div class="keys" style="flex-direction:column;align-items:flex-start;gap:3px">${o.map(([k,n])=>`<span><i style="background:${byG?camCol(k):'#6f8fcf'}"></i>${esc(k)} <span class="mono" style="color:var(--mut)">${n}</span></span>`).join('')}</div>
+      <p>${byG?'Gruppi parlamentari attuali, letti in diretta dalla Camera.':'Per elezione: il gruppo attuale si legge dall\'endpoint della Camera, che in questo momento non risponde.'} Elenco dei deputati: Camera dei deputati · dati.camera.it, ${esc(D.camD)} · CC BY-SA 4.0</p></div>`);}
     if(D.sen.length){const g={};for(const x of D.sen)g[x.g]=(g[x.g]||0)+1;const o=Object.entries(g).sort((a,b)=>b[1]-a[1]);
       h.push(`<div class="card lg"><h3>Senato oggi <span class="u">· ${D.sen.length} senatori in carica</span></h3>
       <div style="display:flex;height:12px;border-radius:4px;overflow:hidden;margin:8px 0">${o.map(([k,n])=>`<i title="${esc(k)}: ${n}" style="flex:${n};background:${senCol(k)}"></i>`).join('')}</div>
@@ -942,6 +960,8 @@ function showComune(code,fly){
   if(ss.length)h+=`<details style="margin-top:8px"><summary style="cursor:pointer;color:var(--mut);font-size:12px">${ss.length} senatori eletti in ${esc(rg.split('/')[0])}</summary><ul style="margin:6px 0 0;padding-left:16px;font-size:12px">${ss.map(x=>`<li><i style="display:inline-block;width:7px;height:7px;border-radius:50%;background:${senCol(x.g)};margin-right:5px"></i>${esc(x.n)} <span style="color:var(--mut)">${esc(x.g.split(' - ')[0].split(' (')[0])}</span></li>`).join('')}</ul></details>`;
   const sc=D.scu.get(code);
   if(sc){h+=`<dl style="margin-top:12px;padding-top:10px;border-top:1px solid var(--line)"><dt>Scuole</dt><dd class="mono">${nf(sc.sc)} sedi</dd><dt style="padding-left:14px">infanzia · primaria</dt><dd class="mono">${nf(sc.inf)} · ${nf(sc.pri)}</dd><dt style="padding-left:14px">medie · superiori</dt><dd class="mono">${nf(sc.s1)} · ${nf(sc.s2)}</dd>${sc.alu?`<dt>Alunni</dt><dd class="mono">${nf(sc.alu)}</dd><dt>Per classe</dt><dd class="mono">${nf(sc.apc,1)}</dd>`:''}${sc.stra!=null?`<dt>Stranieri</dt><dd class="mono">${nf(sc.stra,1)} %</dd>`:''}</dl>`;}
+  const cd=rg?D.cam.filter(x=>x.r&&nreg(x.r)===nreg(rg)):[];
+  if(cd.length)h+=`<details style="margin-top:6px"><summary style="cursor:pointer;color:var(--mut);font-size:12px">${cd.length} deputati eletti in ${esc(rg.split('/')[0])}</summary><ul style="margin:6px 0 0;padding-left:16px;font-size:12px">${cd.map(x=>`<li>${x.g?`<i style="display:inline-block;width:7px;height:7px;border-radius:50%;background:${camCol(x.g)};margin-right:5px"></i>`:''}${esc(x.n)} <span style="color:var(--mut)">${esc(x.g||x.c)}</span></li>`).join('')}</ul></details>`;
   const sa=D.san.get(code);
   if(sa){h+=`<dl style="margin-top:12px;padding-top:10px;border-top:1px solid var(--line)"><dt>Assistiti per medico di base</dt><dd class="mono">${nf(sa.mmg)}</dd><dt>Bambini per pediatra</dt><dd class="mono">${nf(sa.ped)}</dd><dt>Posti letto <span style="color:var(--dim)">prov.</span></dt><dd class="mono">${nf(sa.pl,2)} ‰</dd></dl><div class="note" style="font-size:11px;margin-top:4px">ASL ${esc(sa.asl||'n.d.')} · Ministero della Salute (medici ${D.saMeta.anno_asl}, letti ${D.saMeta.anno_letti})</div>`;}
   if(ig){h+=`<dl style="margin-top:12px;padding-top:10px;border-top:1px solid var(--line)"><dt>Residenti a rischio frana</dt><dd class="mono" title="${nf(ig.frn)} residenti">${nf(ig.fr,1)} %</dd><dt>In aree alluvionabili</dt><dd class="mono" title="${nf(ig.aln)} residenti">${nf(ig.al,1)} %</dd><dt>Superficie a rischio frana</dt><dd class="mono">${nf(ig.afr,1)} %</dd><dt>Superficie alluvionabile</dt><dd class="mono">${nf(ig.aal,1)} %</dd></dl><div class="note" style="font-size:11px;margin-top:4px">${nf(ig.frn)} residenti a rischio frana, ${nf(ig.aln)} in aree alluvionabili · ISPRA IdroGEO</div>`;}
@@ -1032,6 +1052,7 @@ $('.ph h2').addEventListener('click',()=>{if(innerWidth<=700)$('#panel').classLi
     D.ele=new Map(csv(eleT).map(r=>[r.c,{aff:num(r.aff),p1:r.p1,coll:r.coll,nc:+r.ncoll,...Object.fromEntries(Object.keys(PARTY).map(k=>[k,num(r[k])]))}]));D.coll=col2T?JSON.parse(col2T):{};D.elMeta=meta.elezioni||{};
     D.eu=new Map(csv(euT).map(r=>[r.c,{aff:num(r.aff),p1:r.p1,...Object.fromEntries(Object.keys(PARTY).map(k=>[k,num(r[k])]))}]));D.euMeta=meta.europee||{};
     D.sen=senT?JSON.parse(senT):[];D.senD=meta.senato?.letto?new Date(meta.senato.letto+'T12:00:00Z').toLocaleDateString('it-IT',{day:'numeric',month:'short',year:'numeric'}):'';
+    D.cam=camT?JSON.parse(camT):[];D.camD=meta.camera?.letto?new Date(meta.camera.letto+'T12:00:00Z').toLocaleDateString('it-IT',{day:'numeric',month:'short',year:'numeric'}):'';
     D.scu=new Map(csv(scuT).map(r=>[r.c,{sc:+r.sc,inf:+r.inf,pri:+r.pri,s1:+r.s1,s2:+r.s2,alu:+r.alu,apc:num(r.apc),stra:num(r.stra)}]));D.scMeta=meta.scuole||{};
     D.san=new Map(csv(sanT).map(r=>[r.c,{asl:r.asl,mmg:num(r.mmg),ped:num(r.ped),gm:num(r.gm),pl:num(r.pl)}]));D.saMeta=meta.sanita||{};
     D.far=P(farT); D.farMeta=meta.farmacie; D.dFar=meta.farmacie?new Date(meta.farmacie.estrazione+'T12:00:00Z').toLocaleDateString('it-IT',{day:'numeric',month:'short',year:'numeric'}):'';

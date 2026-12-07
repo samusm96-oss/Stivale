@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
 """Sonde sulle fonti candidate (solo lettura): scuole MIM e Camera."""
-import re, urllib.parse, urllib.request
+import re, urllib.request
 
 UA = {"User-Agent": "stivale-open-data/1.0 (+https://github.com/samusm96-oss/Stivale)"}
+M = "https://dati.istruzione.it/opendata/opendata/catalogo/elements1/"
 
 
 def get(url, n=500, show=True):
@@ -17,19 +18,17 @@ def get(url, n=500, show=True):
         print(f"ERR {url[:160]} -> {e}")
 
 
-print("== MIM")
-for u in ["https://dati.istruzione.it/opendata/opendata/catalogo/elements1/?area=Scuole",
-          "https://dati.istruzione.it/opendata/opendata/catalogo/elements1/leaf/?area=Scuole&datasetId=DS0400SCUANAGRAFESTAT",
-          "https://dati.istruzione.it/opendata/opendata/catalogo/elements1/leaf/?area=Studenti&datasetId=DS0030ALUCORSOETASTA"]:
-    b = get(u, show=False)
+for f in ["SCUANAGRAFESTAT20262720260901.csv", "SCUANAGRAFEPAR20262720260901.csv"]:
+    b = get(M + f, show=False)
     if b:
-        t = b.decode("utf-8", "replace")
-        print("  ", sorted(set(re.findall(r'[\w/.:-]+\.(?:csv|CSV)', t)))[:20])
-        print("  ", sorted(set(re.findall(r'datasetId=([A-Z0-9]+)', t)))[:60])
-print("== Camera")
-q = "SELECT ?g (COUNT(*) AS ?n) WHERE {?s a <http://dati.camera.it/ocd/deputato>} LIMIT 1"
-for u in ["https://dati.camera.it/sparql?" + urllib.parse.urlencode({"query": q, "format": "text/csv"}),
-          "https://dati.camera.it/sparql?" + urllib.parse.urlencode({"query": q, "format": "application/sparql-results+json"}),
-          "https://dati.camera.it/ocd-sparql/?" + urllib.parse.urlencode({"query": q, "format": "text/csv"}),
-          "https://dati.camera.it/it/linked-data.html"]:
-    get(u, n=300)
+        t = b.decode("utf-8", "replace").splitlines(); print("  righe", len(t)); print("  " + "\n  ".join(t[:3]))
+t = get(M + "?area=Studenti", show=False).decode("utf-8", "replace")
+ids = sorted(set(re.findall(r'datasetId=([A-Z0-9]+)', t))); print(ids)
+for i in ids:
+    h = get(M + f"leaf/?area=Studenti&datasetId={i}", show=False)
+    if h:
+        fs = sorted(set(re.findall(r'[\w]+\.csv', h.decode("utf-8", "replace"))))
+        tt = re.search(r"<h[12][^>]*>([^<]+)", h.decode("utf-8", "replace"))
+        print("  ", i, tt.group(1).strip() if tt else "", fs[-2:])
+for u in ["https://dati.camera.it/", "https://dati.camera.it/sparql", "https://www.camera.it/"]:
+    get(u, n=200)

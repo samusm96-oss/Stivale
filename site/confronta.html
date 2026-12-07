@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Confronta due comuni · Stivale</title>
+<meta name="description" content="Due comuni italiani a confronto: popolazione, reddito, lavoro, servizi, energia, rischi, PNRR e voto, da dati aperti.">
+<meta name="theme-color" content="#0a0b10">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@400;500&display=swap">
+<style>
+/* Confronto tra due comuni: due colonne, una riga per indicatore, la barra più lunga vince. */
+:root{color-scheme:dark;--bg:#0a0b10;--pan:#13151c;--pan2:#1a1d26;--line:#262a35;--ink:#eceef1;--mut:#8d929b;--dim:#5d626b;--acc:#6aa8ff;--up:#ff6b5a;--down:#3fd0a0;
+  --c1:#b58cff;--c2:#3fd0a0;--c3:#ff6b9a;--c4:#4fd1ff;--c5:#ffd447;--c6:#ff6b5a;--c7:#2ec4b6;--c8:#5f8dff;--c9:#ff9f43;--c10:#7bd88f}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:radial-gradient(1100px 700px at 90% -10%,#1b2140 0,transparent 60%),radial-gradient(900px 700px at -10% 40%,#2a1630 0,transparent 55%),var(--bg);color:var(--ink);font:15px/1.55 Geist,system-ui,-apple-system,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased}
+a{color:#9cc4ff}
+.mono{font-family:"Geist Mono",ui-monospace,monospace;font-variant-numeric:tabular-nums}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.top{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:14px;padding:10px 22px;background:color-mix(in srgb,#0a0b10 78%,transparent);backdrop-filter:blur(14px);border-bottom:1px solid #ffffff0d}
+.top a.home{display:flex;align-items:center;gap:9px;color:var(--ink);text-decoration:none;font-weight:600}
+.top a.home b{background:linear-gradient(92deg,#8fc1ff,#b58cff 45%,#ff8fa3);-webkit-background-clip:text;background-clip:text;color:transparent;font-size:17px}
+.crumbs{color:var(--mut);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.crumbs a{color:var(--mut);text-decoration:none}.crumbs a:hover{color:var(--ink)}
+.top .srch{margin-left:auto;position:relative;width:260px}
+.top input{width:100%;height:36px;border-radius:10px;border:1px solid #272c3a;background:#151823;color:var(--ink);padding:0 12px;font:inherit;font-size:14px}
+.top input:focus{outline:none;border-color:#6aa8ff;box-shadow:0 0 0 4px #6aa8ff22}
+.res{position:absolute;left:0;right:0;top:40px;background:var(--pan2);border:1px solid var(--line);border-radius:12px;overflow:hidden;display:none;box-shadow:0 18px 40px #0009}
+.res a{display:flex;justify-content:space-between;padding:9px 12px;color:var(--ink);text-decoration:none;font-size:14px}.res a:hover,.res a.on{background:#ffffff10}.res span{color:var(--mut);font-size:12px}
+.wrap{max-width:1080px;margin:0 auto;padding:26px 22px 80px}
+h1{font-size:44px;letter-spacing:-.035em;line-height:1.05;margin:8px 0 6px}
+h1 .a{color:var(--A)}h1 .b{color:var(--B)}h1 .vs{color:var(--dim);font-weight:400;font-size:.6em;margin:0 .3em}
+:root{--A:#6aa8ff;--B:#ff8a5b}
+.lead{color:var(--mut);margin:0 0 22px;max-width:70ch}
+.pick{display:grid;grid-template-columns:1fr auto 1fr;gap:12px;align-items:stretch;margin-bottom:26px}
+.side{background:var(--pan);border:1px solid var(--line);border-radius:18px;padding:14px 16px;display:flex;gap:14px;align-items:center;position:relative}
+.side.A{border-color:color-mix(in srgb,var(--A) 45%,var(--line))}.side.B{border-color:color-mix(in srgb,var(--B) 45%,var(--line))}
+.side svg.sil{flex:0 0 74px;height:74px}
+.side .nm{font-size:22px;font-weight:600;letter-spacing:-.02em}.side .pv{color:var(--mut);font-size:13px}
+.side .srch{position:relative;margin-top:8px}
+.side input{width:100%;height:34px;border-radius:10px;border:1px solid #272c3a;background:#151823;color:var(--ink);padding:0 10px;font:inherit;font-size:14px}
+.side input:focus{outline:none;border-color:#6aa8ff}
+.side .res{top:38px}
+.side a.sch{font-size:13px}
+.swap{align-self:center;width:42px;height:42px;border-radius:50%;border:1px solid var(--line);background:var(--pan2);color:var(--ink);font-size:18px;cursor:pointer}
+.swap:hover{border-color:#6aa8ff}
+.score{display:flex;gap:10px;margin:0 0 22px;flex-wrap:wrap}
+.score div{flex:1 1 160px;background:var(--pan);border:1px solid var(--line);border-radius:14px;padding:10px 14px;font-size:13px;color:var(--mut)}
+.score b{display:block;font-size:24px;color:var(--ink);font-family:"Geist Mono",monospace}
+.grp{margin:28px 0 10px;font-size:13px;text-transform:uppercase;letter-spacing:.12em;color:var(--h,#9cc4ff);display:flex;align-items:center;gap:10px}
+.grp::after{content:"";flex:1;height:1px;background:linear-gradient(90deg,color-mix(in srgb,var(--h) 50%,transparent),transparent)}
+.row{display:grid;grid-template-columns:1fr 210px 1fr;gap:12px;align-items:center;padding:9px 0;border-bottom:1px solid #1d2029}
+.row .l{text-align:center;font-size:14px}.row .l small{display:block;color:var(--dim);font-size:12px}
+.cell{display:flex;align-items:center;gap:10px}.cell.A{flex-direction:row-reverse}
+.cell i{flex:1;height:10px;border-radius:6px;background:#1d2029;position:relative;overflow:hidden;display:flex}
+.cell.A i{justify-content:flex-end}
+.cell i b{display:block;height:100%;border-radius:6px;transition:width .8s cubic-bezier(.2,.8,.2,1);width:0}
+.cell.A i b{background:var(--A)}.cell.B i b{background:var(--B)}
+.cell span{font-family:"Geist Mono",monospace;font-size:14px;min-width:86px;font-variant-numeric:tabular-nums}
+.cell.A span{text-align:right}
+.cell.win span{color:var(--ink);font-weight:600}.cell.win span::after{content:" ●";color:var(--down);font-size:10px;vertical-align:2px}
+.cell.A.win span::after{content:""}.cell.A.win span::before{content:"● ";color:var(--down);font-size:10px;vertical-align:2px}
+.cell:not(.win) span{color:var(--mut)}
+.note{color:var(--dim);font-size:12.5px;margin-top:22px;line-height:1.6}
+.load{position:fixed;inset:0;display:grid;place-items:center;background:var(--bg);z-index:50;transition:opacity .4s}.load.out{opacity:0;pointer-events:none}
+@media (max-width:720px){h1{font-size:32px}.pick{grid-template-columns:1fr}.swap{justify-self:center;transform:rotate(90deg)}.row{grid-template-columns:1fr 1fr;row-gap:4px}.row .l{grid-column:1/-1;order:-1;text-align:left}.cell span{min-width:70px}}
+</style>
+</head>
+<body>
+<div class="load" id="load"><div style="color:var(--mut)">Carico i dati dei comuni…</div></div>
+<header class="top">
+  <a class="home" href="./"><svg width="26" height="26" viewBox="0 0 30 30" aria-hidden="true"><defs><radialGradient id="lg" cx="35%" cy="30%" r="75%"><stop offset="0" stop-color="#9fd0ff"/><stop offset=".55" stop-color="#3f7dff"/><stop offset="1" stop-color="#1c2f8c"/></radialGradient></defs><circle cx="15" cy="15" r="14" fill="url(#lg)"/></svg><b>Stivale</b></a>
+  <nav class="crumbs" aria-label="Percorso"><a href="./">Mappa</a> / <b style="color:var(--ink)">Confronta</b></nav>
+</header>
+<main class="wrap" id="main"></main>
+<script src="https://cdn.jsdelivr.net/npm/topojson-client@3.1.0/dist/topojson-client.min.js"></script>
+<script>
+const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const nf=(v,d=0)=>v==null||isNaN(v)?'–':(+v).toLocaleString('it-IT',{minimumFractionDigits:d,maximumFractionDigits:d});
+const num=v=>v===''||v==null?null:+v;
+function csv(t){const rows=[];let row=[],f='',q=false;
+  for(let i=0;i<t.length;i++){const c=t[i];if(q){if(c=='"'){if(t[i+1]=='"'){f+='"';i++;}else q=false;}else f+=c;}
+    else if(c=='"')q=true;else if(c==','){row.push(f);f='';}else if(c=='\n'){row.push(f);rows.push(row);row=[];f='';}else if(c!='\r')f+=c;}
+  if(f||row.length){row.push(f);rows.push(row);}const h=rows.shift();return rows.filter(r=>r.length===h.length).map(r=>Object.fromEntries(h.map((k,i)=>[k,r[i]])));}
+const get=(u,j)=>fetch(u).then(r=>{if(!r.ok)throw new Error(u+' '+r.status);return j?r.json():r.text();});
+const opt=(u,j)=>get(u,j).catch(()=>j?null:'');
+const median=a=>{const b=a.filter(x=>x!=null&&!isNaN(x)).sort((x,y)=>x-y);if(!b.length)return null;const m=b.length>>1;return b.length%2?b[m]:(b[m-1]+b[m])/2;};
+const norm=s=>(s||'').toLowerCase().normalize('NFD').replace(/[^a-z]/g,'');
+const PARTY={FDI:['#2b5fb4',"Fratelli d'Italia"],PD:['#e0473c','Partito democratico'],M5S:['#f0c330','Movimento 5 Stelle'],LEGA:['#2f9e4f','Lega'],FI:['#5fb0f0','Forza Italia'],AZIV:['#9a62d8','Azione - Italia viva'],AVS:['#86c142','Alleanza Verdi Sinistra'],PE:['#e79ac8','+Europa'],NM:['#3f7fbf','Noi moderati'],SVP:['#a7adb5','SVP'],SUE:['#e79ac8',"Stati Uniti d'Europa"],AZ:['#3f6fd8','Azione'],PTD:['#b03a48','Pace terra dignità'],LIB:['#7a6a55','Libertà'],ALTRI:['#7d828b','Altre liste']};
+const SCH={cdx:'Centrodestra',csx:'Centrosinistra',m5s:'M5S',aziv:'Azione - IV',svp:'SVP-PATT',altri:'Altri'};
+function inRing(x,y,r){let s=false;for(let i=0,j=r.length-1;i<r.length;j=i++){const [xi,yi]=r[i],[xj,yj]=r[j];if((yi>y)!=(yj>y)&&x<(xj-xi)*(y-yi)/(yj-yi)+xi)s=!s;}return s;}
+function inGeom(x,y,g){const P=g.type==='Polygon'?[g.coordinates]:g.coordinates;return P.some(p=>inRing(x,y,p[0])&&!p.slice(1).some(h=>inRing(x,y,h)));}
+const bboxOf=g=>{let a=[180,90,-180,-90];const w=c=>typeof c[0]==='number'?(a=[Math.min(a[0],c[0]),Math.min(a[1],c[1]),Math.max(a[2],c[0]),Math.max(a[3],c[1])]):c.forEach(w);w(g.coordinates);return a;};
+const Q=new URLSearchParams(location.search);
+let A=Q.get('a')||'023091',B=Q.get('b');
+
+// Indicatori: [gruppo, etichetta, unità, decimali, funzione valore, verso (1 = più alto è meglio, -1 = più basso è meglio, 0 = neutro)]
+function indicatori(D){
+  const g=(M,k)=>c=>num(D[M].get(c)?.[k]);
+  return [
+  ['Persone','--c1',[
+    ['Residenti','',0,g('PO','pop'),0],
+    ['Abitanti per km²','',0,c=>{const p=num(D.PO.get(c)?.pop);return p&&D.area[c]?p/D.area[c]:null;},0],
+    ['Variazione dal 2019','%',1,g('PO','var'),1],
+    ['Età media','anni',1,g('PO','eta'),-1],
+    ['Over 65 ogni 100 under 15','',0,g('PO','vecchiaia'),-1]]],
+  ['Economia e lavoro','--c2',[
+    ['Reddito medio per contribuente','€',0,g('RE','reddito'),1],
+    ['Disoccupazione (provincia)','%',1,g('LA','dis'),-1],
+    ['Disoccupazione giovanile (provincia)','%',1,g('LA','giov'),-1],
+    ['Occupazione 15-64 (provincia)','%',1,g('LA','occ'),1]]],
+  ['Servizi','--c4',[
+    ['Assistiti per medico di base (ASL)','',0,g('SA','mmg'),-1],
+    ['Posti letto ogni 1.000 (provincia)','',2,g('SA','pl'),1],
+    ['Scuole','sedi',0,g('SC','sc'),0],
+    ['Alunni per classe','',1,g('SC','apc'),-1],
+    ['Farmacie ogni 10.000 abitanti','',1,c=>{const p=num(D.PO.get(c)?.pop);return p?D.far[c]/p*1e4:null;},1],
+    ['Treni al giorno nelle stazioni','',0,c=>D.treni[c],1]]],
+  ['Energia','--c5',[
+    ['Rinnovabili installate','MW',1,c=>{const v=num(D.RI.get(c)?.tot_kw);return v==null?null:v/1000;},0],
+    ['Rinnovabili per abitante','W',0,c=>{const v=num(D.RI.get(c)?.tot_kw),p=num(D.PO.get(c)?.pop);return v==null||!p?null:v*1000/p;},1]]],
+  ['Territorio e rischi','--c9',[
+    ['Residenti a rischio frana','%',1,g('IG','fr'),-1],
+    ['Residenti in aree alluvionabili','%',1,g('IG','al'),-1]]],
+  ['PNRR','--c8',[
+    ['Fondi PNRR per abitante','€',0,c=>{const v=num(D.PN.get(c)?.pnrr),p=num(D.PO.get(c)?.pop);return v==null||!p?null:v/p;},0],
+    ['Progetti finanziati','',0,g('PN','n'),0]]],
+  ['Voto · politiche 2022','--c3',[
+    ['Affluenza','%',1,g('EL','aff'),1],
+    ...['FDI','PD','M5S','LEGA','FI','AZIV','AVS'].map(k=>[(PARTY[k]||[,k])[1],'%',1,g('EL',k),0])]]
+  ];
+}
+
+function sil(f,col){const bb=bboxOf(f.geometry),k=Math.cos((bb[1]+bb[3])/2*Math.PI/180),w=(bb[2]-bb[0])*k,h=bb[3]-bb[1],s=64/Math.max(w,h);
+  const P=f.geometry.type==='Polygon'?[f.geometry.coordinates]:f.geometry.coordinates;
+  const d=P.map(p=>p.map(r=>'M'+r.map(([x,y])=>((x-bb[0])*k*s+5+(64-w*s)/2).toFixed(1)+','+((bb[3]-y)*s+5+(64-h*s)/2).toFixed(1)).join('L')+'Z').join('')).join('');
+  return `<svg class="sil" viewBox="0 0 74 74" aria-hidden="true"><path d="${d}" fill="color-mix(in srgb,${col} 30%,transparent)" stroke="${col}" stroke-width="1.4" fill-rule="evenodd"/></svg>`;}
+
+async function main(){
+  const [topo,poT,redT,lavT,igT,saT,scT,elT,riT,pnT,farT,tsT]=await Promise.all([get('data/italia.topo.json',1),get('data/popolazione.csv'),get('data/reddito.csv'),opt('data/lavoro.csv'),opt('data/idrogeo.csv'),opt('data/sanita.csv'),opt('data/scuole.csv'),opt('data/elezioni.csv'),opt('data/rinnovabili.csv'),opt('data/pnrr.csv'),opt('data/farmacie.csv'),opt('data/treni_stazioni.csv')]);
+  const feats=topojson.feature(topo,topo.objects.comuni).features, byCode=new Map(feats.map(f=>[f.properties.c,f]));
+  const byC=t=>new Map(csv(t||'').map(r=>[r.c,r]));
+  const D={PO:byC(poT),RE:byC(redT),LA:byC(lavT),IG:byC(igT),SA:byC(saT),SC:byC(scT),EL:byC(elT),RI:byC(riT),PN:byC(pnT),area:{},far:{},treni:{}};
+  const FAR=csv(farT||''),TS=csv(tsT||'');
+  const area=f=>{let S=0;const t=Math.PI/180;const ring=r=>{let s=0;for(let i=0,j=r.length-1;i<r.length;j=i++)s+=(r[j][0]-r[i][0])*t*(2+Math.sin(r[j][1]*t)+Math.sin(r[i][1]*t));return Math.abs(s)*6371*6371/2;};
+    const P=f.geometry.type==='Polygon'?[f.geometry.coordinates]:f.geometry.coordinates;P.forEach(p=>{S+=ring(p[0]);p.slice(1).forEach(h=>S-=ring(h));});return S;};
+  const prep=c=>{const f=byCode.get(c);if(!f||c in D.area)return;D.area[c]=area(f);const bb=bboxOf(f.geometry);
+    const inside=(lat,lon)=>lon>=bb[0]&&lon<=bb[2]&&lat>=bb[1]&&lat<=bb[3]&&inGeom(lon,lat,f.geometry);
+    D.far[c]=FAR.filter(r=>inside(+r.lat,+r.lon)).length;D.treni[c]=TS.filter(r=>inside(+r.lat,+r.lon)).reduce((a,r)=>a+ +r.treni,0);};
+  // senza secondo comune: il capoluogo della stessa provincia, o Roma se è già il capoluogo
+  if(!byCode.has(A))A='023091';
+  if(!B||!byCode.has(B)||B===A){const pa=byCode.get(A).properties.p;const cand=feats.filter(f=>f.properties.p===pa&&f.properties.c!==A).sort((x,y)=>(+D.PO.get(y.properties.c)?.pop||0)-(+D.PO.get(x.properties.c)?.pop||0))[0];B=cand&&+D.PO.get(cand.properties.c)?.pop>+D.PO.get(A)?.pop?cand.properties.c:(A==='058091'?'015146':'058091');}
+  const L=feats.map(f=>f.properties).map(q=>({...q,k:norm(q.n),pop:+D.PO.get(q.c)?.pop||0}));
+
+  function render(){
+    prep(A);prep(B);history.replaceState(null,'',`?a=${A}&b=${B}`);
+    const fa=byCode.get(A),fb=byCode.get(B),pa=fa.properties,pb=fb.properties;
+    document.title=`${pa.n} e ${pb.n} a confronto · Stivale`;
+    let wa=0,wb=0,rows='';
+    for(const [gr,h,items] of indicatori(D)){
+      let r='';
+      for(const [lab,u,d,fn,dir] of items){const va=fn(A),vb=fn(B);if(va==null&&vb==null)continue;
+        const mx=Math.max(Math.abs(va||0),Math.abs(vb||0))||1;
+        let winA=false,winB=false;if(dir&&va!=null&&vb!=null&&va!==vb){if((va>vb)===(dir>0)){winA=true;wa++;}else{winB=true;wb++;}}
+        const cell=(v,s,w)=>`<div class="cell ${s}${w?' win':''}"><i><b data-w="${v==null?0:Math.abs(v)/mx*100}"></b></i><span>${v==null?'–':nf(v,d)+(u&&u!=='%'?' '+u:u)}</span></div>`;
+        r+=`<div class="row">${cell(va,'A',winA)}<div class="l">${esc(lab)}</div>${cell(vb,'B',winB)}</div>`;}
+      if(r)rows+=`<div class="grp" style="--h:var(${h})">${esc(gr)}</div>`+r;}
+    const ea=D.EL.get(A),eb=D.EL.get(B);
+    const side=(f,s,code)=>{const p=f.properties;return `<div class="side ${s}">${sil(f,s==='A'?'var(--A)':'var(--B)')}<div style="flex:1"><div class="nm">${esc(p.n)}</div><div class="pv">${esc(p.p)} · ${esc(p.r.split('/')[0])}</div><a class="sch" href="comune.html?c=${code}">Apri la scheda</a><div class="srch"><input data-s="${s}" type="search" placeholder="Cambia comune" aria-label="Cambia il comune ${s==='A'?'a sinistra':'a destra'}" autocomplete="off"><div class="res"></div></div></div></div>`;};
+    $('#main').innerHTML=`<h1><span class="a">${esc(pa.n)}</span><span class="vs">e</span><span class="b">${esc(pb.n)}</span></h1>
+      <p class="lead">Due comuni fianco a fianco. Il pallino verde segna chi sta meglio quando ha senso dirlo (più reddito, meno disoccupati, meno residenti a rischio); per dimensioni, fondi e voto mostra solo le differenze.</p>
+      <div class="pick">${side(fa,'A',A)}<button class="swap" id="swap" title="Scambia" aria-label="Scambia i due comuni">⇄</button>${side(fb,'B',B)}</div>
+      <div class="score"><div><b style="color:var(--A)">${wa}</b>indicatori a favore di ${esc(pa.n)}</div><div><b style="color:var(--B)">${wb}</b>indicatori a favore di ${esc(pb.n)}</div><div><b>${ea&&eb?esc((PARTY[ea.p1]||[,ea.p1])[1]):'–'}</b>primo partito a ${esc(pa.n)}${ea&&eb&&ea.p1!==eb.p1?`, a ${esc(pb.n)} ${esc((PARTY[eb.p1]||[,eb.p1])[1])}`:ea&&eb?' come a '+esc(pb.n):''}</div></div>
+      ${rows}
+      <p class="note">Lavoro e posti letto sono stime provinciali: due comuni della stessa provincia hanno lo stesso valore. I medici di base sono la media dell'ASL. Farmacie e stazioni sono contate dentro i confini del comune. Fonti: ISTAT, MEF, Ministero della Salute, MIM, GSE, ISPRA, Italia Domani, Ministero dell'Interno, RFI tramite OpenStreetMap; i dettagli sono nella scheda di ogni comune e nelle Fonti della mappa.</p>`;
+    requestAnimationFrame(()=>setTimeout(()=>$$('.cell b').forEach(b=>b.style.width=b.dataset.w+'%'),30));
+    $('#swap').onclick=()=>{[A,B]=[B,A];render();};
+    $$('.side input').forEach(inp=>{const res=inp.nextElementSibling;let cur=[],sel=0;
+      const go=c=>{if(inp.dataset.s==='A'){if(c===B)B=A;A=c;}else{if(c===A)A=B;B=c;}render();};
+      const draw=()=>{res.innerHTML=cur.map((q,i)=>`<a href="#" data-c="${q.c}" class="${i===sel?'on':''}">${esc(q.n)}<span>${esc(q.p)}</span></a>`).join('');res.style.display=cur.length?'block':'none';res.querySelectorAll('a').forEach(a=>a.onclick=e=>{e.preventDefault();go(a.dataset.c);});};
+      inp.oninput=()=>{const k=norm(inp.value);sel=0;cur=k.length<2?[]:L.filter(q=>q.k.includes(k)).sort((a,b)=>(b.k.startsWith(k)-a.k.startsWith(k))||(b.pop-a.pop)).slice(0,8);draw();};
+      inp.onkeydown=e=>{if(e.key==='ArrowDown'){sel=Math.min(sel+1,cur.length-1);draw();e.preventDefault();}else if(e.key==='ArrowUp'){sel=Math.max(sel-1,0);draw();e.preventDefault();}else if(e.key==='Enter'&&cur[sel])go(cur[sel].c);};});
+  }
+  render();
+  document.addEventListener('click',e=>{if(!e.target.closest('.srch'))$$('.res').forEach(r=>r.style.display='none');});
+  $('#load').classList.add('out');
+}
+main().catch(e=>{console.error(e);$('#main').innerHTML=`<h1>Errore nel caricamento</h1><p>${esc(e.message)}</p><p><a href="./">Torna alla mappa</a></p>`;$('#load').classList.add('out');});
+</script>
+</body>
+</html>

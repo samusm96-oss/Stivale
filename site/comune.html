@@ -61,6 +61,7 @@ section{padding:34px 0 8px;scroll-margin-top:110px}
 .sh h2::after{content:"";display:block;height:3px;width:56px;border-radius:3px;margin-top:8px;background:linear-gradient(90deg,var(--h),transparent)}
 .grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
 .grid.g2{grid-template-columns:repeat(2,minmax(0,1fr))}
+.card.wide{grid-column:span 2}
 .card{background:linear-gradient(var(--pan),var(--pan)) padding-box,linear-gradient(160deg,color-mix(in srgb,var(--h) 45%,#2a2f3e),#20232d 45%,#262033) border-box;border:1px solid transparent;border-radius:18px;padding:15px 16px;
   opacity:0;transform:translateY(12px);transition:opacity .6s ease,transform .6s cubic-bezier(.2,.8,.2,1)}
 .card.in{opacity:1;transform:none}
@@ -125,7 +126,7 @@ svg.mini path.me{fill:url(#mg);stroke:#fff;stroke-width:1.2}
 .air-cap b{color:var(--ink);font-weight:500}
 footer{margin:50px 0 0;padding:22px 0 40px;border-top:1px solid var(--line);color:var(--dim);font-size:12.5px}
 @media (max-width:900px){.grid,.tiles{grid-template-columns:repeat(2,minmax(0,1fr))}.gal,.nb{grid-template-columns:repeat(2,minmax(0,1fr))}.mapbox{grid-template-columns:1fr}.top .srch{display:none}.hero .sil{display:none}.credit{max-width:90%}}
-@media (max-width:560px){.grid,.grid.g2{grid-template-columns:1fr}h1{font-size:40px}}
+@media (max-width:560px){.grid,.grid.g2{grid-template-columns:1fr}.card.wide{grid-column:auto}h1{font-size:40px}}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}.card{opacity:1;transform:none}}
 </style>
 </head>
@@ -257,6 +258,11 @@ async function main(){
     b+=card('Aria',ar.length?`<ul class="list">${ar.map(a=>`<li>${esc(a.staz)} <span>${a.pm10?`PM10 <b class="mono">${nf(+a.pm10,0)}</b> `:''}${a.no2?`NO₂ <b class="mono">${nf(+a.no2,0)}</b> `:''}${a.o3?`O₃ <b class="mono">${nf(+a.o3,0)}</b>`:''} µg/m³</span></li>`).join('')}</ul><div class="note">Ultime misure orarie validate dall'Agenzia europea dell'ambiente.</div>`:'<div class="big t">Nessuna centralina</div><div class="note">Le stazioni di misura sono nei comuni più grandi: guarda il livello Aria sulla mappa.</div>');
     sezioni.push(sec('territorio','07','Territorio e rischi','--c6',`<div class="grid">${b}</div>`,`ISPRA, IdroGEO (CC BY 4.0) · INGV, terremoti (CC BY 4.0) · EEA, qualità dell'aria`));}
 
+  // Clima (riempito dopo, dal browser)
+  sezioni.push(`<section id="clima" style="--h:var(--c9)"><div class="sh"><span class="n">07b</span><h2>Clima</h2></div>
+    <div id="climaBody"><div class="empty">Calcolo il clima degli ultimi decenni…</div></div>
+    <div class="src">Fonti: rianalisi ERA5 di Copernicus (ECMWF) tramite <a href="https://open-meteo.com/" target="_blank" rel="noopener">Open-Meteo</a>, CC BY 4.0. Valori su una griglia di circa 10 km attorno al centro del comune: in montagna e lungo le coste possono scostarsi dalle stazioni locali.</div></section>`);
+
   // 07 PNRR
   {const z=PN.get(code);if(z){const tot=+z.pnrr,popn=num(po?.pop)||1;let top=[];try{const pj=await get(`data/pnrr/${p.rc}.json`,1);top=pj[code]||[];}catch(e){}
     const ms=Object.keys(MIS).map(k=>[MIS[k][0],+z[k]/1e6,MIS[k][1],'mln €',1]).filter(x=>x[1]>0);
@@ -279,12 +285,12 @@ async function main(){
   const nbs=nbIdx.map(i=>feats[i]).sort((a,b)=>(+PO.get(b.properties.c)?.pop||0)-(+PO.get(a.properties.c)?.pop||0));
   sezioni.push(sec('vicini','11','Comuni confinanti','--c1',`<div class="mapbox"><div id="mini"></div><div class="nb" style="grid-template-columns:1fr">${nbs.slice(0,8).map(f=>{const q=f.properties,o=PO.get(q.c),r=RE.get(q.c);return `<a href="comune.html?c=${q.c}"><b>${esc(q.n)}</b><span>${esc(q.p)} · ${nf(+o?.pop)} residenti · ${nf(+r?.reddito)} €</span></a>`;}).join('')}</div></div>`,''));
 
-  const nav=[['persone','Persone'],['alto','Dall\'alto'],['economia','Economia'],['servizi','Servizi'],['muoversi','Muoversi'],['energia','Energia'],['territorio','Territorio'],['opere','PNRR'],['voto','Voto'],['foto','Foto'],['vicini','Vicini']].filter(([id])=>sezioni.some(s=>s.includes(`id="${id}"`)));
+  const nav=[['persone','Persone'],['alto','Dall\'alto'],['economia','Economia'],['servizi','Servizi'],['muoversi','Muoversi'],['energia','Energia'],['territorio','Territorio'],['clima','Clima'],['opere','PNRR'],['voto','Voto'],['foto','Foto'],['vicini','Vicini']].filter(([id])=>sezioni.some(s=>s.includes(`id="${id}"`)));
   const tile=(l,v,d)=>`<div class="tile"><div class="l">${l}</div><div class="v mono">${v}</div><div class="d">${d}</div></div>`;
   $('#main').innerHTML=`<div class="hero" id="hero"><div class="ph" id="ph"></div><div id="sil"></div>
     <div class="wrap"><span class="kick">Comune · ${esc(p.p)} · ${esc(p.r.split('/')[0])}</span><h1>${esc(p.n)}</h1><div class="sub" id="wsub">Codice ISTAT ${code}</div>
     <div class="tiles">${tile('Residenti',nf(+po?.pop),sPop?`${sPop.rank}° comune per abitanti`:'')}${tile('Reddito medio',nf(+re?.reddito)+'<small>€</small>',sRed?`${sRed.rank}° su ${nf(sRed.n)}`:'')}${tile('Età media',nf(+po?.eta,1),`Italia ${nf(itEta,1)}`)}${tile('Superficie',nf(area,1)+'<small>km²</small>',`${nf((+po?.pop||0)/area,0)} ab./km²`)}</div>
-    <div class="acts"><a class="btn pri" href="./#c=${code}">Vedi sulla mappa</a><button class="btn" id="share" type="button">Condividi</button><span id="wlinks"></span></div></div>
+    <div class="acts"><a class="btn pri" href="./#c=${code}">Vedi sulla mappa</a><a class="btn" href="confronta.html?a=${code}">Confronta</a><button class="btn" id="share" type="button">Condividi</button><button class="btn" id="img" type="button">Scarica immagine</button><span id="wlinks"></span></div></div>
     <div class="credit" id="credit"></div></div>
     <div class="wrap"><nav class="toc" aria-label="Sezioni">${nav.map(([id,t],i)=>`<a href="#${id}" style="--h:var(--c${i+1})">${t}</a>`).join('')}</nav><p class="intro" id="intro"></p>${sezioni.join('')}
     <footer>Stivale mette insieme dati pubblici aperti: ogni sezione indica la sua fonte. <a href="./">Torna alla mappa</a> · <a href="https://github.com/samusm96-oss/Stivale">codice e dati su GitHub</a></footer></div>`;
@@ -297,15 +303,18 @@ async function main(){
     const P2=proj(B),[W2,H2]=P2([B[2],B[1]]);
     $('#mini').innerHTML=`<svg class="mini" viewBox="0 0 ${W2+20} ${H2+20}" role="img" aria-label="${esc(p.n)} e i comuni confinanti"><defs><linearGradient id="mg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8fc1ff"/><stop offset="1" stop-color="#b58cff"/></linearGradient></defs>${nbs.map(f=>`<a href="comune.html?c=${f.properties.c}"><path class="nbp" d="${path(f.geometry,P2)}"><title>${esc(f.properties.n)}</title></path></a>`).join('')}<path class="me" d="${path(F.geometry,P2)}"/></svg>`;}
   // condivisione
+  $('#img').onclick=()=>shareImg({p,F,code,po,re,la:LA.get(code),sc:SC.get(code),ri:RI.get(code),el:EL.get(code),sPop,sRed,area});
   $('#share').onclick=async()=>{const u=location.href;try{if(navigator.share)await navigator.share({title:document.title,url:u});else{await navigator.clipboard.writeText(u);$('#share').textContent='Link copiato';}}catch(e){}};
   // animazioni all'ingresso
   const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');x.target.querySelectorAll('.bar b').forEach(b=>b.style.width=b.dataset.w+'%');io.unobserve(x.target);}}),{threshold:.12});
   $$('.card').forEach(c=>io.observe(c));
   const so=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){$$('.toc a').forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+x.target.id));}}),{rootMargin:'-25% 0px -65% 0px'});
   $$('section').forEach(s=>so.observe(s));
+  $$('section .sh .n').forEach((n,i)=>n.textContent=String(i+1).padStart(2,'0'));
   $('#load').classList.add('out');
   wiki(p).catch(()=>{$('#gal').innerHTML='<div class="empty">Foto non disponibili in questo momento.</div>';});
   const bb0=bboxOf(F.geometry);aerial([(bb0[0]+bb0[2])/2,(bb0[1]+bb0[3])/2],p);
+  clima([(bb0[0]+bb0[2])/2,(bb0[1]+bb0[3])/2]).catch(e=>{$('#climaBody').innerHTML=`<div class="empty">Dati climatici non disponibili in questo momento (${esc(e.message)}).</div>`;});
   search(feats,PO);
 }
 
@@ -402,6 +411,74 @@ async function wiki(p){
   if(files[0]){const f=files[0],ii=f.imageinfo[0],im=new Image();im.alt=cap(f);im.onload=()=>im.classList.add('ok');im.src=ii.thumburl||ii.url;$('#ph').appendChild(im);$('#credit').innerHTML=`${esc(cap(f))} · foto: `+credit(f);$('#sil').style.display='none';}
   const g=files.slice(files[0]?1:0,13);
   $('#gal').innerHTML=g.length?g.map(f=>{const ii=f.imageinfo[0];return `<figure><img loading="lazy" src="${esc(ii.thumburl||ii.url)}" alt="${esc(cap(f))}"><figcaption><b style="display:block;font-size:12px;margin-bottom:2px">${esc(cap(f))}</b>${credit(f)}</figcaption></figure>`;}).join(''):'<div class="empty">Nessuna altra foto adatta su Wikimedia Commons per questo comune.</div>';
+}
+
+// Clima: rianalisi ERA5 (Open-Meteo, archivio). Normali mensili 1991-2020, temperatura media annua dal 1960 e strisce del riscaldamento.
+async function clima(c){
+  const y1=new Date().getFullYear()-1;
+  const u=`https://archive-api.open-meteo.com/v1/archive?latitude=${c[1].toFixed(3)}&longitude=${c[0].toFixed(3)}&start_date=1960-01-01&end_date=${y1}-12-31&daily=temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum&timezone=Europe%2FRome`;
+  const key='clima:'+c[0].toFixed(2)+','+c[1].toFixed(2)+':'+y1;let j=null;
+  try{j=JSON.parse(localStorage.getItem(key)||'null');}catch(e){}
+  if(!j){j=await get(u,1);try{localStorage.setItem(key,JSON.stringify(j));}catch(e){}}
+  const d=j.daily;if(!d?.time?.length)throw new Error('nessun dato');
+  const M=Array.from({length:12},()=>({t:[],mx:[],mn:[],p:{}})),Y={};
+  d.time.forEach((t,i)=>{const yy=+t.slice(0,4),mm=+t.slice(5,7)-1,tm=d.temperature_2m_mean[i];if(tm==null)return;
+    (Y[yy]=Y[yy]||{s:0,n:0,p:0,hot:0});Y[yy].s+=tm;Y[yy].n++;Y[yy].p+=d.precipitation_sum[i]||0;if(d.temperature_2m_max[i]>=30)Y[yy].hot++;
+    if(yy>=1991&&yy<=2020){M[mm].t.push(tm);M[mm].mx.push(d.temperature_2m_max[i]);M[mm].mn.push(d.temperature_2m_min[i]);M[mm].p[yy]=(M[mm].p[yy]||0)+(d.precipitation_sum[i]||0);}});
+  const avg=a=>a.reduce((x,y)=>x+y,0)/a.length;
+  const N=M.map(m=>({t:avg(m.t),mx:avg(m.mx),mn:avg(m.mn),p:avg(Object.values(m.p))}));
+  const anni=Object.keys(Y).map(Number).filter(y=>Y[y].n>360).sort();
+  const T=anni.map(y=>Y[y].s/Y[y].n),base=avg(anni.filter(y=>y>=1961&&y<=1990).map(y=>Y[y].s/Y[y].n));
+  const rec=anni.filter(y=>y>=y1-9),old=anni.filter(y=>y>=1961&&y<=1990);
+  const dT=avg(rec.map(y=>Y[y].s/Y[y].n))-base, hotR=avg(rec.map(y=>Y[y].hot)), hotO=avg(old.map(y=>Y[y].hot));
+  // grafico mensile: barre pioggia + linee max/min
+  const W=640,H=260,P=34,mxT=Math.max(...N.map(n=>n.mx))+3,mnT=Math.min(0,...N.map(n=>n.mn))-2,mxP=Math.max(...N.map(n=>n.p))*1.15;
+  const x=i=>P+i*(W-P*2)/11, yT=v=>H-26-(v-mnT)/(mxT-mnT)*(H-50), yP=v=>H-26-v/mxP*(H-50);
+  const mesi='GFMAMGLASOND'.split('');
+  const line=(k,col)=>`<path d="${N.map((n,i)=>(i?'L':'M')+x(i).toFixed(1)+','+yT(n[k]).toFixed(1)).join('')}" fill="none" stroke="${col}" stroke-width="2.5" stroke-linecap="round"/>`+N.map((n,i)=>`<circle cx="${x(i)}" cy="${yT(n[k])}" r="3" fill="${col}"><title>${nf(n[k],1)} °C</title></circle>`).join('');
+  const svgM=`<svg viewBox="0 0 ${W} ${H}" style="width:100%;height:auto" role="img" aria-label="Temperature e piogge medie mensili 1991-2020">
+    ${N.map((n,i)=>`<rect x="${x(i)-11}" y="${yP(n.p)}" width="22" height="${H-26-yP(n.p)}" rx="4" fill="#4fd1ff33" stroke="#4fd1ff66"><title>${mesi[i]}: ${nf(n.p,0)} mm</title></rect>`).join('')}
+    ${line('mx','#ff8a5b')}${line('mn','#6aa8ff')}
+    ${N.map((n,i)=>`<text x="${x(i)}" y="${H-8}" fill="#8d929b" font-size="12" text-anchor="middle">${mesi[i]}</text>`).join('')}</svg>`;
+  // strisce del riscaldamento
+  const amp=Math.max(1.2,...T.map(t=>Math.abs(t-base)));
+  const col=v=>{const a=Math.max(-1,Math.min(1,(v-base)/amp));return a<0?`rgb(${Math.round(40+60*(1+a))},${Math.round(90+100*(1+a))},${Math.round(200+40*(1+a))})`:`rgb(${Math.round(230+25*a)},${Math.round(200-150*a)},${Math.round(180-150*a)})`;};
+  const sw=640/anni.length;
+  const svgS=`<svg viewBox="0 0 640 90" preserveAspectRatio="none" style="width:100%;height:90px;border-radius:12px;display:block" role="img" aria-label="Temperatura media di ogni anno dal ${anni[0]}">${anni.map((y,i)=>`<rect x="${(i*sw).toFixed(2)}" y="0" width="${(sw+.6).toFixed(2)}" height="90" fill="${col(T[i])}"><title>${y}: ${nf(T[i],1)} °C</title></rect>`).join('')}</svg><div style="display:flex;justify-content:space-between;font-size:12px;color:var(--mut);margin-top:4px"><span>${anni[0]}</span><span>${anni[anni.length-1]}</span></div>`;
+  const pAnno=N.reduce((a,n)=>a+n.p,0);
+  $('#climaBody').innerHTML=`<div class="grid">
+    <div class="card in wide"><h3>Clima medio 1991-2020</h3><div class="note" style="margin:0 0 6px"><span style="color:#ff8a5b">●</span> massime · <span style="color:#6aa8ff">●</span> minime · <span style="color:#4fd1ff">■</span> pioggia del mese</div>${svgM}</div>
+    <div class="card in"><h3>In sintesi</h3><div class="big mono">${nf(avg(N.map(n=>n.t)),1)}<small>°C di media</small></div><ul class="list"><li>Mese più caldo<span class="mono">${mesi.map((m,i)=>['Gen','Feb','Mar','Apr','Mag','Giu','Lug','Ago','Set','Ott','Nov','Dic'][i])[N.indexOf(N.reduce((a,b)=>b.mx>a.mx?b:a))]} · ${nf(Math.max(...N.map(n=>n.mx)),1)} °C max</span></li><li>Mese più freddo<span class="mono">${['Gen','Feb','Mar','Apr','Mag','Giu','Lug','Ago','Set','Ott','Nov','Dic'][N.indexOf(N.reduce((a,b)=>b.mn<a.mn?b:a))]} · ${nf(Math.min(...N.map(n=>n.mn)),1)} °C min</span></li><li>Pioggia in un anno<span class="mono">${nf(pAnno,0)} mm</span></li></ul></div>
+    <div class="card in wide"><h3>Quanto si è scaldato · ogni striscia è un anno</h3>${svgS}<div class="note">Blu: anni più freddi della media 1961-1990; rosso: più caldi.</div></div>
+    <div class="card in"><h3>Ultimi 10 anni contro il 1961-1990</h3><div class="big mono" style="color:${dT>0?'#ff8a5b':'#6aa8ff'}">${dT>0?'+':''}${nf(dT,1)}<small>°C</small></div><div class="note">Giorni con massima di 30 °C o più: <b class="mono">${nf(hotR,0)}</b> l'anno, erano <b class="mono">${nf(hotO,0)}</b>.</div></div></div>`;
+}
+
+// Immagine da condividere: 1200×630, il formato delle anteprime dei social
+async function shareImg(o){
+  const {p,F,code,po,re,la,sc,ri,el,sRed,area}=o;
+  try{await document.fonts.ready;}catch(e){}
+  const W=1200,H=630,cv=document.createElement('canvas');cv.width=W;cv.height=H;const x=cv.getContext('2d');
+  const g=x.createLinearGradient(0,0,W,H);g.addColorStop(0,'#101634');g.addColorStop(.55,'#0a0b10');g.addColorStop(1,'#26112c');x.fillStyle=g;x.fillRect(0,0,W,H);
+  const r=x.createRadialGradient(1000,80,10,1000,80,520);r.addColorStop(0,'#3f7dff44');r.addColorStop(1,'#3f7dff00');x.fillStyle=r;x.fillRect(0,0,W,H);
+  // sagoma
+  const bb=bboxOf(F.geometry),k=Math.cos((bb[1]+bb[3])/2*Math.PI/180),w=(bb[2]-bb[0])*k,h=bb[3]-bb[1],S=380/Math.max(w,h),ox=780+(380-w*S)/2,oy=150+(380-h*S)/2;
+  x.beginPath();(F.geometry.type==='Polygon'?[F.geometry.coordinates]:F.geometry.coordinates).forEach(pp=>pp.forEach(rr=>{rr.forEach(([a,b],i)=>{const X=ox+(a-bb[0])*k*S,Y=oy+(bb[3]-b)*S;i?x.lineTo(X,Y):x.moveTo(X,Y);});x.closePath();}));
+  const sg=x.createLinearGradient(780,150,1160,530);sg.addColorStop(0,'#6aa8ff55');sg.addColorStop(1,'#b58cff33');x.fillStyle=sg;x.fill('evenodd');x.lineWidth=2.5;x.strokeStyle='#9cc4ff';x.stroke();
+  const F1='Geist, system-ui, sans-serif',FM='"Geist Mono", ui-monospace, monospace';
+  x.fillStyle='#8d929b';x.font=`500 24px ${F1}`;x.fillText(`${p.p} · ${p.r.split('/')[0]}`.toUpperCase(),64,92);
+  let fs=84;x.font=`700 ${fs}px ${F1}`;while(x.measureText(p.n).width>680&&fs>40){fs-=4;x.font=`700 ${fs}px ${F1}`;}
+  x.fillStyle='#eceef1';x.fillText(p.n,62,92+fs+6);
+  const T=[['Residenti',nf(+po?.pop)],['Età media',po?nf(+po.eta,1)+' anni':'–'],['Reddito medio',re?nf(+re.reddito)+' €':'–'],['Abitanti per km²',po?nf(+po.pop/area,0):'–'],
+    ['Disoccupazione',la?nf(+la.dis,1)+' %':'–'],['Rinnovabili',ri?nf(+ri.tot_kw/1000,1)+' MW':'–'],['Scuole',sc?nf(+sc.sc):'–'],['Affluenza 2022',el?nf(+el.aff,1)+' %':'–']];
+  const cols=['#b58cff','#4fd1ff','#3fd0a0','#ffd447','#ff9f43','#7bd88f','#ff6b9a','#5f8dff'];
+  T.forEach(([l,v],i)=>{const cx=64+(i%2)*340,cy=250+Math.floor(i/2)*82;x.fillStyle=cols[i];x.fillRect(cx,cy-28,4,52);
+    x.fillStyle='#8d929b';x.font=`500 19px ${F1}`;x.fillText(l,cx+18,cy-8);x.fillStyle='#eceef1';x.font=`600 32px ${FM}`;x.fillText(v,cx+18,cy+26);});
+  x.fillStyle='#5d626b';x.font=`500 18px ${F1}`;x.fillText('Dati aperti: ISTAT, MEF, GSE, MIM, Ministero dell\'Interno',64,H-40);
+  const bt='Stivale';x.font=`700 26px ${F1}`;const tw=x.measureText(bt).width;const bg=x.createLinearGradient(W-64-tw,0,W-64,0);bg.addColorStop(0,'#8fc1ff');bg.addColorStop(.5,'#b58cff');bg.addColorStop(1,'#ff8fa3');x.fillStyle=bg;x.fillText(bt,W-64-tw,H-40);
+  const blob=await new Promise(res=>cv.toBlob(res,'image/png'));const name=`stivale-${norm(p.n)||code}.png`;
+  const file=new File([blob],name,{type:'image/png'});
+  try{if(navigator.canShare&&navigator.canShare({files:[file]})&&matchMedia('(pointer:coarse)').matches){await navigator.share({files:[file],title:p.n,url:location.href});return;}}catch(e){if(e.name==='AbortError')return;}
+  const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=name;document.body.appendChild(a);a.click();setTimeout(()=>{URL.revokeObjectURL(a.href);a.remove();},2000);
 }
 
 function search(feats,PO){

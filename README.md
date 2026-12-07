@@ -29,6 +29,7 @@ Mappa interattiva dell'Italia ispirata a SpainOS: un'unica mappa con livelli di 
 | Camera: deputati in carica e luogo di elezione | dump RDF di [dati.camera.it](https://dati.camera.it/) (`scripts/camera.py`); i gruppi attuali li chiede il browser all'endpoint SPARQL | ogni settimana | CC BY-SA 4.0 |
 | Foto e descrizione dei comuni (scheda `comune.html`) | Wikidata (codice ISTAT, P635), Wikimedia Commons, Wikipedia, letti dal browser | in diretta | CC0 / licenze delle singole foto / CC BY-SA 4.0 |
 | Foto aeree per il confronto "Dall'alto" | Geoportale nazionale MASE, WMS ortofoto 1988, 1994, 2000, 2006, 2012; Esri World Imagery per oggi; lette dal browser | – | uso con citazione della fonte; Esri: attribuzione |
+| Clima nella scheda del comune | Rianalisi ERA5 (Copernicus/ECMWF) tramite l'API archivio di Open-Meteo, letta dal browser: normali 1991-2020, strisce del riscaldamento dal 1960 | – | CC BY 4.0 |
 | Farmacie attive | [Ministero della Salute, open data](https://www.dati.salute.gov.it/dati/dettaglioDataset.jsp?menu=dati&idPag=5) (`scripts/farmacie.py`) | ogni settimana | IODL 2.0 |
 | Confini comuni, province, regioni | ISTAT 1/1/2026 via [openpolis/geojson-italy](https://github.com/openpolis/geojson-italy) | 2026 | CC BY 4.0 |
 

@@ -889,7 +889,11 @@ function initMap(topo,base){
             xs.sort((a,b)=>a-b);for(let k=0;k+1<xs.length;k+=2){const w=xs[k+1]-xs[k];if(w>bw){bw=w;best=[(xs[k]+xs[k+1])/2,y];}}}}
         return best;};
       map.addSource('comuni-nomi',{type:'geojson',data:{type:'FeatureCollection',features:comuni.features.map(f=>({type:'Feature',geometry:{type:'Point',coordinates:lp(f.geometry)},properties:{n:f.properties.n,pop:+f.properties.pop||0}})).filter(f=>f.geometry.coordinates)}});
-      maplibregl.Map.prototype.addLayer.call(map,{id:'comuni-nomi',type:'symbol',source:'comuni-nomi',minzoom:7,layout:{'text-field':['get','n'],'text-font':['Noto Sans Regular'],
+      maplibregl.Map.prototype.addLayer.call(map,{id:'comuni-nomi-grandi',type:'symbol',source:'comuni-nomi',minzoom:7,maxzoom:9,filter:['>=',['get','pop'],15000],layout:{'text-field':['get','n'],'text-font':['Noto Sans Regular'],
+        'text-size':['interpolate',['linear'],['zoom'],7,['case',['>',['get','pop'],100000],12.5,['>',['get','pop'],20000],11,10],11,['case',['>',['get','pop'],100000],15,13]],
+        'symbol-sort-key':['-',0,['get','pop']],'text-max-width':8,'text-padding':3},
+        paint:{'text-color':'#f1f3f7','text-halo-color':'rgba(6,8,12,.88)','text-halo-width':1.5,'text-halo-blur':.3}});
+      maplibregl.Map.prototype.addLayer.call(map,{id:'comuni-nomi',type:'symbol',source:'comuni-nomi',minzoom:9,layout:{'text-field':['get','n'],'text-font':['Noto Sans Regular'],
         'text-size':['interpolate',['linear'],['zoom'],7,['case',['>',['get','pop'],100000],12.5,['>',['get','pop'],20000],11,10],11,['case',['>',['get','pop'],100000],15,13]],
         'symbol-sort-key':['-',0,['get','pop']],'text-max-width':8,'text-padding':3},
         paint:{'text-color':'#f1f3f7','text-halo-color':'rgba(6,8,12,.88)','text-halo-width':1.5,'text-halo-blur':.3}});

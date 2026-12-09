@@ -905,14 +905,14 @@ function initMap(topo,base){
         if(LINEE[l.id]){colori.push([l.id,map.getPaintProperty(l.id,'line-color')]);map.setPaintProperty(l.id,'line-color-transition',{duration:0,delay:0});map.setPaintProperty(l.id,'line-color',LINEE[l.id]);continue;}
         for(const pr of OP[l.type]||[]){spenti.push([l.id,pr,map.getPaintProperty(l.id,pr)??1]);map.setPaintProperty(l.id,pr+'-transition',{duration:0,delay:0});map.setPaintProperty(l.id,pr,0);}}
       document.querySelectorAll('.maplibregl-marker.city').forEach(e=>e.style.opacity=0);
-      map.once('moveend',()=>{map.setMaxBounds(MAXB);map.setMinZoom(2.5);
+      let finito=false;const fine=()=>{if(finito)return;finito=true;map.setMaxBounds(MAXB);map.setMinZoom(2.5);if(map.getPitch()||map.getBearing())map.easeTo({pitch:0,bearing:0,duration:400});
         colori.forEach(([id,c])=>{map.setPaintProperty(id,'line-color-transition',{duration:900,delay:0});map.setPaintProperty(id,'line-color',c);});
         const ids=[...new Set(spenti.map(x=>x[0]))];
         spenti.forEach(([id,pr,v])=>{if(!map.getLayer(id))return;map.setPaintProperty(id,pr+'-transition',{duration:700,delay:Math.min(ids.indexOf(id),12)*70});map.setPaintProperty(id,pr,v);});
-        document.querySelectorAll('.maplibregl-marker.city').forEach(e=>{e.style.transition='opacity .8s .4s';e.style.opacity='';});});
+        document.querySelectorAll('.maplibregl-marker.city').forEach(e=>{e.style.transition='opacity .8s .4s';e.style.opacity='';});};
       // il volo parte quando i comuni sono disegnati (o dopo 4 s comunque), insieme alla scomparsa del caricamento
       let via=false;const go=()=>{if(via)return;via=true;const L=$('#load');L.style.opacity=0;setTimeout(()=>L.remove(),450);
-        setTimeout(()=>cam?map.flyTo({...cam,pitch:0,bearing:0,duration:2800,curve:1.25,essential:true}):fit('italia',false),250);};
+        setTimeout(()=>{map.once('moveend',fine);setTimeout(fine,3600);cam?map.flyTo({...cam,pitch:0,bearing:0,duration:2800,curve:1.25,essential:true}):fit('italia',false);},250);};
       map.once('idle',go);setTimeout(go,4000);
     } else {fit('italia',false);const L=$('#load'); L.style.opacity=0; setTimeout(()=>L.remove(),450);}
     {const m=location.hash.match(/c=(\d{6})/);if(m&&byCode.has(m[1]))setTimeout(()=>showComune(m[1],true),300);}

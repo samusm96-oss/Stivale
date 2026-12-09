@@ -8,7 +8,7 @@ Legge le statistiche degli ultimi 7 giorni completi dall'API di GoatCounter
 Serve il segreto GOATCOUNTER_TOKEN (chiave API con il permesso "Read statistics").
 Senza token il programma lo dice ed esce senza errore, così il workflow non fallisce.
 """
-import csv, datetime as dt, json, os, sys, urllib.parse, urllib.request
+import csv, datetime as dt, json, os, sys, urllib.error, urllib.parse, urllib.request
 
 SITO = os.environ.get("GOATCOUNTER_SITE", "stivaleit")
 TOKEN = os.environ.get("GOATCOUNTER_TOKEN", "").strip()
@@ -19,8 +19,13 @@ CSV, JSON = "docs/visite.csv", "docs/visite.json"
 def api(path, **q):
     url = f"{BASE}/{path}?{urllib.parse.urlencode(q)}"
     req = urllib.request.Request(url, headers={"Authorization": f"Bearer {TOKEN}", "Content-Type": "application/json"})
-    with urllib.request.urlopen(req, timeout=60) as r:
-        return json.load(r)
+    try:
+        with urllib.request.urlopen(req, timeout=60) as r:
+            return json.load(r)
+    except urllib.error.HTTPError as e:
+        corpo = e.read().decode("utf-8", "replace")[:500]
+        print(f"GoatCounter ha risposto {e.code} a {BASE}/{path}: {corpo}")
+        raise
 
 
 def main():

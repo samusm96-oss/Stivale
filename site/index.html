@@ -22,6 +22,8 @@ button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid var(-
 .mono{font-family:"Geist Mono",ui-monospace,monospace;font-variant-numeric:tabular-nums}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+
+.maplibregl-ctrl-bottom-left{left:50%;transform:translateX(-50%)}
 </style>
 </head>
 <body>
@@ -799,7 +801,7 @@ function initMap(topo,base){
     style:base||{version:8,sources:{},layers:[{id:'bg',type:'background',paint:{'background-color':'#0e1013'}}]}});
   map.addControl(new maplibregl.AttributionControl({compact:true}),'bottom-left');
   // se la mappa di base si blocca (sprite o stile irraggiungibili) dopo 12 s si riparte con lo sfondo semplice
-  if(base){let ok=false;map.once('load',()=>ok=true);setTimeout(()=>{if(ok)return;console.warn('Mappa di base non disponibile, uso lo sfondo semplice');
+  if(base){setTimeout(()=>{if(map.isStyleLoaded()||map.getSource('comuni'))return;console.warn('Mappa di base non disponibile, uso lo sfondo semplice');
     map.addLayer=maplibregl.Map.prototype.addLayer.bind(map);base=null;
     map.setStyle({version:8,sources:{},layers:[{id:'bg',type:'background',paint:{'background-color':'#0e1013'}}]},{diff:false});},(window.WD||12000));}
   // i nostri livelli vanno sotto i nomi dei luoghi della mappa di base, come in SpainOS
@@ -807,7 +809,9 @@ function initMap(topo,base){
     if(lbl){const add=map.addLayer.bind(map);map.addLayer=(l,before)=>add(l,before??(map.getLayer(lbl)?lbl:undefined));}}
   map.touchZoomRotate.disableRotation();
   window.stivaleMap=map;
-  map.on('load',()=>{
+  // i nostri dati partono appena lo stile è pronto, senza aspettare tutte le tessere della mappa di base
+  const pronta=fn=>{let fatto=false;const go=()=>{if(fatto)return;fatto=true;fn();};map.once('load',go);map.once('style.load',()=>setTimeout(go,0));if(map.isStyleLoaded())setTimeout(go,0);};
+  pronta(()=>{
     map.addSource('comuni',{type:'geojson',data:comuni,promoteId:'c'});
     map.addSource('prov',{type:'geojson',data:prov});
     map.addSource('reg',{type:'geojson',data:reg});

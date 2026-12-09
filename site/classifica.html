@@ -5,6 +5,15 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Classifica dei comuni · Stivale</title>
 <meta name="description" content="Tutti i comuni italiani in classifica per popolazione, reddito, lavoro, servizi, energia, rischi, PNRR e voto, da dati aperti.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Stivale">
+<meta property="og:title" content="Classifica dei comuni · Stivale">
+<meta property="og:description" content="Tutti i comuni italiani in classifica per popolazione, reddito, lavoro, servizi, energia, rischi, PNRR e voto, da dati aperti.">
+<meta property="og:url" content="https://samusm96-oss.github.io/Stivale/classifica.html">
+<meta property="og:image" content="https://samusm96-oss.github.io/Stivale/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#0a0b10">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@400;500&display=swap">
@@ -71,6 +80,7 @@ td.x a{color:var(--dim);font-size:12px;text-decoration:none}td.x a:hover{color:#
 <header class="top">
   <a class="home" href="./"><svg width="26" height="26" viewBox="0 0 30 30" aria-hidden="true"><defs><radialGradient id="lg" cx="35%" cy="30%" r="75%"><stop offset="0" stop-color="#9fd0ff"/><stop offset=".55" stop-color="#3f7dff"/><stop offset="1" stop-color="#1c2f8c"/></radialGradient></defs><circle cx="15" cy="15" r="14" fill="url(#lg)"/></svg><b>Stivale</b></a>
   <nav class="crumbs" aria-label="Percorso"><a href="./">Mappa</a> / <b style="color:var(--ink)">Classifica</b></nav>
+  <a href="lavora.html" style="margin-left:auto;color:var(--mut);font-size:13px;text-decoration:none;white-space:nowrap">Lavora con me</a>
 </header>
 <main class="wrap" id="main"></main>
 <script src="https://cdn.jsdelivr.net/npm/topojson-client@3.1.0/dist/topojson-client.min.js"></script>
@@ -191,5 +201,6 @@ async function main(){
 }
 main().catch(e=>{console.error(e);$('#main').innerHTML=`<h1>Errore nel caricamento</h1><p>${esc(e.message)}</p><p><a href="./">Torna alla mappa</a></p>`;$('#load').classList.add('out');});
 </script>
+<script data-goatcounter="https://stivale.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </body>
 </html>

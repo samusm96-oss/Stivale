@@ -5,6 +5,15 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Comune · Stivale</title>
 <meta name="description" content="Scheda del comune: popolazione, reddito, lavoro, servizi, trasporti, energia, rischi, opere pubbliche e voto, da dati aperti.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Stivale">
+<meta property="og:title" content="Comune · Stivale">
+<meta property="og:description" content="Scheda del comune: popolazione, reddito, lavoro, servizi, trasporti, energia, rischi, opere pubbliche e voto, da dati aperti.">
+<meta property="og:url" content="https://samusm96-oss.github.io/Stivale/comune.html">
+<meta property="og:image" content="https://samusm96-oss.github.io/Stivale/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#0a0b10">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@400;500&display=swap">
@@ -294,7 +303,7 @@ async function main(){
     <div class="acts"><a class="btn pri" href="./#c=${code}">Vedi sulla mappa</a><a class="btn" href="confronta.html?a=${code}">Confronta</a><button class="btn" id="share" type="button">Condividi</button><button class="btn" id="img" type="button">Scarica immagine</button><span id="wlinks"></span></div></div>
     <div class="credit" id="credit"></div></div>
     <div class="wrap"><nav class="toc" aria-label="Sezioni">${nav.map(([id,t],i)=>`<a href="#${id}" style="--h:var(--c${i+1})">${t}</a>`).join('')}</nav><p class="intro" id="intro"></p>${sezioni.join('')}
-    <footer>Stivale mette insieme dati pubblici aperti: ogni sezione indica la sua fonte. <a href="./">Torna alla mappa</a> · <a href="https://github.com/samusm96-oss/Stivale">codice e dati su GitHub</a></footer></div>`;
+    <footer>Stivale mette insieme dati pubblici aperti: ogni sezione indica la sua fonte. <a href="./">Torna alla mappa</a> · <a href="https://github.com/samusm96-oss/Stivale">codice e dati su GitHub</a> · <a href="lavora.html">Lavora con me</a></footer></div>`;
   // silhouette e mini mappa
   const proj=(bb)=>{const k=Math.cos((bb[1]+bb[3])/2*Math.PI/180),W=bb[2]-bb[0],H=bb[3]-bb[1],s=Math.min(560/(W*k),400/H);return c=>[(c[0]-bb[0])*k*s+20,(bb[3]-c[1])*s+20];};
   const path=(g,pr)=>{const P=g.type==='Polygon'?[g.coordinates]:g.coordinates;return P.map(pp=>pp.map(r=>'M'+r.map(c=>pr(c).map(v=>v.toFixed(1)).join(',')).join('L')+'Z').join('')).join('');};
@@ -492,5 +501,6 @@ function search(feats,PO){
 }
 main().catch(e=>{console.error(e);$('#main').innerHTML=`<div class="wrap"><h1>Errore nel caricamento</h1><p>${esc(e.message)}</p><p><a href="./">Torna alla mappa</a></p></div>`;$('#load').classList.add('out');});
 </script>
+<script data-goatcounter="https://stivale.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </body>
 </html>

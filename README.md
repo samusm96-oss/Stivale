@@ -42,10 +42,13 @@ site/                 sito statico (apri index.html con un server locale)
   comune.html         scheda di un comune (?c=codice ISTAT): dati, foto, foto aeree, clima
   confronta.html      due comuni fianco a fianco (?a=…&b=…)
   classifica.html     tutti i comuni ordinati per un indicatore (?i=…&r=…&p=…&min=…)
+  lavora.html         pagina "Lavora con me" (contatto per lavori su commissione)
+  og.png              immagine di anteprima per i social (scripts: generata una tantum)
   data/               dati già elaborati (CSV + TopoJSON)
 scripts/build_data.py   pipeline completa (confini, reddito, centrali, colonnine), da lanciare a mano
 scripts/update_live.py  aggiorna carburanti (MIMIT) e terremoti (INGV) dalle fonti ufficiali
 .github/workflows/aggiorna.yml  ogni ora: update_live.py + pubblicazione su GitHub Pages
+.github/workflows/visite.yml    ogni lunedì: visite della settimana da GoatCounter in docs/visite.csv (serve il segreto GOATCOUNTER_TOKEN)
 ```
 
 ## Aggiornamento automatico

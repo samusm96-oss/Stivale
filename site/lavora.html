@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lavora con me · Stivale</title>
+<meta name="description" content="Mappe interattive, cruscotti e schede territoriali costruiti con dati pubblici aperti, per comuni, associazioni, giornali e aziende.">
+<meta name="theme-color" content="#0a0b10">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Stivale">
+<meta property="og:title" content="Lavora con me · Stivale">
+<meta property="og:description" content="Mappe, cruscotti e schede territoriali con dati pubblici aperti, su misura.">
+<meta property="og:url" content="https://samusm96-oss.github.io/Stivale/lavora.html">
+<meta property="og:image" content="https://samusm96-oss.github.io/Stivale/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@400;500&display=swap">
+<style>
+/* Pagina "Lavora con me": stessa veste di Confronta e Classifica, testo breve, un solo invito all'azione. */
+:root{color-scheme:dark;--bg:#0a0b10;--pan:#13151c;--pan2:#1a1d26;--line:#262a35;--ink:#eceef1;--mut:#8d929b;--dim:#5d626b;--acc:#6aa8ff;
+  --c1:#b58cff;--c2:#3fd0a0;--c4:#4fd1ff;--c5:#ffd447}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:radial-gradient(1100px 700px at 90% -10%,#1b2140 0,transparent 60%),radial-gradient(900px 700px at -10% 40%,#2a1630 0,transparent 55%),var(--bg);color:var(--ink);font:15px/1.6 Geist,system-ui,-apple-system,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased}
+a{color:#9cc4ff}
+.top{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:14px;padding:10px 22px;background:color-mix(in srgb,#0a0b10 78%,transparent);backdrop-filter:blur(14px);border-bottom:1px solid #ffffff0d}
+.top a.home{display:flex;align-items:center;gap:9px;color:var(--ink);text-decoration:none;font-weight:600}
+.top a.home b{background:linear-gradient(92deg,#8fc1ff,#b58cff 45%,#ff8fa3);-webkit-background-clip:text;background-clip:text;color:transparent;font-size:17px}
+.crumbs{color:var(--mut);font-size:13px}.crumbs a{color:var(--mut);text-decoration:none}.crumbs a:hover{color:var(--ink)}
+.wrap{max-width:980px;margin:0 auto;padding:34px 22px 80px}
+.kick{font-size:13px;text-transform:uppercase;letter-spacing:.12em;color:#9cc4ff;margin:0}
+h1{font-size:46px;letter-spacing:-.035em;line-height:1.05;margin:10px 0 14px}
+.lead{color:#c3c6cc;font-size:18px;max-width:62ch;margin:0 0 26px}
+.cta{display:inline-flex;align-items:center;gap:10px;height:46px;padding:0 20px;border-radius:12px;background:linear-gradient(92deg,#3f7dff,#7a5cff);color:#fff;text-decoration:none;font-weight:600;box-shadow:0 10px 30px #3f7dff33}
+.cta:hover{filter:brightness(1.1)}
+.cta2{margin-left:14px;color:var(--mut);font-size:14px}
+h2{font-size:13px;text-transform:uppercase;letter-spacing:.12em;color:var(--mut);margin:48px 0 14px;display:flex;align-items:center;gap:10px}
+h2::after{content:"";flex:1;height:1px;background:linear-gradient(90deg,var(--line),transparent)}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+.card{background:var(--pan);border:1px solid var(--line);border-radius:18px;padding:18px 20px;border-top:3px solid var(--h)}
+.card h3{margin:0 0 6px;font-size:17px;letter-spacing:-.01em}
+.card p{margin:0;color:var(--mut);font-size:14px}
+.card ul{margin:8px 0 0;padding-left:18px;color:#c3c6cc;font-size:14px}
+.ex{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.ex a{display:block;background:var(--pan2);border:1px solid var(--line);border-radius:14px;padding:14px;color:var(--ink);text-decoration:none;font-size:14px}
+.ex a:hover{border-color:#6aa8ff}
+.ex a small{display:block;color:var(--mut);font-size:12.5px;margin-top:3px}
+.how{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;counter-reset:s}
+.how div{padding:4px 0 0}.how b{display:block;font-size:15px;margin-bottom:4px}
+.how b::before{counter-increment:s;content:counter(s);display:inline-grid;place-items:center;width:24px;height:24px;border-radius:50%;background:var(--pan2);border:1px solid var(--line);font:500 12px "Geist Mono",monospace;margin-right:8px;color:#9cc4ff}
+.how p{margin:0;color:var(--mut);font-size:14px}
+.end{margin-top:50px;background:var(--pan);border:1px solid var(--line);border-radius:20px;padding:26px 24px}
+.end h3{margin:0 0 6px;font-size:22px;letter-spacing:-.02em}.end p{margin:0 0 18px;color:var(--mut)}
+footer{margin:50px 0 0;padding:22px 0 0;border-top:1px solid var(--line);color:var(--dim);font-size:12.5px}
+@media (max-width:760px){h1{font-size:34px}.grid,.how{grid-template-columns:1fr}.ex{grid-template-columns:1fr 1fr}.cta2{display:block;margin:12px 0 0}}
+</style>
+</head>
+<body>
+<header class="top">
+  <a class="home" href="./"><svg width="26" height="26" viewBox="0 0 30 30" aria-hidden="true"><defs><radialGradient id="lg" cx="35%" cy="30%" r="75%"><stop offset="0" stop-color="#9fd0ff"/><stop offset=".55" stop-color="#3f7dff"/><stop offset="1" stop-color="#1c2f8c"/></radialGradient></defs><circle cx="15" cy="15" r="14" fill="url(#lg)"/></svg><b>Stivale</b></a>
+  <nav class="crumbs" aria-label="Percorso"><a href="./">Mappa</a> / <b style="color:var(--ink)">Lavora con me</b></nav>
+</header>
+<main class="wrap">
+  <p class="kick">Lavora con me</p>
+  <h1>Ti serve una mappa o un cruscotto fatto con dati pubblici?</h1>
+  <p class="lead">Sono Samuele e ho costruito Stivale da solo: più di 20 fonti ufficiali (ISTAT, ministeri, ISPRA, GSE, INGV…) pulite, unite comune per comune e aggiornate in automatico. Posso fare lo stesso per te, su misura e per un progetto preciso.</p>
+  <a class="cta js-mail" href="#contatto" data-goatcounter-click="contatto-email-alto">Scrivimi<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><span class="cta2">Rispondo di persona, senza impegno.</span>
+
+  <h2>Cosa posso fare</h2>
+  <div class="grid">
+    <div class="card" style="--h:var(--c4)"><h3>Mappe interattive</h3><p>Per un articolo, un sito o una presentazione: una mappa navigabile da incorporare, con fonti e legenda chiare.</p></div>
+    <div class="card" style="--h:var(--c2)"><h3>Cruscotti per enti e associazioni</h3><p>Una pagina che si aggiorna da sola con gli indicatori che contano per un territorio.</p><ul><li>fondi e progetti PNRR</li><li>popolazione, servizi, rischi</li></ul></div>
+    <div class="card" style="--h:var(--c5)"><h3>Schede e report territoriali</h3><p>Il ritratto in numeri di un comune, una provincia o un'area, da leggere o stampare: chi ci vive, redditi, servizi, energia, rischi.</p></div>
+    <div class="card" style="--h:var(--c1)"><h3>Dati puliti e pronti</h3><p>Tabelle per comune che uniscono fonti diverse, con codici ISTAT allineati, pronte per Excel, analisi o un sito.</p></div>
+  </div>
+
+  <h2>Esempi già online</h2>
+  <div class="ex">
+    <a href="./">La mappa<small>Decine di livelli su 7.896 comuni</small></a>
+    <a href="comune.html?c=023091">Scheda del comune<small>Verona: dati, foto aeree, clima</small></a>
+    <a href="confronta.html">Confronta<small>Due comuni fianco a fianco</small></a>
+    <a href="classifica.html">Classifica<small>Tutti i comuni per indicatore</small></a>
+  </div>
+
+  <h2>Come funziona</h2>
+  <div class="how">
+    <div><b>Mi racconti</b><p>Cosa ti serve, per chi e per quando. Bastano due righe.</p></div>
+    <div><b>Ti propongo</b><p>Quali dati aperti usare, cosa vedrai alla fine, tempi e costo.</p></div>
+    <div><b>Consegno</b><p>Una pagina web pronta da pubblicare o i file, con le fonti citate.</p></div>
+  </div>
+
+  <div class="end" id="contatto">
+    <h3>Parliamone</h3>
+    <p>Scrivimi cosa hai in mente. Lavoro su progetti brevi e ben definiti.</p>
+    <a class="cta js-mail" href="#contatto" data-goatcounter-click="contatto-email-fondo">Scrivimi un'email</a><span class="cta2 js-addr"></span>
+  </div>
+
+  <footer>Stivale usa solo dati pubblici aperti, ognuno con la sua fonte e licenza. <a href="./">Torna alla mappa</a> · <a href="https://github.com/samusm96-oss/Stivale">codice e dati su GitHub</a></footer>
+</main>
+<script>
+// L'indirizzo si compone nel browser, così non compare intero nel codice della pagina.
+(function(){const u=['speranza','samuele','96'].join(''),d=['gmail','com'].join('.'),a=u+'@'+d;
+  const s=encodeURIComponent('Stivale: richiesta di lavoro');
+  document.querySelectorAll('.js-mail').forEach(e=>e.href='mailto:'+a+'?subject='+s);
+  document.querySelectorAll('.js-addr').forEach(e=>e.textContent=a);})();
+</script>
+<script data-goatcounter="https://stivale.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>

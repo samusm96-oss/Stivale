@@ -806,16 +806,16 @@ function initMap(topo,base){
     style:base||{version:8,sources:{},layers:[{id:'bg',type:'background',paint:{'background-color':'#0e1013'}}]}});
   map.addControl(new maplibregl.AttributionControl({compact:true}),'bottom-left');
   // se la mappa di base si blocca (sprite o stile irraggiungibili) dopo 12 s si riparte con lo sfondo semplice
-  if(base){setTimeout(()=>{if(map.isStyleLoaded()||map.getSource('comuni'))return;console.warn('Mappa di base non disponibile, uso lo sfondo semplice');
+  if(base){const wd=()=>{if(map.getSource('comuni')||map.getSource('openmaptiles'))return;if(document.visibilityState!=='visible')return setTimeout(wd,3000);console.warn('Mappa di base non disponibile, uso lo sfondo semplice');
     map.addLayer=maplibregl.Map.prototype.addLayer.bind(map);base=null;
-    map.setStyle({version:8,sources:{},layers:[{id:'bg',type:'background',paint:{'background-color':'#0e1013'}}]},{diff:false});},(window.WD||12000));}
+    map.setStyle({version:8,sources:{},layers:[{id:'bg',type:'background',paint:{'background-color':'#0e1013'}}]},{diff:false});map.once('style.load',()=>setTimeout(()=>window.__avvia&&window.__avvia(),0));};setTimeout(wd,(window.WD||12000));}
   // i nostri livelli vanno sotto i nomi dei luoghi della mappa di base, come in SpainOS
   if(base){const L=base.layers,lastLine=L.map(l=>l.type).lastIndexOf('line'),lbl=L.slice(lastLine+1).find(l=>l.type==='symbol')?.id;
     if(lbl){const add=map.addLayer.bind(map);map.addLayer=(l,before)=>add(l,before??(map.getLayer(lbl)?lbl:undefined));}}
   map.touchZoomRotate.disableRotation();
   window.stivaleMap=map;
   // i nostri dati partono appena lo stile è pronto, senza aspettare tutte le tessere della mappa di base
-  const pronta=fn=>{let fatto=false;const go=()=>{if(fatto)return;fatto=true;fn();};map.once('load',go);map.once('style.load',()=>setTimeout(go,0));if(map.isStyleLoaded())setTimeout(go,0);};
+  const pronta=fn=>{let fatto=false;const go=()=>{if(fatto)return;fatto=true;fn();};window.__avvia=go;map.once('load',go);map.once('style.load',()=>setTimeout(go,0));if(map.isStyleLoaded())setTimeout(go,0);};
   pronta(()=>{
     map.addSource('comuni',{type:'geojson',data:comuni,promoteId:'c'});
     map.addSource('prov',{type:'geojson',data:prov});

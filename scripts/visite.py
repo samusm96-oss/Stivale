@@ -10,7 +10,7 @@ Senza token il programma lo dice ed esce senza errore, così il workflow non fal
 """
 import csv, datetime as dt, json, os, sys, urllib.parse, urllib.request
 
-SITO = os.environ.get("GOATCOUNTER_SITE", "stivale")
+SITO = os.environ.get("GOATCOUNTER_SITE", "stivaleit")
 TOKEN = os.environ.get("GOATCOUNTER_TOKEN", "").strip()
 BASE = f"https://{SITO}.goatcounter.com/api/v0"
 CSV, JSON = "docs/visite.csv", "docs/visite.json"

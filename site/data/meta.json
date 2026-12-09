@@ -1,14 +1,14 @@
 {
  "carburanti": {
-  "estrazione": "2026-12-07",
-  "impianti": 20784
+  "estrazione": "2026-12-08",
+  "impianti": 20789
  },
  "terremoti": {
-  "da": "2026-11-08T16:33:06Z",
-  "a": "2026-12-08T16:33:06Z",
-  "eventi": 210
+  "da": "2026-11-09T07:53:16Z",
+  "a": "2026-12-09T07:53:16Z",
+  "eventi": 213
  },
- "generato": "2026-12-08T16:33:09Z",
+ "generato": "2026-12-09T07:53:17Z",
  "rinnovabili": {
   "aggiornato": "2026-10-21",
   "comuni": 7896
@@ -25,8 +25,8 @@
   "residenti": 58942828
  },
  "incendi": {
-  "a": "2026-12-08T16:33:08Z",
-  "rilevamenti": 408
+  "a": "2026-12-09T07:53:17Z",
+  "rilevamenti": 407
  },
  "osm": {
   "stazioni": 2437,

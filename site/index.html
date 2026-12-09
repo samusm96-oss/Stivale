@@ -786,6 +786,11 @@ const baseP=Promise.race([fetch(BASE_URL).then(r=>r.ok?r.json():null),new Promis
   if(!st||!Array.isArray(st.layers))return null;
   // nomi in italiano dove OpenStreetMap li ha (Francia, Svizzera, Lubiana…), altrimenti in caratteri latini
   for(const l of st.layers)if(l.type==='symbol'&&l.layout&&l.layout['text-field']&&!/oneway|shield/.test(l.id))l.layout['text-field']=['coalesce',['get','name:it'],['get','name:latin'],['get','name']];
+  // niente frazioni e quartieri: da vicino i nomi sono quelli dei comuni di Stivale, che si possono aprire
+  st.layers=st.layers.filter(l=>!/^place_(other|suburb|village)$/.test(l.id));
+  for(const l of st.layers){
+    if(/^place_(town|city|city_large)$/.test(l.id))l.maxzoom=7;
+    if(/^place_|^water_name/.test(l.id)){l.paint={...l.paint,'text-color':/state|country/.test(l.id)?'#aab3c2':/^water/.test(l.id)?'#6f8aa8':'#e4e8ef','text-halo-color':'rgba(6,8,12,.9)','text-halo-width':1.4,'text-halo-blur':.3};}}
   return st;}).catch(()=>null);
 function initMap(topo,base){
   comuni=topojson.feature(topo,topo.objects.comuni);
@@ -876,6 +881,19 @@ function initMap(topo,base){
       'circle-color':['case',['<',['get','h'],24],'#ff4d6d',['<',['get','h'],168],'#c77dff','#8e8e93'],
       'circle-radius':['interpolate',['exponential',1.6],['get','m'],2,3,3,6,4.5,14],
       'circle-opacity':.85,'circle-stroke-color':'#0b0c0e','circle-stroke-width':1}});
+    if(base){
+      // nomi dei comuni da zoom 7: un punto ben dentro ogni comune, i più popolosi hanno la precedenza
+      const lp=g=>{const P=g.type==='Polygon'?[g.coordinates]:g.coordinates;let best=null,bw=-1;
+        for(const p of P){const r=p[0];let y0=90,y1=-90;for(const c of r){y0=Math.min(y0,c[1]);y1=Math.max(y1,c[1]);}
+          for(const f of [.5,.4,.6,.3,.7]){const y=y0+(y1-y0)*f,xs=[];for(let i=0,j=r.length-1;i<r.length;j=i++){const [xa,ya]=r[i],[xb,yb]=r[j];if((ya>y)!==(yb>y))xs.push(xa+(y-ya)/(yb-ya)*(xb-xa));}
+            xs.sort((a,b)=>a-b);for(let k=0;k+1<xs.length;k+=2){const w=xs[k+1]-xs[k];if(w>bw){bw=w;best=[(xs[k]+xs[k+1])/2,y];}}}}
+        return best;};
+      map.addSource('comuni-nomi',{type:'geojson',data:{type:'FeatureCollection',features:comuni.features.map(f=>({type:'Feature',geometry:{type:'Point',coordinates:lp(f.geometry)},properties:{n:f.properties.n,pop:+f.properties.pop||0}})).filter(f=>f.geometry.coordinates)}});
+      maplibregl.Map.prototype.addLayer.call(map,{id:'comuni-nomi',type:'symbol',source:'comuni-nomi',minzoom:7,layout:{'text-field':['get','n'],'text-font':['Noto Sans Regular'],
+        'text-size':['interpolate',['linear'],['zoom'],7,['case',['>',['get','pop'],100000],12.5,['>',['get','pop'],20000],11,10],11,['case',['>',['get','pop'],100000],15,13]],
+        'symbol-sort-key':['-',0,['get','pop']],'text-max-width':8,'text-padding':3},
+        paint:{'text-color':'#f1f3f7','text-halo-color':'rgba(6,8,12,.88)','text-halo-width':1.5,'text-halo-blur':.3}});
+    }
     if(!base)for(const [n,lo,la] of CITIES){const e=document.createElement('div');e.className='city';e.textContent=n;new maplibregl.Marker({element:e,anchor:'left',offset:[4,0]}).setLngLat([lo,la]).addTo(map);}
     paintFuel(); apply(); interact();
     if(intro){try{sessionStorage.setItem('stivale-intro','1');}catch(e){}

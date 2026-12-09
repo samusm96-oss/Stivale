@@ -62,6 +62,7 @@ section{padding:34px 0 8px;scroll-margin-top:110px}
 .grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
 .grid.g2{grid-template-columns:repeat(2,minmax(0,1fr))}
 .card.wide{grid-column:span 2}
+.rkl{color:inherit;text-decoration:none;border-bottom:1px dotted currentColor}.rkl:hover{color:var(--ink)}
 .card{background:linear-gradient(var(--pan),var(--pan)) padding-box,linear-gradient(160deg,color-mix(in srgb,var(--h) 45%,#2a2f3e),#20232d 45%,#262033) border-box;border:1px solid transparent;border-radius:18px;padding:15px 16px;
   opacity:0;transform:translateY(12px);transition:opacity .6s ease,transform .6s cubic-bezier(.2,.8,.2,1)}
 .card.in{opacity:1;transform:none}
@@ -289,7 +290,7 @@ async function main(){
   const tile=(l,v,d)=>`<div class="tile"><div class="l">${l}</div><div class="v mono">${v}</div><div class="d">${d}</div></div>`;
   $('#main').innerHTML=`<div class="hero" id="hero"><div class="ph" id="ph"></div><div id="sil"></div>
     <div class="wrap"><span class="kick">Comune · ${esc(p.p)} · ${esc(p.r.split('/')[0])}</span><h1>${esc(p.n)}</h1><div class="sub" id="wsub">Codice ISTAT ${code}</div>
-    <div class="tiles">${tile('Residenti',nf(+po?.pop),sPop?`${sPop.rank}° comune per abitanti`:'')}${tile('Reddito medio',nf(+re?.reddito)+'<small>€</small>',sRed?`${sRed.rank}° su ${nf(sRed.n)}`:'')}${tile('Età media',nf(+po?.eta,1),`Italia ${nf(itEta,1)}`)}${tile('Superficie',nf(area,1)+'<small>km²</small>',`${nf((+po?.pop||0)/area,0)} ab./km²`)}</div>
+    <div class="tiles">${tile('Residenti',nf(+po?.pop),sPop?`<a class="rkl" href="classifica.html?i=pop">${sPop.rank}° comune per abitanti</a>`:'')}${tile('Reddito medio',nf(+re?.reddito)+'<small>€</small>',sRed?`<a class="rkl" href="classifica.html?i=red">${sRed.rank}° su ${nf(sRed.n)}</a>`:'')}${tile('Età media',nf(+po?.eta,1),`Italia ${nf(itEta,1)}`)}${tile('Superficie',nf(area,1)+'<small>km²</small>',`${nf((+po?.pop||0)/area,0)} ab./km²`)}</div>
     <div class="acts"><a class="btn pri" href="./#c=${code}">Vedi sulla mappa</a><a class="btn" href="confronta.html?a=${code}">Confronta</a><button class="btn" id="share" type="button">Condividi</button><button class="btn" id="img" type="button">Scarica immagine</button><span id="wlinks"></span></div></div>
     <div class="credit" id="credit"></div></div>
     <div class="wrap"><nav class="toc" aria-label="Sezioni">${nav.map(([id,t],i)=>`<a href="#${id}" style="--h:var(--c${i+1})">${t}</a>`).join('')}</nav><p class="intro" id="intro"></p>${sezioni.join('')}

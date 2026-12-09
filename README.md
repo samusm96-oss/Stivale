@@ -38,6 +38,9 @@ Mappa interattiva dell'Italia ispirata a SpainOS: un'unica mappa con livelli di 
 ```
 site/                 sito statico (apri index.html con un server locale)
   index.html          app: MapLibre GL + TopoJSON, nessun backend
+  comune.html         scheda di un comune (?c=codice ISTAT): dati, foto, foto aeree, clima
+  confronta.html      due comuni fianco a fianco (?a=…&b=…)
+  classifica.html     tutti i comuni ordinati per un indicatore (?i=…&r=…&p=…&min=…)
   data/               dati già elaborati (CSV + TopoJSON)
 scripts/build_data.py   pipeline completa (confini, reddito, centrali, colonnine), da lanciare a mano
 scripts/update_live.py  aggiorna carburanti (MIMIT) e terremoti (INGV) dalle fonti ufficiali

@@ -80,6 +80,9 @@ button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid var(-
     <a data-view="sanita"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 20s-7-4.3-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.7-7 10-7 10z"/><path d="M12 9.5v5M9.5 12h5"/></svg>Sanità<i></i></a>
     <a data-view="aria"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 9h11a3 3 0 1 0-3-3M4 13h15a3 3 0 1 1-3 3M4 17h7"/></svg>Ambiente<i></i></a>
     <a data-view="rischi"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M2 12h4l2-6 4 12 3-9 2 3h5"/></svg>Rischi<i></i></a>
+    <h4>Strumenti</h4>
+    <a href="classifica.html" style="--h:#ffd447"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M8 21h8M12 17v4M7 4h10v5a5 5 0 0 1-10 0z"/><path d="M7 6H4v1a3 3 0 0 0 3 3M17 6h3v1a3 3 0 0 1-3 3"/></svg>Classifica dei comuni</a>
+    <a href="confronta.html" style="--h:#ff8a5b"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M7 4v16M17 4v16M3 8h8M13 16h8"/><path d="m9 6 2 2-2 2M15 14l-2 2 2 2"/></svg>Confronta due comuni</a>
   </nav>
   <div class="foot"><span>Solo dati aperti</span><button type="button" data-open="fonti">Fonti e licenze</button></div>
 </aside>
@@ -305,7 +308,7 @@ button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid var(-
       <div class="src-i"><h3>Elezioni politiche 2022</h3><p>Scrutini della Camera dei deputati del 25 settembre 2022 a livello di comune, dall'<a href="https://elezionistorico.interno.gov.it/eligendo/opendata.php" target="_blank" rel="noopener">open data di Eligendo, Ministero dell'Interno</a>. Percentuali sui voti dati direttamente alle liste: i voti al solo candidato uninominale, che la legge ripartisce poi tra le liste collegate, non sono inclusi, per questo i totali nazionali differiscono di qualche decimale da quelli ufficiali; in Valle d'Aosta si vota solo nel collegio uninominale, quindi lì c'è solo l'eletto del collegio. L'eletto di ogni collegio uninominale è il candidato con più voti sommando i comuni (147 collegi, compresa la Valle d'Aosta); non sono contati i subentri e le elezioni suppletive successive. I comuni nati da fusioni dopo il 2022 restano senza dato.</p><p class="meta">Licenza IODL 2.0 · dati definitivi, non cambiano</p></div>
       <div class="src-i"><h3>Europee 2024 e Senato</h3><p>Voti di lista delle elezioni europee del 9 giugno 2024 per comune, dallo stesso <a href="https://elezionistorico.interno.gov.it/eligendo/opendata.php" target="_blank" rel="noopener">open data di Eligendo</a> (esclusi i voti degli elettori fuori sede). Senatori in carica e loro gruppo parlamentare attuale dall'<a href="https://dati.senato.it/" target="_blank" rel="noopener">endpoint SPARQL del Senato</a>, letto ogni settimana; la regione è quella di elezione, i senatori a vita non ne hanno una.</p><p class="meta">IODL 2.0 · Senato: CC BY 3.0</p></div>
       <div class="src-i"><h3>Treni in tempo reale</h3><p>Posizioni e ritardi dei treni Trenitalia dai feed GTFS-Realtime di <a href="https://busone.app" target="_blank" rel="noopener">BusOne</a>, che abbina i rilevamenti di ViaggiaTreno all'orario ufficiale NeTEx del NAP. Non sono dati ufficiali: Trenitalia e RFI non pubblicano ancora un flusso aperto in tempo reale. Le posizioni sono stimate lungo il percorso in base all'avanzamento e al ritardo, non vengono da GPS. Il tuo browser legge i feed direttamente, ogni 30 secondi, solo mentre il livello è acceso e la pagina è visibile.</p><p class="meta">Licenza BusOne gratuita per uso non commerciale · attribuzione "BusOne (https://busone.app) e fonte originale"</p></div>
-      <div class="src-i"><h3>Clima e confronto tra comuni</h3><p>Il clima nella scheda del comune viene dalla rianalisi <b>ERA5</b> di Copernicus, letta dal browser tramite <a href="https://open-meteo.com/" target="_blank" rel="noopener">Open-Meteo</a> (CC BY 4.0): medie 1991-2020 e temperatura di ogni anno dal 1960. La pagina <a href="confronta.html">Confronta</a> mette due comuni fianco a fianco con gli stessi dati della mappa.</p></div>
+      <div class="src-i"><h3>Clima, confronto e classifica</h3><p>Il clima nella scheda del comune viene dalla rianalisi <b>ERA5</b> di Copernicus, letta dal browser tramite <a href="https://open-meteo.com/" target="_blank" rel="noopener">Open-Meteo</a> (CC BY 4.0): medie 1991-2020 e temperatura di ogni anno dal 1960. La pagina <a href="confronta.html">Confronta</a> mette due comuni fianco a fianco con gli stessi dati della mappa. La <a href="classifica.html">Classifica</a> ordina tutti i comuni per uno qualsiasi di 35 indicatori, con filtri per regione, provincia e numero di abitanti.</p></div>
       <div class="src-i"><h3>Scheda del comune</h3><p>La pagina di ogni comune riunisce i dati di tutti i livelli. Foto, descrizione, altitudine, sito e sindaco arrivano in diretta da <a href="https://www.wikidata.org/" target="_blank" rel="noopener">Wikidata</a> (cercando il codice ISTAT), <a href="https://commons.wikimedia.org/" target="_blank" rel="noopener">Wikimedia Commons</a> e Wikipedia: ogni foto riporta autore e licenza. Il sindaco è quello indicato su Wikidata e può non essere aggiornato. Le foto aeree del confronto "Dall'alto" sono le ortofoto 1988-2012 del <a href="https://gn.mase.gov.it/" target="_blank" rel="noopener">Geoportale nazionale</a> (Ministero dell'Ambiente) e, per oggi, Esri World Imagery.</p><p class="meta">Wikidata CC0 · Wikipedia CC BY-SA 4.0 · foto con la licenza del loro autore</p></div>
       <div class="src-i"><h3>Scuole</h3><p>Sedi scolastiche statali e paritarie (anagrafe delle scuole, anno scolastico più recente), alunni e classi per anno di corso, alunni con cittadinanza non italiana delle scuole statali, dal <a href="https://dati.istruzione.it/opendata/" target="_blank" rel="noopener">portale open data del Ministero dell'Istruzione e del Merito</a>. Le scuole sono collegate al comune con il codice catastale. I dati sugli alunni arrivano con circa un anno di ritardo rispetto all'anagrafe.</p><p class="meta">IODL 2.0 · controllato ogni settimana</p></div>
       <div class="src-i"><h3>Sanità territoriale</h3><p>Dal portale <a href="https://www.dati.salute.gov.it/" target="_blank" rel="noopener">open data del Ministero della Salute</a>: medici di medicina generale, pediatri e punti di guardia medica per ASL (dataset "Strutture e attività ASL"), assegnati a ogni comune con la tabella di corrispondenza ASL-comuni; posti letto delle strutture di ricovero pubbliche e private accreditate, sommati per provincia e divisi per i residenti. Le "scelte" sono gli assistiti iscritti: il massimale ordinario è 1.500 per medico. Le ASL riorganizzate dopo l'anno dei dati restano senza valore. I grandi ospedali servono anche le province vicine, quindi i posti letto per provincia vanno letti insieme a quelli delle province intorno.</p><p class="meta">IODL 2.0 · controllato ogni settimana, il Ministero aggiorna una volta l'anno</p></div>
@@ -769,6 +772,7 @@ function paintFuel(){
 }
 
 /* ---------- mappa ---------- */
+const MAXB=[[-2,32],[27,50.5]];
 const FR={italia:[[6.4,36.4],[18.6,47.2]],nord:[[6.6,43.7],[13.9,47.1]],centro:[[9.6,40.8],[15.2,44.3]],sud:[[13.3,37.8],[18.6,42.1]],isole:[[8,36.4],[15.8,41.4]]};
 const CITIES=[['Roma',12.496,41.903],['Milano',9.19,45.464],['Napoli',14.268,40.852],['Torino',7.686,45.07],['Palermo',13.361,38.116],['Genova',8.934,44.407],['Bologna',11.343,44.494],['Firenze',11.256,43.77],['Bari',16.872,41.117],['Venezia',12.316,45.44],['Verona',10.992,45.438],['Cagliari',9.11,39.223],['Catania',15.087,37.503],['Trieste',13.776,45.65],['Ancona',13.519,43.616],['Perugia',12.389,43.112],["L'Aquila",13.399,42.35],['Potenza',15.805,40.64],['Catanzaro',16.594,38.91],['Trento',11.121,46.067],['Bolzano',11.354,46.498],['Aosta',7.32,45.737],['Campobasso',14.668,41.56],['Reggio Calabria',15.65,38.11]];
 
@@ -778,9 +782,14 @@ function initMap(topo){
   for(const f of comuni.features){const P=f.properties,l=D.lav.get(P.c),g=D.idg.get(P.c);if(l){P.la_dis=l.dis;P.la_giov=l.giov;P.la_occ=l.occ;P.la_dv=l.dis!=null&&l.dis0!=null?+(l.dis-l.dis0).toFixed(1):null;P.la_a=l.area;}if(g)for(const k in IG)P['ig_'+k]=g[k];const el=D.ele.get(P.c);if(el){P.el_p1=el.p1;P.el_aff=el.aff;P.el_cs=D.coll[el.coll]?.s;for(const k of ['FDI','PD','M5S','LEGA','FI','AZIV','AVS'])P['el_'+k]=el[k];}const eu=D.eu.get(P.c);if(eu){P.eu_p1=eu.p1;P.eu_aff=eu.aff;for(const k of ELX.eu.k)P['eu_'+k]=eu[k];}const sc=D.scu.get(P.c);if(sc)for(const k in SC)P['sc_'+k]=sc[k];const sa=D.san.get(P.c);if(sa){for(const k in SA)P['sa_'+k]=sa[k];P.sa_asl=sa.asl;}}
   const prov=topojson.mesh(topo,topo.objects.prov,(a,b)=>a!==b), reg=topojson.mesh(topo,topo.objects.reg,(a,b)=>a!==b), coast=topojson.mesh(topo,topo.objects.reg,(a,b)=>a===b);
   const pts=(arr,f)=>({type:'FeatureCollection',features:arr.map((d,i)=>({type:'Feature',id:i,geometry:{type:'Point',coordinates:[d.lon,d.lat]},properties:f(d,i)}))});
-  map=new maplibregl.Map({container:'map',attributionControl:false,center:[12.4,41.9],zoom:5,minZoom:3,maxZoom:15,maxBounds:[[-2,32],[27,50.5]],dragRotate:false,pitchWithRotate:false,
+  // Apertura come SpainOS: alla prima visita della sessione la mappa parte da lontano, inclinata e ruotata,
+  // poi vola sull'Italia raddrizzandosi. Niente volo con "riduci movimento" o se il link apre già un comune.
+  const intro=!matchMedia('(prefers-reduced-motion: reduce)').matches&&!/c=\d{6}/.test(location.hash)&&(()=>{try{return !sessionStorage.getItem('stivale-intro');}catch(e){return false;}})();
+  map=new maplibregl.Map({container:'map',attributionControl:false,maxZoom:15,dragRotate:false,pitchWithRotate:false,
+    ...(intro?{center:[9.2,38.2],zoom:2.6,minZoom:2,pitch:50,bearing:-24}:{center:[12.4,41.9],zoom:5,minZoom:3,maxBounds:MAXB}),
     style:{version:8,sources:{},layers:[{id:'bg',type:'background',paint:{'background-color':'#0e1013'}}]}});
   map.touchZoomRotate.disableRotation();
+  window.stivaleMap=map;
   map.on('load',()=>{
     map.addSource('comuni',{type:'geojson',data:comuni,promoteId:'c'});
     map.addSource('prov',{type:'geojson',data:prov});
@@ -847,16 +856,34 @@ function initMap(topo){
       'circle-radius':['interpolate',['exponential',1.6],['get','m'],2,3,3,6,4.5,14],
       'circle-opacity':.85,'circle-stroke-color':'#0b0c0e','circle-stroke-width':1}});
     for(const [n,lo,la] of CITIES){const e=document.createElement('div');e.className='city';e.textContent=n;new maplibregl.Marker({element:e,anchor:'left',offset:[4,0]}).setLngLat([lo,la]).addTo(map);}
-    paintFuel(); apply(); fit('italia',false); interact();
-    const L=$('#load'); L.style.opacity=0; setTimeout(()=>L.remove(),450);
+    paintFuel(); apply(); interact();
+    if(intro){try{sessionStorage.setItem('stivale-intro','1');}catch(e){}
+      const cam=map.cameraForBounds(FR.italia,{padding:padding()});
+      // durante il volo solo i confini, chiari sul nero; i dati entrano in dissolvenza all'atterraggio
+      const OP={fill:['fill-opacity'],line:['line-opacity'],circle:['circle-opacity','circle-stroke-opacity'],symbol:['icon-opacity','text-opacity'],heatmap:['heatmap-opacity'],raster:['raster-opacity']};
+      const LINEE={'prov-line':'#e6ebf5','reg-line':'#ffffff','coast-line':'#f2f5fa'},spenti=[],colori=[];
+      for(const l of map.getStyle().layers){
+        if(LINEE[l.id]){colori.push([l.id,map.getPaintProperty(l.id,'line-color')]);map.setPaintProperty(l.id,'line-color-transition',{duration:0,delay:0});map.setPaintProperty(l.id,'line-color',LINEE[l.id]);continue;}
+        for(const pr of OP[l.type]||[]){spenti.push([l.id,pr,map.getPaintProperty(l.id,pr)??1]);map.setPaintProperty(l.id,pr+'-transition',{duration:0,delay:0});map.setPaintProperty(l.id,pr,0);}}
+      document.querySelectorAll('.maplibregl-marker.city').forEach(e=>e.style.opacity=0);
+      map.once('moveend',()=>{map.setMaxBounds(MAXB);map.setMinZoom(3);
+        colori.forEach(([id,c])=>{map.setPaintProperty(id,'line-color-transition',{duration:900,delay:0});map.setPaintProperty(id,'line-color',c);});
+        const ids=[...new Set(spenti.map(x=>x[0]))];
+        spenti.forEach(([id,pr,v])=>{if(!map.getLayer(id))return;map.setPaintProperty(id,pr+'-transition',{duration:700,delay:Math.min(ids.indexOf(id),12)*70});map.setPaintProperty(id,pr,v);});
+        document.querySelectorAll('.maplibregl-marker.city').forEach(e=>{e.style.transition='opacity .8s .4s';e.style.opacity='';});});
+      // il volo parte quando i comuni sono disegnati (o dopo 4 s comunque), insieme alla scomparsa del caricamento
+      let via=false;const go=()=>{if(via)return;via=true;const L=$('#load');L.style.opacity=0;setTimeout(()=>L.remove(),450);
+        setTimeout(()=>cam?map.flyTo({...cam,pitch:0,bearing:0,duration:2800,curve:1.25,essential:true}):fit('italia',false),250);};
+      map.once('idle',go);setTimeout(go,4000);
+    } else {fit('italia',false);const L=$('#load'); L.style.opacity=0; setTimeout(()=>L.remove(),450);}
     {const m=location.hash.match(/c=(\d{6})/);if(m&&byCode.has(m[1]))setTimeout(()=>showComune(m[1],true),300);}
   });
   const cityZ=()=>document.body.classList.toggle('zcity',map.getZoom()>=5.2);
   map.on('zoom',cityZ); cityZ();
 }
+function padding(){const w=innerWidth;return w<=700?{top:210,bottom:76,left:12,right:12}:{top:40,bottom:40,left:w>1100?350:330,right:w>1100?330:40};}
 function fit(k,anim=true){
-  const w=innerWidth, pad=w<=700?{top:210,bottom:76,left:12,right:12}:{top:40,bottom:40,left:w>1100?350:330,right:w>1100?330:40};
-  map.fitBounds(FR[k],{padding:pad,duration:anim?900:0});
+  map.fitBounds(FR[k],{padding:padding(),duration:anim?900:0});
 }
 
 /* ---------- interazione ---------- */

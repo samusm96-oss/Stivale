@@ -1,4 +1,10 @@
 t,lat,lon,depth,mag,mt,luogo
+2026-12-11T14:30Z,42.426,12.587,7.7,2.0,ML,3 km NE Calvi dell'Umbria (TR)
+2026-12-11T13:46Z,43.395,14.270,4.3,3.1,ML,Adriatico Centrale [Mare]
+2026-12-11T12:02Z,38.772,14.131,9.9,2.8,ML,Tirreno Meridionale [Mare]
+2026-12-11T05:18Z,38.594,13.998,6.4,2.3,ML,Tirreno Meridionale [Mare]
+2026-12-11T04:48Z,41.948,14.015,12.3,2.1,ML,3 km E Rocca Pia (AQ)
+2026-12-11T04:45Z,38.595,13.983,10.8,2.1,ML,Tirreno Meridionale [Mare]
 2026-12-10T02:41Z,42.749,13.257,11.0,2.0,ML,4 km SW Arquata del Tronto (AP)
 2026-12-09T19:40Z,38.524,12.085,28.8,3.2,ML,Tirreno Meridionale [Mare]
 2026-12-09T07:39Z,38.750,14.233,19.1,2.1,ML,Tirreno Meridionale [Mare]
@@ -184,23 +190,3 @@ t,lat,lon,depth,mag,mt,luogo
 2026-11-11T22:54Z,38.792,14.153,10.0,2.0,ML,Tirreno Meridionale [Mare]
 2026-11-11T18:25Z,38.787,14.139,10.0,2.0,ML,Tirreno Meridionale [Mare]
 2026-11-11T16:31Z,38.779,14.112,10.0,2.2,ML,Tirreno Meridionale [Mare]
-2026-11-11T14:49Z,37.831,14.226,6.2,2.2,ML,4 km NE Gangi (PA)
-2026-11-11T13:56Z,38.732,14.102,8.9,2.2,ML,Tirreno Meridionale [Mare]
-2026-11-11T13:35Z,38.809,14.156,10.0,2.9,ML,Tirreno Meridionale [Mare]
-2026-11-11T13:09Z,38.762,14.099,6.0,2.8,ML,Tirreno Meridionale [Mare]
-2026-11-11T12:29Z,44.134,6.992,6.3,3.1,ML,Confine Italia-Francia (FRANCIA)
-2026-11-11T11:40Z,38.745,14.102,7.4,2.2,ML,Tirreno Meridionale [Mare]
-2026-11-11T11:35Z,38.450,14.301,10.0,2.0,ML,Isole Eolie (Messina)
-2026-11-11T11:17Z,38.657,14.094,17.3,2.5,ML,Tirreno Meridionale [Mare]
-2026-11-11T11:13Z,38.754,14.148,9.7,2.9,ML,Tirreno Meridionale [Mare]
-2026-11-11T11:01Z,38.717,14.100,32.5,3.3,ML,Tirreno Meridionale [Mare]
-2026-11-11T09:25Z,38.747,14.205,10.0,2.1,ML,Tirreno Meridionale [Mare]
-2026-11-11T09:17Z,46.001,7.039,9.4,2.0,ML,"V3 Monte Bianco (ITALIA, FRANCIA, SVIZZERA)"
-2026-11-11T07:12Z,38.747,14.183,34.1,2.3,ML,Tirreno Meridionale [Mare]
-2026-11-11T06:07Z,38.751,14.076,10.0,2.2,ML,Tirreno Meridionale [Mare]
-2026-11-11T06:06Z,38.804,14.076,10.0,2.1,ML,Tirreno Meridionale [Mare]
-2026-11-11T05:51Z,38.759,14.089,10.0,2.2,ML,Tirreno Meridionale [Mare]
-2026-11-11T05:41Z,38.785,14.125,10.0,2.6,ML,Tirreno Meridionale [Mare]
-2026-11-11T05:31Z,38.798,14.117,10.0,2.2,ML,Tirreno Meridionale [Mare]
-2026-11-11T05:12Z,38.756,14.093,8.2,4.4,Mw,Tirreno Meridionale [Mare]
-2026-11-11T02:51Z,44.040,12.381,56.2,2.1,ML,2 km E Borghi (FC)

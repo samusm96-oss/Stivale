@@ -1,543 +1,527 @@
 staz,lat,lon,comune,prov,tipo,area,pm10,pm25,no2,o3,t
-IT0063A,42.939167,10.534167,Piombino,Livorno,industrial,suburban,,,29.1,,2026-12-10T12:00Z
-IT0187A,44.8425,11.61306,Ferrara,Ferrara,traffic,urban,,,35.0,,2026-12-10T11:00Z
-IT0267A,45.329444,9.414722,Tavazzano con Villavesco,Lodi,background,suburban,60.6,,14.6,,2026-12-10T12:00Z
-IT0459A,43.59889,13.34194,Chiaravalle,Ancona,background,suburban,29.8,18.8,23.1,,2026-12-10T12:00Z
-IT0460A,43.52694,13.245,Jesi,Ancona,traffic,urban,,11.4,45.0,,2026-12-10T12:00Z
-IT0461A,43.63333,13.3875,Falconara Marittima,Ancona,industrial,suburban,,19.2,12.8,,2026-12-10T12:00Z
-IT0469A,45.0758,7.6782,Torino,Torino,traffic,urban,,,71.0,,2026-12-10T12:00Z
-IT0470A,45.10407,7.69534,Torino,Torino,traffic,urban,,,83.0,,2026-12-10T12:00Z
-IT0477A,45.495556,9.191389,Milano,Milano,traffic,urban,70.8,50.6,65.7,,2026-12-10T12:00Z
-IT0480A,45.533889,9.236389,Sesto San Giovanni,Milano,traffic,urban,,46.6,53.9,,2026-12-10T06:00Z
-IT0499A,46.61947,10.85906,Laces/Latsch,Bolzano/Bozen,background,urban,6.3,4.9,,,2026-12-10T12:00Z
-IT0502A,46.48231,11.34183,Bolzano/Bozen,Bolzano/Bozen,traffic,urban,,,61.5,,2026-12-10T12:00Z
-IT0505A,46.58967,11.43317,Renon/Ritten,Bolzano/Bozen,background,rural-nearcity,,,0.9,81.7,2026-12-10T12:00Z
-IT0507A,46.71492,11.65408,Bressanone/Brixen,Bolzano/Bozen,background,urban,40.4,,51.1,,2026-12-10T12:00Z
-IT0508A,46.79735,11.94403,Brunico/Bruneck,Bolzano/Bozen,background,urban,29.4,,23.8,26.8,2026-12-10T12:00Z
-IT0544A,44.82389,9.83028,Lugagnano Val d'Arda,Piacenza,background,suburban,,,30.0,20.0,2026-12-10T11:00Z
-IT0591A,45.89244,11.03941,Rovereto,Trento,background,urban,30.8,28.7,39.6,,2026-12-10T12:00Z
-IT0592A,45.5225,9.04472,Rho,Milano,background,urban,,,72.1,,2026-12-10T12:00Z
-IT0594A,45.54083,10.22361,Brescia,Brescia,traffic,urban,66.2,45.5,44.8,,2026-12-10T11:00Z
-IT0611A,37.182374,15.128831,Melilli,Siracusa,background,urban,,,6.7,51.2,2026-12-10T10:00Z
-IT0614A,37.156119,15.190867,Priolo Gargallo,Siracusa,background,urban,,,5.7,,2026-12-10T12:00Z
-IT0618A,37.2184,15.2205,Augusta,Siracusa,background,urban,,,3.2,,2026-12-10T11:00Z
-IT0620A,37.098447,15.262506,Siracusa,Siracusa,background,suburban,,,6.6,73.9,2026-12-10T11:00Z
-IT0643A,44.9066,8.612,Alessandria,Alessandria,traffic,urban,,,27.0,,2026-12-10T11:00Z
-IT0689A,45.06833,8.86889,Mezzana Bigli,Pavia,industrial,rural,,,,5.5,2026-12-10T12:00Z
-IT0692A,45.10167,8.90556,Sannazzaro de' Burgondi,Pavia,industrial,urban,61.3,57.8,29.6,,2026-12-10T11:00Z
-IT0694A,45.55139,9.22806,Cinisello Balsamo,Milano,traffic,urban,,,78.6,,2026-12-10T11:00Z
-IT0703A,46.05184,11.45389,Borgo Valsugana,Trento,background,suburban,37.7,27.0,29.6,15.6,2026-12-10T12:00Z
-IT0705A,45.462778,9.195833,Milano,Milano,traffic,urban,54.1,,51.0,4.8,2026-12-10T08:00Z
-IT0706A,45.482778,9.3275,Pioltello,Milano,background,urban,66.7,,44.2,9.8,2026-12-10T12:00Z
-IT0707A,45.690278,9.643889,Bergamo,Bergamo,background,urban,47.0,37.0,41.2,23.0,2026-12-10T12:00Z
-IT0709A,45.144444,10.803333,Mantova,Mantova,background,urban,54.9,,41.8,,2026-12-10T12:00Z
-IT0721A,44.63605,10.90473,Modena,Modena,traffic,urban,,,56.0,,2026-12-10T11:00Z
-IT0732A,45.83611,8.80417,Varese,Varese,background,urban,,,60.3,8.3,2026-12-10T11:00Z
-IT0737A,45.71361,10.04111,Tavernola Bergamasca,Bergamo,industrial,suburban,,,25.0,,2026-12-10T11:00Z
-IT0740A,45.655,10.20083,Sarezzo,Brescia,background,urban,49.5,,32.5,7.1,2026-12-10T12:00Z
-IT0741A,45.248889,10.299444,Gambara,Brescia,background,rural,,,29.5,2.2,2026-12-10T11:00Z
-IT0742A,45.63944,10.38583,Odolo,Brescia,background,suburban,40.5,,44.3,2.8,2026-12-10T12:00Z
-IT0743A,45.463333,10.480833,Lonato del Garda,Brescia,background,urban,,,42.5,16.3,2026-12-10T10:00Z
-IT0753A,45.89147,10.84449,Riva del Garda,Trento,background,suburban,27.6,,,24.3,2026-12-10T12:00Z
-IT0755A,44.215,12.056389,Forlì,Forlì-Cesena,traffic,urban,,,39.0,,2026-12-10T11:00Z
-IT0761A,45.44917,9.1825,Milano,Milano,traffic,urban,,,60.8,,2026-12-10T11:00Z
-IT0771A,45.80444,9.08361,Como,Como,traffic,urban,51.0,,68.6,4.1,2026-12-10T12:00Z
-IT0776A,45.849444,9.395833,Lecco,Lecco,traffic,urban,25.6,,47.7,,2026-12-10T12:00Z
-IT0777A,45.6979596,9.40619194,Merate,Lecco,traffic,urban,37.8,23.5,61.1,,2026-12-10T09:00Z
-IT0778A,45.518333,9.591389,Treviglio,Bergamo,traffic,urban,63.4,55.9,33.9,,2026-12-10T07:00Z
-IT0792A,38.160495,15.275031,Santa Lucia del Mela,Messina,background,rural-nearcity,,,5.5,,2026-12-10T12:00Z
-IT0794A,38.183005,15.301496,Pace del Mela,Messina,background,suburban,11.8,,14.1,,2026-12-10T09:00Z
-IT0804A,44.79361,10.33167,Parma,Parma,background,urban,,,34.0,13.0,2026-12-10T11:00Z
-IT0813A,37.070349,14.253618,Gela,Caltanissetta,traffic,urban,,,27.9,,2026-12-10T12:00Z
-IT0815A,37.062217,14.284218,Gela,Caltanissetta,background,suburban,,,20.8,,2026-12-10T12:00Z
-IT0817A,37.145943,14.395552,Niscemi,Caltanissetta,background,urban,,,10.3,,2026-12-10T12:00Z
-IT0825A,41.947448,12.469563,Roma,Roma,traffic,urban,,,47.0,,2026-12-10T11:00Z
-IT0832A,43.4625,11.87667,Arezzo,Arezzo,traffic,urban,,,44.2,,2026-12-10T12:00Z
-IT0837A,45.63306,9.55639,Filago,Bergamo,background,urban,51.9,,21.5,,2026-12-10T07:00Z
-IT0839A,45.36722,9.705,Crema,Cremona,background,suburban,66.4,,31.3,2.5,2026-12-10T08:00Z
-IT0840A,45.284722,9.864167,Soresina,Cremona,traffic,suburban,73.1,68.6,39.3,,2026-12-10T12:00Z
-IT0842A,45.279167,10.007222,Corte de' Cortesi con Cignone,Cremona,industrial,rural,66.5,,19.0,5.0,2026-12-10T11:00Z
-IT0846A,45.504722,10.313056,Rezzato,Brescia,industrial,suburban,83.9,,31.1,,2026-12-10T12:00Z
-IT0860A,43.78583,11.23139,Firenze,Firenze,traffic,urban,,,48.0,,2026-12-10T11:00Z
-IT0862A,43.78667,11.2875,Firenze,Firenze,background,urban,,,48.6,,2026-12-10T12:00Z
-IT0863A,42.42212,12.109196,Viterbo,Viterbo,traffic,urban,,,17.0,,2026-12-10T12:00Z
-IT0865A,41.595363,12.653293,Aprilia,Latina,background,urban,,,12.0,,2026-12-10T12:00Z
-IT0867A,42.404687,12.857794,Rieti,Rieti,background,urban,,,24.0,,2026-12-10T12:00Z
-IT0869A,41.464027,12.913043,Latina,Latina,background,urban,,,25.0,20.0,2026-12-10T12:00Z
-IT0871A,41.687898,13.265568,Ferentino,Frosinone,traffic,urban,,,26.0,,2026-12-10T10:00Z
-IT0872A,41.571594,13.338713,Ceccano,Frosinone,traffic,urban,,,34.0,,2026-12-10T11:00Z
-IT0883A,43.789167,11.323889,Firenze,Firenze,background,rural,,,11.9,25.6,2026-12-10T12:00Z
-IT0884A,42.157856,11.908954,Allumiere,Roma,background,rural,,,7.0,63.0,2026-12-10T13:00Z
-IT0885A,42.091593,11.802485,Civitavecchia,Roma,background,urban,,,10.0,45.0,2026-12-10T13:00Z
-IT0887A,41.995626,12.726623,Guidonia Montecelio,Roma,traffic,suburban,,,24.0,,2026-12-10T11:00Z
-IT0888A,41.730447,13.004056,Colleferro,Roma,industrial,suburban,,,53.0,2.0,2026-12-10T11:00Z
-IT0889A,41.725005,13.009668,Colleferro,Roma,background,suburban,,,36.0,,2026-12-10T11:00Z
-IT0892A,44.48333,11.355,Bologna,Bologna,background,urban,,,49.0,2.0,2026-12-10T11:00Z
-IT0895A,44.42861,12.18667,Ravenna,Ravenna,traffic,urban,,,45.0,,2026-12-10T11:00Z
-IT0898A,40.85419,14.25133,Napoli,Napoli,traffic,urban,61.5,32.6,44.3,,2026-12-10T11:00Z
-IT0903A,44.516111,10.733889,Castellarano,Reggio nell'Emilia,background,suburban,,,33.0,26.0,2026-12-10T11:00Z
-IT0906A,46.167222,9.870556,Sondrio,Sondrio,traffic,urban,,,52.3,,2026-12-10T12:00Z
-IT0934A,41.13146,14.78938,Benevento,Benevento,traffic,urban,43.8,34.3,23.0,,2026-12-10T11:00Z
-IT0936A,40.91417,14.78556,Avellino,Avellino,background,suburban,,,14.8,22.4,2026-12-10T11:00Z
-IT0940A,44.690833,10.664722,Reggio nell'Emilia,Reggio nell'Emilia,background,urban,,,56.0,4.0,2026-12-10T11:00Z
-IT0945A,43.87472,11.10528,Prato,Prato,traffic,urban,,,53.9,,2026-12-10T12:00Z
-IT0950A,43.46111,11.88889,Arezzo,Arezzo,background,urban,,,40.8,8.5,2026-12-10T12:00Z
-IT0952A,41.889451,12.266327,Roma,Roma,background,rural,,,26.0,56.0,2026-12-10T11:00Z
-IT0953A,41.932892,12.506947,Roma,Roma,background,urban,,,36.0,14.0,2026-12-10T11:00Z
-IT0956A,41.857716,12.568652,Roma,Roma,background,urban,,,32.0,25.0,2026-12-10T12:00Z
-IT0957A,41.929474,12.65848,Roma,Roma,background,suburban,,,14.0,32.0,2026-12-10T12:00Z
-IT0966A,46.066111,13.240556,Udine,Udine,background,urban,,,34.2,24.1,2026-12-10T12:00Z
-IT0977A,45.72917,6.97778,La Thuile,Valle d'Aosta/Vallée d'Aoste,background,rural-remote,,,0.2,72.0,2026-12-10T12:00Z
-IT0983A,45.73583,7.32417,Aosta,Valle d'Aosta/Vallée d'Aoste,background,urban,7.0,1.7,9.4,,2026-12-10T13:00Z
-IT0988A,45.5966,7.76643,Donnas,Valle d'Aosta/Vallée d'Aoste,background,rural,47.2,41.7,14.0,28.6,2026-12-10T13:00Z
-IT0989A,42.572591,12.962063,Leonessa,Rieti,background,rural,,,4.0,33.0,2026-12-10T13:00Z
-IT0991A,41.727296,13.338286,Alatri,Frosinone,background,urban,,,20.0,,2026-12-10T13:00Z
-IT0992A,41.669172,13.674326,Fontechiari,Frosinone,background,rural,,,4.0,67.0,2026-12-10T13:00Z
-IT0997A,45.695687,9.661667,Bergamo,Bergamo,traffic,urban,45.9,,69.5,,2026-12-10T12:00Z
-IT1001A,43.84389,10.51222,Lucca,Lucca,traffic,urban,,,29.3,,2026-12-10T12:00Z
-IT1010A,45.4675,8.8925,Magenta,Milano,traffic,urban,65.6,,42.6,,2026-12-10T13:00Z
-IT1011A,42.56,12.65083,Terni,Terni,traffic,urban,,,36.7,,2026-12-10T13:00Z
-IT1016A,45.469722,9.198056,Milano,Milano,traffic,urban,62.9,,60.4,,2026-12-10T12:00Z
-IT1029A,44.35556,11.72028,Imola,Bologna,traffic,urban,,,24.0,,2026-12-10T12:00Z
-IT1034A,45.66083,9.15694,Meda,Monza e della Brianza,traffic,urban,62.7,,64.4,,2026-12-10T12:00Z
-IT1037A,46.06293,11.1262,Trento,Trento,background,urban,37.1,27.5,47.8,12.0,2026-12-10T13:00Z
-IT1041A,40.69536,14.77751,Salerno,Salerno,background,suburban,,,16.7,22.6,2026-12-10T12:00Z
-IT1043A,44.0625,12.553333,Rimini,Rimini,background,urban,,,45.0,17.0,2026-12-10T12:00Z
-IT1044A,44.05222,12.57556,Rimini,Rimini,traffic,urban,,,59.0,,2026-12-10T12:00Z
-IT1048A,44.219167,12.048889,Forlì,Forlì-Cesena,background,urban,,,33.0,25.0,2026-12-10T12:00Z
-IT1071A,43.713056,10.771667,Santa Croce sull'Arno,Pisa,background,suburban,,,35.7,6.2,2026-12-10T13:00Z
-IT1076A,38.120539,13.302198,Palermo,Palermo,background,suburban,,,6.5,70.5,2026-12-10T10:00Z
-IT1078A,38.111034,13.350252,Palermo,Palermo,traffic,urban,,,38.3,,2026-12-10T13:00Z
-IT1079A,38.124382,13.354215,Palermo,Palermo,traffic,urban,,,62.8,,2026-12-10T13:00Z
-IT1082A,38.1517,13.331559,Palermo,Palermo,traffic,urban,,,45.6,,2026-12-10T12:00Z
-IT1090A,45.623056,13.7875,Trieste,Trieste,industrial,suburban,34.8,,,56.5,2026-12-10T13:00Z
-IT1097A,45.89865,12.53631,Brugnera,Pordenone,background,urban,,,,43.1,2026-12-10T13:00Z
-IT1104A,45.185556,9.146944,Pavia,Pavia,traffic,urban,68.4,,29.8,,2026-12-10T13:00Z
-IT1105A,44.78833,10.33667,Parma,Parma,traffic,urban,,,45.0,,2026-12-10T12:00Z
-IT1110A,43.738889,10.401667,Pisa,Pisa,background,urban,,,32.1,19.2,2026-12-10T12:00Z
-IT1112A,45.957778,12.618611,Porcia,Pordenone,background,urban,,,13.2,,2026-12-10T13:00Z
-IT1114A,45.1391,7.0501,Susa,Torino,background,suburban,,,6.0,74.0,2026-12-10T13:00Z
-IT1120A,45.0069,7.5496,Orbassano,Torino,background,suburban,,,55.0,6.0,2026-12-10T13:00Z
-IT1121A,45.1758,7.5602,Druento,Torino,background,rural,,,17.0,33.0,2026-12-10T13:00Z
-IT1125A,44.9513,7.6362,Vinovo,Torino,background,suburban,69.0,64.5,31.0,19.0,2026-12-10T13:00Z
-IT1128A,45.1546,7.658,Borgaro Torinese,Torino,background,suburban,,,55.0,8.0,2026-12-10T13:00Z
-IT1130A,45.1432,7.7782,Settimo Torinese,Torino,traffic,urban,,,66.0,,2026-12-10T13:00Z
-IT1149A,43.247778,10.881667,Pomarance,Pisa,background,suburban,,,2.6,69.6,2026-12-10T13:00Z
-IT1152A,44.79943,10.88365,Carpi,Modena,background,suburban,,,39.0,8.0,2026-12-10T12:00Z
-IT1153A,45.132778,10.016667,Cremona,Cremona,traffic,urban,68.1,60.1,42.5,,2026-12-10T13:00Z
-IT1159A,44.49972,11.32833,Bologna,Bologna,traffic,urban,,,67.0,,2026-12-10T12:00Z
-IT1163A,44.47222,11.41639,San Lazzaro di Savena,Bologna,traffic,urban,,,39.0,,2026-12-10T12:00Z
-IT1166A,46.401944,13.011111,Tolmezzo,Udine,background,urban,,,,39.3,2026-12-10T11:00Z
-IT1168A,45.973333,13.393333,San Giovanni al Natisone,Udine,background,suburban,39.5,,0.8,30.2,2026-12-10T13:00Z
-IT1170A,46.035,13.225278,Udine,Udine,background,suburban,,,,50.6,2026-12-10T13:00Z
-IT1174A,45.282778,8.989444,Motta Visconti,Milano,background,rural,,,30.2,8.0,2026-12-10T12:00Z
-IT1176A,41.886019,12.541618,Roma,Roma,background,urban,,,48.0,31.0,2026-12-10T13:00Z
-IT1179A,44.839722,11.961111,Jolanda di Savoia,Ferrara,background,rural,,,26.0,17.0,2026-12-10T12:00Z
-IT1180A,43.10306,12.36611,Perugia,Perugia,background,urban,,,42.6,8.2,2026-12-10T13:00Z
-IT1183A,41.48846,13.830728,Cassino,Frosinone,traffic,urban,,,44.0,,2026-12-10T13:00Z
-IT1184A,41.531405,12.9466,Latina,Latina,background,suburban,,,24.0,,2026-12-10T13:00Z
-IT1186A,43.883889,10.245,Viareggio,Lucca,background,urban,,,33.9,,2026-12-10T12:00Z
-IT1187A,43.840833,10.573889,Capannori,Lucca,background,urban,102.8,51.2,31.1,,2026-12-10T12:00Z
-IT1190A,46.13167,9.56639,Morbegno,Sondrio,background,urban,33.7,,31.7,21.9,2026-12-10T13:00Z
-IT1191A,46.08253,10.95804,Vallelaghi,Trento,background,rural,2.8,,1.6,86.1,2026-12-10T13:00Z
-IT1193A,40.9841,15.639965,Melfi,Potenza,industrial,suburban,,,1.3,91.2,2026-12-10T13:00Z
-IT1200A,41.624311,13.330917,Frosinone,Frosinone,traffic,urban,,,32.0,,2026-12-10T13:00Z
-IT1203A,45.54667,8.84861,Arconate,Milano,background,suburban,,,50.7,2.0,2026-12-10T12:00Z
-IT1204A,44.42,12.225556,Ravenna,Ravenna,background,urban,,,44.0,15.0,2026-12-10T12:00Z
-IT1208A,42.45194,14.1975,Pescara,Pescara,traffic,urban,,,37.3,1.4,2026-12-10T06:00Z
-IT1243A,40.71028,8.55139,Sassari,Sassari,traffic,suburban,,,78.6,,2026-12-10T09:00Z
-IT1246A,45.569,8.1876,Cossato,Biella,background,urban,,,17.0,47.0,2026-12-10T13:00Z
-IT1247A,45.5588,8.0564,Biella,Biella,background,urban,22.1,12.9,34.0,43.0,2026-12-10T13:00Z
-IT1251A,45.53861,10.23194,Brescia,Brescia,traffic,urban,,,54.1,,2026-12-10T10:00Z
-IT1259A,46.220833,13.066667,Osoppo,Udine,industrial,suburban,,,12.6,,2026-12-10T13:00Z
-IT1264A,42.46639,14.21306,Pescara,Pescara,background,urban,,,44.6,,2026-12-10T06:00Z
-IT1277A,40.575,9.69444,Siniscola,Nuoro,background,urban,,,15.4,,2026-12-10T09:00Z
-IT1286A,45.305278,9.485556,Lodi,Lodi,traffic,urban,73.0,44.6,37.5,,2026-12-10T13:00Z
-IT1287A,45.158611,9.698333,Codogno,Lodi,traffic,urban,68.1,,30.1,,2026-12-10T12:00Z
-IT1288A,45.30861,9.58611,Abbadia Cerreto,Lodi,background,rural,,,21.1,3.4,2026-12-10T13:00Z
-IT1290A,45.39528,9.28278,San Giuliano Milanese,Milano,traffic,urban,,,33.2,,2026-12-10T12:00Z
-IT1294A,45.52583,8.73667,Turbigo,Milano,background,urban,52.7,41.5,59.6,,2026-12-10T12:00Z
-IT1309A,40.928333,9.501667,Olbia,Gallura Nord-Est Sardegna,traffic,urban,,,50.8,,2026-12-10T09:00Z
-IT1334A,46.49547,11.33997,Bolzano/Bozen,Bolzano/Bozen,traffic,urban,44.5,,68.7,,2026-12-10T12:00Z
-IT1346A,37.091295,15.285297,Siracusa,Siracusa,traffic,urban,,,6.4,,2026-12-10T12:00Z
-IT1348A,37.067768,15.285331,Siracusa,Siracusa,traffic,urban,,,27.6,,2026-12-10T11:00Z
-IT1361A,43.83972,13.01861,Fano,Pesaro e Urbino,traffic,urban,,28.3,42.7,,2026-12-10T12:00Z
-IT1365A,42.58194,12.62361,Terni,Terni,background,urban,,,26.2,15.2,2026-12-10T13:00Z
-IT1375A,39.443611,9.015278,Nuraminis,Cagliari,background,rural,,,28.2,,2026-12-10T09:00Z
-IT1388A,45.41083,10.69194,Ponti sul Mincio,Mantova,background,suburban,80.8,64.0,56.7,13.8,2026-12-10T12:00Z
-IT1409A,43.71389,10.41056,Pisa,Pisa,traffic,urban,,,37.2,,2026-12-10T12:00Z
-IT1423A,42.45639,14.23472,Pescara,Pescara,background,urban,,,36.3,8.4,2026-12-10T07:00Z
-IT1440A,37.093973,15.208712,Siracusa,Siracusa,background,suburban,,,3.4,,2026-12-10T12:00Z
-IT1449A,38.174624,15.271443,San Filippo del Mela,Messina,background,suburban,14.2,,5.2,73.0,2026-12-10T13:00Z
-IT1451A,44.662222,11.639444,Molinella,Bologna,background,rural,,,20.0,3.0,2026-12-10T12:00Z
-IT1459A,45.5828871,8.83449244,Busto Arsizio,Varese,background,suburban,50.0,,22.3,10.7,2026-12-10T13:00Z
-IT1463A,45.6205826,9.6115435,Osio Sotto,Bergamo,background,suburban,58.9,,34.0,21.1,2026-12-10T13:00Z
-IT1464A,45.4975,9.556389,Casirate d'Adda,Bergamo,background,rural,74.2,57.9,36.8,4.9,2026-12-10T12:00Z
-IT1475A,45.6242076,13.78026035,Trieste,Trieste,industrial,suburban,,,18.9,,2026-12-10T12:00Z
-IT1486A,41.08444,14.34472,Caserta,Caserta,traffic,urban,24.5,17.3,9.3,27.6,2026-12-10T11:00Z
-IT1488A,41.04592,14.37809,Maddaloni,Caserta,traffic,suburban,49.3,29.2,25.3,27.7,2026-12-10T12:00Z
-IT1491A,40.85361,14.27167,Napoli,Napoli,traffic,urban,51.5,,29.4,,2026-12-10T11:00Z
-IT1493A,40.86427,14.34108,Napoli,Napoli,traffic,suburban,65.6,45.9,36.2,,2026-12-10T11:00Z
-IT1495A,40.87234,14.27547,Napoli,Napoli,traffic,urban,,,37.7,,2026-12-10T11:00Z
-IT1496A,40.84936,14.23111,Napoli,Napoli,traffic,urban,29.9,,32.0,,2026-12-10T11:00Z
-IT1497A,40.86369,14.25451,Napoli,Napoli,background,urban,22.3,16.9,27.6,17.7,2026-12-10T11:00Z
-IT1504A,40.68389,14.76972,Salerno,Salerno,traffic,urban,,,23.0,,2026-12-10T11:00Z
-IT1509A,45.4097,8.7861,Cerano,Novara,background,suburban,,,31.0,,2026-12-10T12:00Z
-IT1510A,45.9303,8.5655,Verbania,Verbano-Cusio-Ossola,background,urban,,,23.0,,2026-12-10T12:00Z
-IT1519A,44.4122,8.1695,Saliceto,Cuneo,background,rural,,,19.0,14.0,2026-12-10T12:00Z
-IT1523A,44.9089,8.2055,Asti,Asti,background,urban,,,33.0,4.0,2026-12-10T11:00Z
-IT1524A,44.7037,8.0333,Alba,Cuneo,background,urban,,,31.0,5.0,2026-12-10T12:00Z
-IT1529A,44.3818,7.5382,Cuneo,Cuneo,background,urban,,,27.0,53.0,2026-12-10T12:00Z
-IT1532A,45.7132,8.2835,Borgosesia,Vercelli,background,urban,,,52.0,10.0,2026-12-10T12:00Z
-IT1533A,45.3284,8.4151,Vercelli,Vercelli,traffic,urban,,35.1,37.0,,2026-12-10T12:00Z
-IT1551A,43.75694,11.19278,Scandicci,Firenze,background,urban,,,29.5,,2026-12-10T12:00Z
-IT1552A,38.121681,13.329306,Palermo,Palermo,traffic,urban,,,70.1,,2026-12-10T10:00Z
-IT1553A,43.91611,11.00694,Montale,Pistoia,background,rural,,,59.1,8.5,2026-12-10T11:00Z
-IT1557A,43.52,10.321667,Livorno,Livorno,background,urban,,,31.9,,2026-12-10T12:00Z
-IT1560A,43.55472,10.32972,Livorno,Livorno,traffic,urban,,,44.8,,2026-12-10T12:00Z
-IT1566A,37.075831,15.278581,Siracusa,Siracusa,traffic,urban,,,7.2,,2026-12-10T11:00Z
-IT1571A,43.94083,10.90528,Pistoia,Pistoia,background,urban,,,45.8,,2026-12-10T11:00Z
-IT1576A,39.203333,8.386111,Portoscuso,Sulcis Iglesiente,background,suburban,,,2.4,,2026-12-10T08:00Z
-IT1578A,43.89333,12.91889,Pesaro,Pesaro e Urbino,background,suburban,,23.4,37.3,19.2,2026-12-10T12:00Z
-IT1586A,40.62541,15.811729,Potenza,Potenza,industrial,suburban,,,,83.5,2026-12-10T12:00Z
-IT1588A,45.816944,8.820278,Varese,Varese,traffic,urban,,,49.9,,2026-12-10T12:00Z
-IT1592A,42.7625,11.11,Grosseto,Grosseto,traffic,urban,,,45.9,,2026-12-10T12:00Z
-IT1593A,42.77861,11.11917,Grosseto,Grosseto,background,urban,,,32.2,,2026-12-10T12:00Z
-IT1598A,41.62833,15.90944,Manfredonia,Foggia,traffic,suburban,,,44.2,,2026-12-10T12:00Z
-IT1601A,41.66528,15.945,Monte Sant'Angelo,Foggia,background,rural,,,25.6,47.2,2026-12-10T12:00Z
-IT1603A,41.200278,16.605,Molfetta,Bari,traffic,urban,,,43.3,,2026-12-10T11:00Z
-IT1606A,41.113611,16.888056,Bari,Bari,traffic,urban,31.5,17.7,19.9,,2026-12-10T12:00Z
-IT1607A,40.52611,17.17361,Statte,Taranto,traffic,suburban,,,41.3,,2026-12-10T10:00Z
-IT1608A,40.5625,17.20333,Statte,Taranto,industrial,suburban,25.9,,7.5,,2026-12-10T12:00Z
-IT1609A,40.52111,17.2536,Taranto,Taranto,industrial,suburban,,10.7,26.6,,2026-12-10T09:00Z
-IT1610A,40.42333,17.22528,Taranto,Taranto,background,urban,,,5.5,59.1,2026-12-10T12:00Z
-IT1611A,40.48861,17.22583,Taranto,Taranto,industrial,suburban,,,50.7,,2026-12-10T10:00Z
-IT1613A,40.4605556,17.26333,Taranto,Taranto,traffic,urban,33.6,16.1,22.6,,2026-12-10T07:00Z
-IT1614A,40.41194,17.28389,Taranto,Taranto,background,urban,25.5,,9.8,11.4,2026-12-10T12:00Z
-IT1617A,40.42333,17.84639,San Pancrazio Salentino,Brindisi,background,suburban,,,8.8,,2026-12-10T12:00Z
-IT1618A,40.6341667,17.94777,Brindisi,Brindisi,traffic,urban,,19.9,34.0,,2026-12-10T12:00Z
-IT1621A,41.123333,16.873333,Bari,Bari,traffic,urban,28.9,,46.6,,2026-12-10T11:00Z
-IT1624A,41.100556,16.859722,Bari,Bari,background,urban,,,31.0,20.1,2026-12-10T11:00Z
-IT1644A,43.86889,10.45361,Lucca,Lucca,background,rural,,,19.6,22.6,2026-12-10T11:00Z
-IT1646A,45.0819919,9.71389,San Rocco al Porto,Lodi,background,suburban,65.1,,25.4,,2026-12-10T11:00Z
-IT1648A,45.72722,9.12583,Cantù,Como,background,suburban,32.6,,57.2,14.3,2026-12-10T12:00Z
-IT1650A,45.626944,9.024167,Saronno,Varese,background,urban,48.4,38.4,61.3,11.5,2026-12-10T12:00Z
-IT1654A,43.87278,11.09194,Prato,Prato,background,urban,,,52.0,,2026-12-10T11:00Z
-IT1657A,40.48556,18.00556,San Pietro Vernotico,Brindisi,industrial,suburban,,,28.7,,2026-12-10T10:00Z
-IT1658A,40.48806,18.05361,Torchiarolo,Brindisi,industrial,suburban,,49.9,42.3,,2026-12-10T10:00Z
-IT1660A,40.49444,17.23306,Taranto,Taranto,industrial,suburban,,,28.7,,2026-12-10T12:00Z
-IT1663A,40.56556,17.80833,Mesagne,Brindisi,background,suburban,50.0,,13.4,,2026-12-10T12:00Z
-IT1664A,40.41852,17.96447,Guagnano,Lecce,background,suburban,,,16.3,,2026-12-10T10:00Z
-IT1665A,40.45889,18.11611,Lecce,Lecce,background,rural,,,12.4,53.8,2026-12-10T12:00Z
-IT1666A,40.40444,18.02972,Campi Salentina,Lecce,background,suburban,,,58.7,,2026-12-10T11:00Z
-IT1670A,44.139167,12.239167,Cesena,Forlì-Cesena,background,urban,,,39.0,,2026-12-10T11:00Z
-IT1672A,44.299722,10.430278,Villa Minozzo,Reggio nell'Emilia,background,rural,,,1.7,86.0,2026-12-10T11:00Z
-IT1674A,40.643893,15.872893,Potenza,Potenza,industrial,suburban,,,2.9,87.4,2026-12-10T12:00Z
-IT1676A,45.4403,8.6197,Novara,Novara,traffic,urban,,,45.0,,2026-12-10T12:00Z
-IT1679A,40.53778,17.42389,Grottaglie,Taranto,background,suburban,,,15.5,45.0,2026-12-10T12:00Z
-IT1680A,40.70083,17.33194,Martina Franca,Taranto,traffic,urban,,,36.7,,2026-12-10T11:00Z
-IT1681A,43.66028,11.90167,Chitignano,Arezzo,background,rural,,,3.8,50.4,2026-12-10T12:00Z
-IT1687A,40.34627,18.09507,Arnesano,Lecce,background,suburban,45.9,,,4.4,2026-12-10T10:00Z
-IT1692A,45.47833,9.23583,Milano,Milano,background,urban,,40.6,58.0,3.1,2026-12-10T12:00Z
-IT1696A,46.43483,11.34014,Laives/Leifers,Bolzano/Bozen,background,suburban,,27.2,,10.0,2026-12-10T12:00Z
-IT1701A,40.63806,17.93833,Brindisi,Brindisi,traffic,suburban,,,36.3,,2026-12-10T12:00Z
-IT1702A,40.65083,17.94361,Brindisi,Brindisi,background,suburban,26.0,,26.2,29.7,2026-12-10T11:00Z
-IT1704A,40.62028,17.97806,Brindisi,Brindisi,industrial,suburban,30.3,,27.0,,2026-12-10T12:00Z
-IT1718A,37.515808,15.097211,Catania,Catania,traffic,urban,,,53.1,,2026-12-10T11:00Z
-IT1728A,42.55222,12.65167,Terni,Terni,background,urban,,,23.9,,2026-12-10T12:00Z
-IT1734A,45.84083,9.34889,Valmadrera,Lecco,background,suburban,32.0,,43.3,3.3,2026-12-10T09:00Z
-IT1735A,45.000278,9.009444,Voghera,Pavia,background,urban,60.0,,42.7,9.7,2026-12-10T12:00Z
-IT1737A,45.515278,10.219444,Brescia,Brescia,background,urban,73.7,62.2,46.2,10.3,2026-12-10T12:00Z
-IT1739A,45.142222,10.045833,Cremona,Cremona,background,urban,70.9,62.8,24.2,5.1,2026-12-10T12:00Z
-IT1740A,41.067055,15.722746,Melfi,Potenza,industrial,rural,,,15.3,70.8,2026-12-10T12:00Z
-IT1741A,40.485846,16.496209,Ferrandina,Matera,industrial,rural,,,11.3,66.5,2026-12-10T12:00Z
-IT1742A,40.314068,15.90458,Viggiano,Potenza,industrial,rural,,,0.7,87.1,2026-12-10T12:00Z
-IT1744A,40.686653,16.547146,Matera,Matera,industrial,suburban,,,15.9,83.0,2026-12-10T12:00Z
-IT1746A,45.114444,8.875,Ferrera Erbognone,Pavia,industrial,rural,,,29.2,16.1,2026-12-10T12:00Z
-IT1753A,41.557778,14.663333,Campobasso,Campobasso,traffic,urban,,,55.9,,2026-12-10T13:00Z
-IT1766A,39.71376,16.19397,Firmo,Cosenza,industrial,rural-nearcity,,,8.5,55.3,2026-12-10T11:00Z
-IT1771A,44.65061,10.90633,Modena,Modena,background,urban,,,52.0,6.0,2026-12-10T11:00Z
-IT1773A,43.46806,12.95222,Genga,Ancona,background,rural-regional,13.0,10.5,5.2,69.4,2026-12-10T12:00Z
-IT1788A,45.4512,7.878,Ivrea,Torino,background,suburban,,,31.0,4.0,2026-12-10T12:00Z
-IT1792A,45.528056,9.503333,Cassano d'Adda,Milano,traffic,urban,77.4,,45.5,,2026-12-10T12:00Z
-IT1794A,38.205556,15.310064,Pace del Mela,Messina,background,urban,,,7.2,,2026-12-10T12:00Z
-IT1795A,43.285,13.42861,Macerata,Macerata,background,suburban,,,10.3,38.1,2026-12-10T11:00Z
-IT1796A,43.33556,13.67472,Civitanova Marche,Macerata,background,rural,19.1,,8.6,73.0,2026-12-10T12:00Z
-IT1798A,41.554167,14.674722,Campobasso,Campobasso,background,urban,,,43.9,48.2,2026-12-10T12:00Z
-IT1799A,41.566944,14.672778,Campobasso,Campobasso,background,urban,,,32.8,61.9,2026-12-10T13:00Z
-IT1800A,42.00111,14.99361,Termoli,Campobasso,traffic,urban,32.8,23.1,27.7,,2026-12-10T13:00Z
-IT1801A,41.998056,14.993333,Termoli,Campobasso,traffic,urban,,,43.0,52.8,2026-12-10T13:00Z
-IT1802A,41.59722,14.23361,Isernia,Isernia,traffic,urban,,,60.5,,2026-12-10T12:00Z
-IT1804A,41.48417,14.04722,Venafro,Isernia,traffic,urban,75.4,66.8,17.3,,2026-12-10T13:00Z
-IT1806A,41.418889,14.525556,Guardiaregia,Campobasso,background,rural,,,2.0,84.6,2026-12-10T13:00Z
-IT1812A,45.913056,9.496944,Moggio,Lecco,background,rural,5.2,3.5,0.5,78.9,2026-12-10T12:00Z
-IT1817A,40.95667,17.29028,Monopoli,Bari,traffic,suburban,,,9.5,,2026-12-10T12:00Z
-IT1818A,40.82778,16.56028,Altamura,Bari,traffic,suburban,17.3,,6.9,37.2,2026-12-10T10:00Z
-IT1819A,44.078333,10.097222,Carrara,Massa-Carrara,background,urban,,,23.9,,2026-12-10T12:00Z
-IT1822A,41.23167,16.29167,Andria,Barletta-Andria-Trani,traffic,urban,,,22.8,,2026-12-10T11:00Z
-IT1823A,40.95333,16.91972,Casamassima,Bari,background,suburban,,,15.3,66.2,2026-12-10T12:00Z
-IT1826A,45.86375,9.39995,Lecco,Lecco,background,urban,22.3,18.0,52.7,10.9,2026-12-10T12:00Z
-IT1827A,43.61167,13.50861,Ancona,Ancona,background,urban,21.4,15.9,49.0,0.8,2026-12-10T12:00Z
-IT1829A,38.198256,15.552935,Messina,Messina,traffic,urban,,,20.0,,2026-12-10T12:00Z
-IT1830A,44.9203,8.6232,Alessandria,Alessandria,background,urban,72.1,69.8,24.0,6.0,2026-12-10T11:00Z
-IT1834A,41.910268,12.548854,Roma,Roma,traffic,urban,,,30.0,,2026-12-10T12:00Z
-IT1835A,41.947654,12.533667,Roma,Roma,background,urban,,,31.0,22.0,2026-12-10T12:00Z
-IT1836A,41.906356,12.447588,Roma,Roma,background,urban,,,38.0,22.0,2026-12-10T12:00Z
-IT1837A,41.863993,12.46957,Roma,Roma,traffic,urban,,,38.0,,2026-12-10T12:00Z
-IT1841A,41.797881,12.607028,Ciampino,Roma,traffic,urban,,,48.0,,2026-12-10T12:00Z
-IT1842A,42.90056,13.33667,Montemonaco,Ascoli Piceno,background,rural-regional,13.3,1.6,4.7,71.6,2026-12-10T12:00Z
-IT1843A,42.84861,13.61944,Ascoli Piceno,Ascoli Piceno,background,urban,,,17.3,66.2,2026-12-10T12:00Z
-IT1847A,45.0348,6.8359,Oulx,Torino,traffic,suburban,,,32.0,,2026-12-10T12:00Z
-IT1856A,42.36417,13.38306,L'Aquila,L'Aquila,background,urban,,,12.3,29.4,2026-12-10T06:00Z
-IT1857A,42.65722,13.70944,Teramo,Teramo,traffic,urban,,,41.3,,2026-12-10T06:00Z
-IT1859A,46.10434,11.11023,Trento,Trento,traffic,urban,63.6,,64.5,,2026-12-10T12:00Z
-IT1860A,42.73972,12.73722,Spoleto,Perugia,background,urban,,,30.4,,2026-12-10T12:00Z
-IT1863A,41.759444,14.208889,Vastogirardi,Isernia,background,rural,,,0.5,77.6,2026-12-10T13:00Z
-IT1865A,44.99694,11.07083,Schivenoglia,Mantova,background,rural,105.5,92.5,27.6,10.8,2026-12-10T12:00Z
-IT1868A,45.160556,10.795556,Mantova,Mantova,background,urban,67.2,58.8,39.2,5.6,2026-12-10T12:00Z
-IT1869A,45.16444,10.78194,Mantova,Mantova,traffic,urban,73.7,,31.9,,2026-12-10T10:00Z
-IT1873A,45.61667,8.75,Ferno,Varese,background,urban,42.3,,69.8,6.7,2026-12-10T11:00Z
-IT1874A,45.28111,8.75472,Parona,Pavia,background,urban,62.7,46.5,22.6,,2026-12-10T11:00Z
-IT1876A,45.683333,9.466667,Calusco d'Adda,Bergamo,background,suburban,44.8,25.6,35.7,20.9,2026-12-10T12:00Z
-IT1877A,45.0419,7.6259,Torino,Torino,background,urban,54.4,44.6,49.0,8.0,2026-12-10T12:00Z
-IT1878A,45.3189,8.4024,Vercelli,Vercelli,background,suburban,,,25.0,13.0,2026-12-10T12:00Z
-IT1888A,38.050162,13.11859,Partinico,Palermo,background,urban,,,34.3,37.8,2026-12-10T12:00Z
-IT1889A,37.977911,13.687987,Termini Imerese,Palermo,background,urban,,,6.7,47.9,2026-12-10T12:00Z
-IT1890A,37.564125,14.281463,Enna,Enna,background,urban,,,3.9,75.0,2026-12-10T11:00Z
-IT1894A,42.99222,13.78472,Ripatransone,Ascoli Piceno,background,rural-regional,,7.7,,,2026-12-10T12:00Z
-IT1897A,41.046003,15.787626,Lavello,Potenza,industrial,urban,,,11.1,72.4,2026-12-10T12:00Z
-IT1899A,37.515714,15.010788,Misterbianco,Catania,background,urban,,,34.7,33.2,2026-12-10T09:00Z
-IT1900A,42.95167,12.70778,Foligno,Perugia,traffic,urban,,,44.3,,2026-12-10T12:00Z
-IT1902A,43.06694,12.46806,Torgiano,Perugia,background,rural,,,31.3,4.4,2026-12-10T12:00Z
-IT1903A,44.8942,8.1975,Asti,Asti,traffic,urban,,,28.0,,2026-12-10T11:00Z
-IT1904A,44.7633,9.0524,Dernice,Alessandria,background,rural,,,6.0,75.0,2026-12-10T11:00Z
-IT1906A,41.893971,12.475387,Roma,Roma,background,urban,,,43.0,23.0,2026-12-10T12:00Z
-IT1908A,44.095833,12.4025,Savignano sul Rubicone,Forlì-Cesena,background,suburban,,,47.0,10.0,2026-12-10T11:00Z
-IT1910A,44.926111,10.370833,Colorno,Parma,background,suburban,,,23.0,6.0,2026-12-10T11:00Z
-IT1911A,44.6575,10.288889,Langhirano,Parma,background,rural,,,20.0,35.0,2026-12-10T11:00Z
-IT1914A,44.873056,10.663889,Guastalla,Reggio nell'Emilia,background,rural,,,33.0,6.0,2026-12-10T11:00Z
-IT1915A,43.932778,12.6275,San Clemente,Rimini,background,rural,,,23.0,39.0,2026-12-10T11:00Z
-IT1916A,44.013056,12.42,Verucchio,Rimini,background,suburban,,,25.0,25.0,2026-12-10T11:00Z
-IT1917A,44.738333,11.299722,Cento,Ferrara,background,suburban,,,32.0,3.0,2026-12-10T11:00Z
-IT1918A,44.825,11.649722,Ferrara,Ferrara,background,urban,,,37.0,8.0,2026-12-10T11:00Z
-IT1919A,44.741667,11.942222,Ostellato,Ferrara,background,rural,,,27.0,4.0,2026-12-10T11:00Z
-IT1920A,44.54121,10.8189,Fiorano Modenese,Modena,traffic,urban,,,39.0,,2026-12-10T11:00Z
-IT1921A,44.92784,11.17795,Mirandola,Modena,background,rural,,,40.0,4.0,2026-12-10T11:00Z
-IT1923A,45.04889,9.69333,Piacenza,Piacenza,traffic,urban,,,40.0,,2026-12-10T11:00Z
-IT1924A,44.989444,10.019167,Besenzone,Piacenza,background,rural,,,15.0,4.0,2026-12-10T11:00Z
-IT1927A,44.526485,11.981381,Alfonsine,Ravenna,background,rural,,,31.0,7.0,2026-12-10T11:00Z
-IT1928A,44.283889,12.332222,Cervia,Ravenna,background,suburban,,,30.0,16.0,2026-12-10T11:00Z
-IT1930A,46.19684,11.11343,Mezzolombardo,Trento,background,rural,,,,12.8,2026-12-10T12:00Z
-IT1932A,40.36444,18.17306,Lecce,Lecce,traffic,urban,24.8,,22.2,,2026-12-10T06:00Z
-IT1938A,39.3134,16.24517,Cosenza,Cosenza,background,urban,,,56.3,12.2,2026-12-10T12:00Z
-IT1940A,38.22976,16.25518,Locri,Reggio Calabria,background,urban,,,9.1,89.4,2026-12-10T12:00Z
-IT1942A,42.67056,11.09417,Grosseto,Grosseto,background,rural,,,8.8,29.4,2026-12-10T11:00Z
-IT1947A,39.066667,9.008889,Sarroch,Cagliari,background,urban,,,25.3,,2026-12-10T08:00Z
-IT1948A,44.808,8.3103,Vinchio,Asti,background,rural,,,21.0,26.0,2026-12-10T11:00Z
-IT1953A,40.16805,18.17361,Galatina,Lecce,industrial,suburban,,,24.1,57.1,2026-12-10T12:00Z
-IT1961A,46.3148,8.2559,Baceno,Verbano-Cusio-Ossola,background,rural,,,1.0,78.0,2026-12-10T12:00Z
-IT1962A,41.478889,14.033333,Venafro,Isernia,background,urban,,,28.8,48.6,2026-12-10T13:00Z
-IT1963A,45.4302,7.2454,Ceresole Reale,Torino,background,rural,,,0.0,87.0,2026-12-10T12:00Z
-IT1964A,45.235,9.66694,Bertonico,Lodi,background,rural,63.8,,24.1,5.4,2026-12-10T12:00Z
-IT1965A,45.3027868,9.49528589,Lodi,Lodi,background,urban,70.6,60.8,38.4,4.8,2026-12-10T12:00Z
-IT1967A,46.16861,9.88028,Sondrio,Sondrio,background,urban,45.2,36.0,44.3,6.7,2026-12-10T12:00Z
-IT1975A,45.038333,9.669167,Piacenza,Piacenza,background,urban,,,33.0,3.0,2026-12-10T11:00Z
-IT1977A,42.5175,14.14833,Montesilvano,Pescara,traffic,urban,,,13.9,,2026-12-10T06:00Z
-IT1989A,38.10591,15.64524,Reggio di Calabria,Reggio Calabria,traffic,urban,,,28.1,,2026-12-10T12:00Z
-IT1993A,39.260556,9.136389,Monserrato,Cagliari,background,urban,,,18.4,0.1,2026-12-10T08:00Z
-IT1996A,40.256389,8.773056,Macomer,Nuoro,background,rural-nearcity,,,4.0,,2026-12-10T08:00Z
-IT1997A,38.190608,15.249112,Milazzo,Messina,background,suburban,,,9.9,45.4,2026-12-10T10:00Z
-IT2001A,44.7061,7.8431,Bra,Cuneo,traffic,urban,43.0,34.9,35.0,,2026-12-10T12:00Z
-IT2003A,41.31667,16.28611,Barletta,Barletta-Andria-Trani,background,urban,,15.3,22.0,56.5,2026-12-10T12:00Z
-IT2004A,43.10444,12.37472,Perugia,Perugia,traffic,urban,,,54.1,,2026-12-10T12:00Z
-IT2005A,40.9275,9.491667,Olbia,Gallura Nord-Est Sardegna,background,suburban,,,,6.0,2026-12-10T08:00Z
-IT2008A,39.885278,8.605278,Santa Giusta,Oristano,background,urban,,,26.8,,2026-12-10T08:00Z
-IT2009A,40.72444,8.57611,Sassari,Sassari,background,urban,,,44.1,,2026-12-10T08:00Z
-IT2010A,40.831389,8.405278,Porto Torres,Sassari,background,urban,,,15.8,,2026-12-10T08:00Z
-IT2011A,39.8425,9.216389,Seulo,Nuoro,background,rural-remote,,,,43.6,2026-12-10T08:00Z
-IT2012A,41.874783,12.34559,Roma,Roma,background,suburban,,,31.0,7.0,2026-12-10T08:00Z
-IT2013A,41.639609,13.348977,Frosinone,Frosinone,background,urban,,,53.0,22.0,2026-12-10T12:00Z
-IT2014A,46.015833,9.286111,Perledo,Lecco,background,rural,,,38.5,14.4,2026-12-10T12:00Z
-IT2018A,40.5275,17.5875,Francavilla Fontana,Brindisi,traffic,suburban,,,16.1,,2026-12-10T12:00Z
-IT2019A,41.45389,15.54778,Foggia,Foggia,background,urban,,20.6,26.2,,2026-12-10T12:00Z
-IT2021A,40.59194,17.11583,Massafra,Taranto,traffic,urban,,,35.4,,2026-12-10T10:00Z
-IT2023A,42.736572,11.87643,Acquapendente,Viterbo,background,rural,,,11.0,19.0,2026-12-10T12:00Z
-IT2026A,38.39986,16.07022,Polistena,Reggio Calabria,industrial,suburban,,,14.6,37.0,2026-12-10T06:00Z
-IT2027A,43.9275,12.224722,Sogliano al Rubicone,Forlì-Cesena,background,rural,,,2.0,73.0,2026-12-10T11:00Z
-IT2028A,38.10495,15.63879,Reggio di Calabria,Reggio Calabria,background,urban,,,15.0,46.6,2026-12-10T12:00Z
-IT2030A,37.055867,14.297144,Gela,Caltanissetta,background,suburban,,,20.4,,2026-12-10T12:00Z
-IT2031A,39.06808,17.11417,Crotone,Crotone,background,urban,,,24.4,13.6,2026-12-10T12:00Z
-IT2032A,43.47278,11.14194,Poggibonsi,Siena,background,urban,,,37.2,,2026-12-10T12:00Z
-IT2033A,36.917119,14.734022,Ragusa,Ragusa,background,suburban,,,11.8,70.4,2026-12-10T12:00Z
-IT2036A,36.926331,14.714509,Ragusa,Ragusa,background,urban,,,20.4,,2026-12-10T09:00Z
-IT2040A,39.232778,9.188056,Quartu Sant'Elena,Cagliari,background,urban,,,37.6,4.5,2026-12-10T08:00Z
-IT2044A,40.35194,18.17667,Lecce,Lecce,traffic,urban,,,43.6,,2026-12-10T12:00Z
-IT2049A,39.286389,9.011389,Assemini,Cagliari,background,urban,,,61.7,,2026-12-10T08:00Z
-IT2051A,41.076944,16.865833,Bari,Bari,background,suburban,,,52.6,,2026-12-10T12:00Z
-IT2052A,37.529257,15.081122,Catania,Catania,background,urban,,,7.3,60.9,2026-12-10T12:00Z
-IT2056A,39.235833,9.115,Cagliari,Cagliari,traffic,urban,,,51.7,6.3,2026-12-10T08:00Z
-IT2058A,41.1347,16.84526,Bari,Bari,background,suburban,,,8.8,70.0,2026-12-10T12:00Z
-IT2059A,40.553333,8.324722,Alghero,Sassari,background,urban,,,,11.7,2026-12-10T08:00Z
-IT2061A,43.73056,12.63639,Urbino,Pesaro e Urbino,background,suburban,13.8,,6.1,68.0,2026-12-10T12:00Z
-IT2062A,45.64389,9.61472,Dalmine,Bergamo,background,urban,59.9,41.6,47.7,,2026-12-10T12:00Z
-IT2063A,45.148333,9.940278,Spinadesco,Cremona,industrial,rural,68.4,63.4,28.9,4.0,2026-12-10T12:00Z
-IT2064A,43.273889,12.611667,Gubbio,Perugia,industrial,suburban,,,17.0,,2026-12-10T12:00Z
-IT2066A,43.358333,12.557222,Gubbio,Perugia,industrial,suburban,,,23.3,,2026-12-10T12:00Z
-IT2067A,43.317778,12.618611,Gubbio,Perugia,industrial,suburban,,,12.6,,2026-12-10T12:00Z
-IT2073A,44.53944,10.79139,Sassuolo,Modena,background,urban,,,17.0,29.0,2026-12-10T11:00Z
-IT2075A,44.5,11.286111,Bologna,Bologna,background,suburban,,,29.0,8.0,2026-12-10T11:00Z
-IT2078A,38.8705,16.66921,Simeri Crichi,Catanzaro,industrial,rural-nearcity,,,4.2,86.8,2026-12-10T11:00Z
-IT2079A,45.304444,8.845833,Vigevano,Pavia,background,urban,44.7,,32.7,,2026-12-10T12:00Z
-IT2086A,39.33893,16.24334,Rende,Cosenza,traffic,urban,,,74.8,,2026-12-10T12:00Z
-IT2087A,38.95955,16.29517,Lamezia Terme,Catanzaro,background,suburban,,,6.7,75.9,2026-12-10T12:00Z
-IT2088A,39.07973,17.12285,Crotone,Crotone,traffic,urban,,,35.0,,2026-12-10T12:00Z
-IT2089A,38.918288,16.57925,Catanzaro,Catanzaro,background,urban,,,9.3,72.6,2026-12-10T12:00Z
-IT2091A,38.86898,16.60832,Catanzaro,Catanzaro,traffic,urban,,,35.9,,2026-12-10T12:00Z
-IT2092A,38.6758,16.09825,Vibo Valentia,Vibo Valentia,traffic,urban,,,46.0,,2026-12-10T10:00Z
-IT2093A,38.66458,16.08024,Vibo Valentia,Vibo Valentia,background,urban,,,5.3,61.8,2026-12-10T12:00Z
-IT2094A,38.39092,16.23452,Mammola,Reggio Calabria,background,rural-regional,,,1.7,81.7,2026-12-10T12:00Z
-IT2096A,46.49917,11.34197,Bolzano/Bozen,Bolzano/Bozen,background,urban,,,66.7,4.1,2026-12-10T12:00Z
-IT2097A,44.15,10.926111,Alto Reno Terme,Bologna,background,rural,,,4.0,45.0,2026-12-10T11:00Z
-IT2098A,45.60222,9.27611,Monza,Monza e della Brianza,background,suburban,48.3,,48.1,18.6,2026-12-10T12:00Z
-IT2100A,43.133056,12.205833,Magione,Perugia,background,suburban,,,24.4,20.4,2026-12-10T12:00Z
-IT2101A,45.0028,7.8375,Chieri,Torino,background,suburban,,,38.0,7.0,2026-12-10T10:00Z
-IT2102A,45.8988,8.4157,Omegna,Verbano-Cusio-Ossola,traffic,urban,39.5,27.1,39.0,,2026-12-10T12:00Z
-IT2104A,45.6642,8.1598,Valdilana,Biella,background,suburban,,,8.0,61.0,2026-12-10T12:00Z
-IT2105A,43.456944,12.245833,Città di Castello,Perugia,background,urban,,,23.1,,2026-12-10T12:00Z
-IT2109A,42.551944,12.419722,Amelia,Terni,background,urban,,,6.3,,2026-12-10T12:00Z
-IT2110A,39.48963,16.3868,Acri,Cosenza,background,urban,,,33.4,19.4,2026-12-10T12:00Z
-IT2111A,39.07497,16.23145,Martirano Lombardo,Catanzaro,traffic,urban,,,38.6,,2026-12-10T10:00Z
-IT2112A,39.18752,17.01034,Rocca di Neto,Crotone,background,suburban,,,9.2,58.5,2026-12-10T12:00Z
-IT2113A,42.737222,12.136667,Orvieto,Terni,background,suburban,,,13.3,12.8,2026-12-10T12:00Z
-IT2114A,43.3675,12.546944,Gubbio,Perugia,industrial,suburban,,,10.7,,2026-12-10T12:00Z
-IT2115A,45.85693,12.9259,Morsano al Tagliamento,Pordenone,background,suburban,38.0,,,35.7,2026-12-10T12:00Z
-IT2116A,45.2948,8.0434,Cigliano,Vercelli,traffic,rural,52.0,38.5,36.0,,2026-12-10T12:00Z
-IT2117A,45.1763,7.7116,Leini,Torino,background,suburban,,,46.0,6.0,2026-12-10T11:00Z
-IT2118A,44.4018,7.8146,Mondovì,Cuneo,traffic,urban,,,62.0,,2026-12-10T12:00Z
-IT2121A,45.6894,8.4584,Borgomanero,Novara,traffic,urban,36.5,32.5,43.0,,2026-12-10T12:00Z
-IT2128A,46.1276,8.2921,Domodossola,Verbano-Cusio-Ossola,background,suburban,,,45.0,15.0,2026-12-10T12:00Z
-IT2129A,45.80518,13.52205,Monfalcone,Gorizia,background,urban,,,37.8,19.4,2026-12-10T12:00Z
-IT2130A,45.84299,13.54308,Doberdò del Lago-Doberdob,Gorizia,background,rural,33.3,,14.0,45.9,2026-12-10T12:00Z
-IT2131A,45.73162,13.48636,Grado,Gorizia,background,rural,,,22.5,14.9,2026-12-10T12:00Z
-IT2132A,45.83643,13.50112,Ronchi dei Legionari,Gorizia,background,rural,44.2,,31.8,18.3,2026-12-10T12:00Z
-IT2133A,45.79944,13.42333,Fiumicello Villa Vicentina,Udine,background,rural,49.0,,20.7,18.6,2026-12-10T12:00Z
-IT2134A,42.53417,12.52194,Narni,Terni,background,suburban,,,8.7,15.2,2026-12-10T12:00Z
-IT2137A,40.63139,17.95472,Brindisi,Brindisi,background,suburban,,,23.7,,2026-12-10T12:00Z
-IT2139A,40.64583,17.96055,Brindisi,Brindisi,industrial,suburban,,,51.4,53.1,2026-12-10T12:00Z
-IT2140A,46.07083,13.22972,Udine,Udine,traffic,urban,35.1,30.7,36.2,,2026-12-10T12:00Z
-IT2141A,41.63083,15.38667,San Severo,Foggia,background,rural,,22.9,9.6,11.1,2026-12-10T12:00Z
-IT2142A,41.54666,15.44083,Lucera,Foggia,background,rural,,,5.8,56.9,2026-12-10T12:00Z
-IT2143A,40.96139,17.28417,Monopoli,Bari,traffic,suburban,,,12.2,,2026-12-10T12:00Z
-IT2144A,41.107778,16.766111,Modugno,Bari,industrial,suburban,21.6,15.4,12.4,61.3,2026-12-10T12:00Z
-IT2145A,41.08722,16.78167,Modugno,Bari,industrial,urban,,,33.9,,2026-12-10T11:00Z
-IT2146A,41.11444,16.78778,Modugno,Bari,industrial,suburban,28.6,,17.4,,2026-12-10T12:00Z
-IT2148A,40.64917,17.5125,Ceglie Messapica,Brindisi,background,suburban,,16.4,12.7,,2026-12-10T12:00Z
-IT2149A,40.74278,17.41583,Cisternino,Brindisi,background,rural,,,7.6,44.6,2026-12-10T11:00Z
-IT2150A,40.40333,18.125,Surbo,Lecce,background,rural,,,12.9,,2026-12-10T12:00Z
-IT2151A,40.48944,18.04722,Torchiarolo,Brindisi,background,suburban,,22.7,12.0,,2026-12-10T12:00Z
-IT2152A,45.82199,13.2714,Torviscosa,Udine,background,suburban,,,27.2,,2026-12-10T12:00Z
-IT2153A,43.79306,11.09778,Signa,Firenze,background,urban,,,43.8,10.4,2026-12-10T12:00Z
-IT2154A,42.93194,10.52417,Piombino,Livorno,background,urban,,,25.4,,2026-12-10T12:00Z
-IT2156A,44.700278,10.622778,Reggio nell'Emilia,Reggio nell'Emilia,traffic,urban,,,45.0,,2026-12-10T11:00Z
-IT2158A,43.908056,12.401667,San Leo,Rimini,background,rural,,,4.0,53.0,2026-12-10T11:00Z
-IT2159A,42.33,13.48944,L'Aquila,L'Aquila,background,suburban,,,7.9,15.0,2026-12-10T06:00Z
-IT2160A,42.41278,13.35083,L'Aquila,L'Aquila,background,rural,,,0.1,28.6,2026-12-10T06:00Z
-IT2161A,41.77944,14.10361,Castel di Sangro,L'Aquila,background,suburban,,,35.3,,2026-12-10T06:00Z
-IT2162A,42.66556,13.72611,Teramo,Teramo,background,urban,,,7.6,49.9,2026-12-10T06:00Z
-IT2163A,42.11944,14.02889,Sant'Eufemia a Maiella,Pescara,background,rural,,,0.4,53.9,2026-12-10T06:00Z
-IT2164A,42.35806,14.06778,Cepagatti,Pescara,background,rural,,,4.7,52.7,2026-12-10T07:00Z
-IT2165A,42.29306,14.35583,Ortona,Chieti,background,suburban,,,3.6,71.7,2026-12-10T07:00Z
-IT2166A,42.34611,14.13778,Chieti,Chieti,background,urban,,,13.6,16.7,2026-12-10T06:00Z
-IT2167A,42.42139,14.27917,Francavilla al Mare,Chieti,background,suburban,,,13.8,11.0,2026-12-10T07:00Z
-IT2168A,45.0249,7.6491,Torino,Torino,background,urban,,,48.0,3.0,2026-12-10T12:00Z
-IT2169A,45.84208,13.30197,Bagnaria Arsa,Udine,background,rural,,,,15.8,2026-12-10T12:00Z
-IT2170A,45.81083,13.26222,Torviscosa,Udine,background,rural,,,25.8,13.7,2026-12-10T12:00Z
-IT2171A,42.094128,11.795408,Civitavecchia,Roma,traffic,urban,,,31.0,,2026-12-10T12:00Z
-IT2172A,42.099296,11.79834,Civitavecchia,Roma,traffic,urban,,,30.0,,2026-12-10T11:00Z
-IT2173A,41.223084,13.57049,Gaeta,Latina,background,urban,,,10.0,83.0,2026-12-10T12:00Z
-IT2174A,41.451131,12.891731,Latina,Latina,traffic,urban,,,48.0,,2026-12-10T12:00Z
-IT2175A,42.301812,12.413195,Civita Castellana,Viterbo,background,urban,,,24.0,,2026-12-10T12:00Z
-IT2177A,42.94444,13.87944,San Benedetto del Tronto,Ascoli Piceno,traffic,urban,,,15.9,,2026-12-10T11:00Z
-IT2182A,46.51005,13.47479,Malborghetto Valbruna,Udine,background,suburban,,,11.4,46.8,2026-12-10T12:00Z
-IT2183A,43.5689,10.3327,Livorno,Livorno,background,urban,,,14.8,,2026-12-10T11:00Z
-IT2184A,43.3378,11.325,Siena,Siena,traffic,urban,,,33.3,,2026-12-10T12:00Z
-IT2201A,45.96262,12.65594,Pordenone,Pordenone,traffic,urban,,,26.8,,2026-12-10T12:00Z
-IT2202A,40.288391,15.89143,Grumento Nova,Potenza,industrial,suburban,,,2.4,80.4,2026-12-10T12:00Z
-IT2203A,40.334862,15.900698,Viggiano,Potenza,industrial,rural,,,4.1,84.5,2026-12-10T12:00Z
-IT2204A,40.324234,15.867364,Viggiano,Potenza,industrial,rural,,,15.0,85.0,2026-12-10T12:00Z
-IT2205A,40.315619,15.9548,Viggiano,Potenza,industrial,rural,,,4.5,85.6,2026-12-10T12:00Z
-IT2206A,37.022486,14.344965,Gela,Caltanissetta,background,rural-nearcity,,,3.4,0.0,2026-12-10T12:00Z
-IT2207A,37.075693,14.223844,Gela,Caltanissetta,background,urban,,,5.7,73.9,2026-12-10T12:00Z
-IT2210A,40.83555,14.82459,Solofra,Avellino,industrial,suburban,43.5,36.8,14.2,,2026-12-10T11:00Z
-IT2211A,40.97971,14.401,Acerra,Napoli,industrial,suburban,,,17.1,,2026-12-10T11:00Z
-IT2212A,40.92431,14.48133,San Vitaliano,Napoli,background,urban,99.3,83.9,34.6,8.7,2026-12-10T11:00Z
-IT2213A,40.71099,14.70244,Cava de' Tirreni,Salerno,background,suburban,33.0,27.3,23.2,14.5,2026-12-10T11:00Z
-IT2214A,40.7404,14.64345,Nocera Inferiore,Salerno,traffic,urban,59.6,52.4,27.8,,2026-12-10T11:00Z
-IT2215A,41.14691,14.83614,Benevento,Benevento,background,suburban,37.0,,9.9,11.2,2026-12-10T11:00Z
-IT2216A,40.91463,14.29866,Casoria,Napoli,background,suburban,120.9,102.0,34.2,7.7,2026-12-10T11:00Z
-IT2217A,40.7606,14.43815,Torre Annunziata,Napoli,background,suburban,,,16.9,26.2,2026-12-10T11:00Z
-IT2218A,40.99052,14.42397,San Felice a Cancello,Caserta,traffic,suburban,56.1,40.8,16.3,13.9,2026-12-10T11:00Z
-IT2219A,40.94108,14.36981,Acerra,Napoli,background,urban,96.4,68.9,25.4,,2026-12-10T11:00Z
-IT2221A,40.84495,14.20567,Napoli,Napoli,industrial,urban,29.1,19.7,22.9,,2026-12-10T11:00Z
-IT2223A,40.8864,14.34998,Volla,Napoli,industrial,suburban,78.0,60.4,31.8,,2026-12-10T11:00Z
-IT2224A,40.99096,14.20275,Teverola,Caserta,industrial,suburban,101.3,,34.3,6.0,2026-12-10T11:00Z
-IT2225A,40.99513,14.28704,Orta di Atella,Caserta,industrial,suburban,73.2,,17.7,15.5,2026-12-10T11:00Z
-IT2226A,40.92087,14.38946,Pomigliano d'Arco,Napoli,industrial,suburban,73.1,59.5,11.9,,2026-12-10T11:00Z
-IT2227A,40.91882,14.78553,Avellino,Avellino,traffic,urban,20.4,13.8,25.1,,2026-12-10T11:00Z
-IT2228A,41.11575,14.77998,Benevento,Benevento,background,urban,65.0,54.0,19.0,4.6,2026-12-10T11:00Z
-IT2230A,44.92467,10.5172,Viadana,Mantova,background,urban,62.5,,35.8,8.4,2026-12-10T12:00Z
-IT2232A,45.5476,9.16698,Cormano,Milano,background,urban,,,48.9,6.2,2026-12-10T12:00Z
-IT2233A,45.73444,7.30433,Aosta,Valle d'Aosta/Vallée d'Aoste,background,urban,,,6.7,67.8,2026-12-10T12:00Z
-IT2239A,44.00555,10.55988,Bagni di Lucca,Lucca,background,urban,,,15.6,,2026-12-10T11:00Z
-IT2240A,43.83281,10.50048,Lucca,Lucca,background,urban,,,23.1,,2026-12-10T11:00Z
-IT2241A,44.0311,10.13276,Massa,Massa-Carrara,traffic,urban,,,51.4,,2026-12-10T12:00Z
-IT2242A,43.62303,11.46694,Figline e Incisa Valdarno,Firenze,background,urban,,,29.6,,2026-12-10T11:00Z
-IT2246A,41.774844,12.223404,Fiumicino,Roma,industrial,suburban,,,41.0,,2026-12-10T11:00Z
-IT2247A,41.768234,12.237041,Fiumicino,Roma,background,urban,,,43.0,30.0,2026-12-10T11:00Z
-IT2248A,42.137309,11.793172,Civitavecchia,Roma,background,rural,,,2.0,,2026-12-10T12:00Z
-IT2249A,42.159983,11.742706,Civitavecchia,Roma,background,rural,,,4.0,65.0,2026-12-10T12:00Z
-IT2251A,42.098837,11.817652,Civitavecchia,Roma,background,urban,,,4.0,,2026-12-10T12:00Z
-IT2252A,42.081792,11.809369,Civitavecchia,Roma,background,urban,,,5.0,,2026-12-10T12:00Z
-IT2253A,42.073612,11.815903,Civitavecchia,Roma,background,urban,,,10.0,,2026-12-10T12:00Z
-IT2254A,42.160966,11.900004,Allumiere,Roma,background,rural,,,2.0,61.0,2026-12-10T12:00Z
-IT2257A,42.268585,11.894315,Monte Romano,Viterbo,background,suburban,,,10.0,,2026-12-10T11:00Z
-IT2260A,45.64731,13.85497,Trieste,Trieste,background,rural-nearcity,24.7,,,66.5,2026-12-10T12:00Z
-IT2261A,45.65439,13.78895,Trieste,Trieste,traffic,urban,34.2,,34.4,,2026-12-10T12:00Z
-IT2262A,45.64232,13.75605,Trieste,Trieste,background,urban,,,24.9,,2026-12-10T12:00Z
-IT2264A,42.096873,11.788283,Civitavecchia,Roma,industrial,urban,,,14.0,,2026-12-10T12:00Z
-IT2265A,42.086777,11.806455,Civitavecchia,Roma,traffic,urban,,,35.0,55.0,2026-12-10T12:00Z
-IT2268A,40.61107,14.97584,Battipaglia,Salerno,background,urban,,,13.5,23.4,2026-12-10T11:00Z
-IT2270A,40.81588,14.34927,Portici,Napoli,background,urban,14.9,10.0,29.2,14.4,2026-12-10T11:00Z
-IT2271A,40.97548,14.2114,Aversa,Caserta,traffic,urban,,,29.7,,2026-12-10T11:00Z
-IT2272A,40.82291,14.12254,Pozzuoli,Napoli,background,urban,16.4,12.3,6.2,,2026-12-10T11:00Z
-IT2273A,40.48701,15.52825,Polla,Salerno,industrial,suburban,25.5,22.6,10.3,,2026-12-10T11:00Z
-IT2275A,38.174341,15.546512,Messina,Messina,background,urban,,,39.9,53.0,2026-12-10T12:00Z
-IT2276A,41.15604,15.09675,Ariano Irpino,Avellino,background,urban,,,6.2,36.7,2026-12-10T11:00Z
-IT2277A,40.79889,14.17941,Napoli,Napoli,background,suburban,,,5.5,34.2,2026-12-10T11:00Z
-IT2279A,46.68756,11.63331,Bressanone/Brixen,Bolzano/Bozen,traffic,suburban,,,49.5,,2026-12-10T12:00Z
-IT2280A,45.64049,13.76608,Trieste,Trieste,background,urban,,,18.9,,2026-12-10T12:00Z
-IT2281A,37.307047,13.593963,Agrigento,Agrigento,background,suburban,,,20.9,55.6,2026-12-10T12:00Z
-IT2282A,45.4397,8.6204,Novara,Novara,background,urban,53.5,37.4,42.0,6.0,2026-12-10T12:00Z
-IT2283A,40.47059,15.29873,Ottati,Salerno,background,rural-regional,,,0.8,35.0,2026-12-10T11:00Z
-IT2284A,45.7324,7.32189,Aosta,Valle d'Aosta/Vallée d'Aoste,industrial,suburban,7.7,1.8,8.8,,2026-12-10T12:00Z
-IT2285A,46.26406,11.22324,Cortina sulla strada del vino/Kurtinig an der Weinstraße,Bolzano/Bozen,background,suburban,,,,9.7,2026-12-10T12:00Z
-IT2288A,38.231469,15.247567,Milazzo,Messina,background,urban,13.9,,33.9,71.1,2026-12-10T11:00Z
-IT2289A,43.605898,13.4923,Ancona,Ancona,industrial,urban,24.3,18.7,27.1,,2026-12-10T12:00Z
-IT2293A,45.80296,13.5445,Monfalcone,Gorizia,background,urban,,,30.0,,2026-12-10T12:00Z
-IT2297A,38.105096,13.34653,Palermo,Palermo,background,urban,,,15.2,58.1,2026-12-10T11:00Z
-IT2301A,45.50867,10.25637,Brescia,Brescia,background,urban,,58.1,86.0,,2026-12-10T12:00Z
-IT2305A,42.152861,11.9235,Tolfa,Roma,background,rural,,,3.0,,2026-12-10T12:00Z
-IT2306A,37.306413,13.589904,Agrigento,Agrigento,background,urban,,,12.6,54.3,2026-12-10T12:00Z
-IT2307A,37.29924,13.551601,Agrigento,Agrigento,background,suburban,,,6.8,44.0,2026-12-10T10:00Z
-IT2308A,38.086111,13.504103,Bagheria,Palermo,background,urban,,,21.5,,2026-12-10T12:00Z
-IT2309A,38.16029,15.231209,Barcellona Pozzo di Gotto,Messina,background,suburban,,,8.4,59.7,2026-12-10T12:00Z
-IT2310A,37.489848,14.05111,Caltanissetta,Caltanissetta,traffic,urban,,,10.8,,2026-12-10T11:00Z
-IT2311A,37.511594,15.075233,Catania,Catania,traffic,urban,,,35.8,,2026-12-10T12:00Z
-IT2312A,37.065105,14.261254,Gela,Caltanissetta,background,urban,,,23.1,39.7,2026-12-10T12:00Z
-IT2313A,35.502802,12.597921,Lampedusa e Linosa,Agrigento,background,rural-remote,,,1.8,83.4,2026-12-10T12:00Z
-IT2314A,36.729474,14.838651,Pozzallo,Ragusa,background,urban,,,17.0,64.3,2026-12-10T11:00Z
-IT2315A,37.578669,15.101062,San Giovanni la Punta,Catania,background,suburban,,,11.8,72.8,2026-12-10T12:00Z
-IT2316A,37.096276,15.131752,Solarino,Siracusa,background,suburban,,,5.0,39.2,2026-12-10T12:00Z
-IT2317A,37.085751,15.268014,Siracusa,Siracusa,background,suburban,,,8.6,,2026-12-10T12:00Z
-IT2318A,37.882476,12.71802,Trapani,Trapani,background,rural-regional,,,0.6,68.0,2026-12-10T12:00Z
-IT2324A,45.936478,13.616127,Gorizia,Gorizia,background,urban,,,34.8,19.0,2026-12-10T12:00Z
+IT0063A,42.939167,10.534167,Piombino,Livorno,industrial,suburban,,,12.4,,2026-12-11T05:00Z
+IT0187A,44.8425,11.61306,Ferrara,Ferrara,traffic,urban,,,29.0,,2026-12-11T04:00Z
+IT0267A,45.329444,9.414722,Tavazzano con Villavesco,Lodi,background,suburban,57.6,,19.2,,2026-12-11T05:00Z
+IT0459A,43.59889,13.34194,Chiaravalle,Ancona,background,suburban,33.5,23.9,21.4,,2026-12-11T05:00Z
+IT0460A,43.52694,13.245,Jesi,Ancona,traffic,urban,,11.9,29.5,,2026-12-11T05:00Z
+IT0461A,43.63333,13.3875,Falconara Marittima,Ancona,industrial,suburban,,21.2,14.7,,2026-12-11T05:00Z
+IT0469A,45.0758,7.6782,Torino,Torino,traffic,urban,,,44.0,,2026-12-11T05:00Z
+IT0470A,45.10407,7.69534,Torino,Torino,traffic,urban,,,41.0,,2026-12-11T05:00Z
+IT0477A,45.495556,9.191389,Milano,Milano,traffic,urban,84.2,61.9,48.3,,2026-12-11T05:00Z
+IT0480A,45.533889,9.236389,Sesto San Giovanni,Milano,traffic,urban,,,60.9,,2026-12-11T05:00Z
+IT0499A,46.61947,10.85906,Laces/Latsch,Bolzano/Bozen,background,urban,18.4,14.1,,,2026-12-11T04:00Z
+IT0502A,46.48231,11.34183,Bolzano/Bozen,Bolzano/Bozen,traffic,urban,,,40.6,,2026-12-11T04:00Z
+IT0505A,46.58967,11.43317,Renon/Ritten,Bolzano/Bozen,background,rural-nearcity,,,3.3,77.3,2026-12-11T04:00Z
+IT0507A,46.71492,11.65408,Bressanone/Brixen,Bolzano/Bozen,background,urban,27.6,,40.0,,2026-12-11T04:00Z
+IT0508A,46.79735,11.94403,Brunico/Bruneck,Bolzano/Bozen,background,urban,14.3,,30.4,2.2,2026-12-11T04:00Z
+IT0544A,44.82389,9.83028,Lugagnano Val d'Arda,Piacenza,background,suburban,,,24.0,8.0,2026-12-11T04:00Z
+IT0591A,45.89244,11.03941,Rovereto,Trento,background,urban,40.2,33.5,32.4,,2026-12-11T05:00Z
+IT0592A,45.5225,9.04472,Rho,Milano,background,urban,,,50.0,,2026-12-11T04:00Z
+IT0594A,45.54083,10.22361,Brescia,Brescia,traffic,urban,63.9,45.8,38.0,,2026-12-11T04:00Z
+IT0611A,37.182374,15.128831,Melilli,Siracusa,background,urban,,,1.9,54.5,2026-12-11T04:00Z
+IT0614A,37.156119,15.190867,Priolo Gargallo,Siracusa,background,urban,,,2.4,,2026-12-11T04:00Z
+IT0618A,37.2184,15.2205,Augusta,Siracusa,background,urban,,,12.6,,2026-12-11T04:00Z
+IT0620A,37.098447,15.262506,Siracusa,Siracusa,background,suburban,,,5.5,52.9,2026-12-11T04:00Z
+IT0643A,44.9066,8.612,Alessandria,Alessandria,traffic,urban,,,36.0,,2026-12-11T05:00Z
+IT0689A,45.06833,8.86889,Mezzana Bigli,Pavia,industrial,rural,,,,0.2,2026-12-11T04:00Z
+IT0692A,45.10167,8.90556,Sannazzaro de' Burgondi,Pavia,industrial,urban,61.8,55.5,35.0,,2026-12-11T03:00Z
+IT0694A,45.55139,9.22806,Cinisello Balsamo,Milano,traffic,urban,,,57.7,,2026-12-11T05:00Z
+IT0703A,46.05184,11.45389,Borgo Valsugana,Trento,background,suburban,42.1,29.8,23.6,2.7,2026-12-11T05:00Z
+IT0705A,45.462778,9.195833,Milano,Milano,traffic,urban,61.3,,40.6,5.1,2026-12-11T05:00Z
+IT0706A,45.482778,9.3275,Pioltello,Milano,background,urban,,,48.6,6.1,2026-12-11T05:00Z
+IT0707A,45.690278,9.643889,Bergamo,Bergamo,background,urban,,,36.0,3.4,2026-12-11T04:00Z
+IT0709A,45.144444,10.803333,Mantova,Mantova,background,urban,50.9,,29.9,,2026-12-11T03:00Z
+IT0721A,44.63605,10.90473,Modena,Modena,traffic,urban,,,39.0,,2026-12-11T04:00Z
+IT0732A,45.83611,8.80417,Varese,Varese,background,urban,,,32.6,6.3,2026-12-11T05:00Z
+IT0737A,45.71361,10.04111,Tavernola Bergamasca,Bergamo,industrial,suburban,,,46.5,,2026-12-11T01:00Z
+IT0740A,45.655,10.20083,Sarezzo,Brescia,background,urban,63.5,,34.0,2.6,2026-12-11T04:00Z
+IT0741A,45.248889,10.299444,Gambara,Brescia,background,rural,,,23.1,1.1,2026-12-11T05:00Z
+IT0742A,45.63944,10.38583,Odolo,Brescia,background,suburban,49.0,,29.3,3.1,2026-12-11T05:00Z
+IT0743A,45.463333,10.480833,Lonato del Garda,Brescia,background,urban,,,36.9,17.3,2026-12-11T05:00Z
+IT0753A,45.89147,10.84449,Riva del Garda,Trento,background,suburban,48.7,,,20.0,2026-12-11T05:00Z
+IT0755A,44.215,12.056389,Forlì,Forlì-Cesena,traffic,urban,,,37.0,,2026-12-11T04:00Z
+IT0761A,45.44917,9.1825,Milano,Milano,traffic,urban,,,40.4,,2026-12-11T03:00Z
+IT0771A,45.80444,9.08361,Como,Como,traffic,urban,60.6,46.4,43.0,2.9,2026-12-11T05:00Z
+IT0776A,45.849444,9.395833,Lecco,Lecco,traffic,urban,48.0,,69.4,,2026-12-11T05:00Z
+IT0777A,45.6979596,9.40619194,Merate,Lecco,traffic,urban,,,33.6,,2026-12-11T05:00Z
+IT0778A,45.518333,9.591389,Treviglio,Bergamo,traffic,urban,,,39.0,,2026-12-11T03:00Z
+IT0792A,38.160495,15.275031,Santa Lucia del Mela,Messina,background,rural-nearcity,,,0.7,,2026-12-11T04:00Z
+IT0794A,38.183005,15.301496,Pace del Mela,Messina,background,suburban,5.7,,1.2,,2026-12-11T04:00Z
+IT0804A,44.79361,10.33167,Parma,Parma,background,urban,,,33.0,2.0,2026-12-11T04:00Z
+IT0813A,37.070349,14.253618,Gela,Caltanissetta,traffic,urban,,,19.6,,2026-12-11T05:00Z
+IT0815A,37.062217,14.284218,Gela,Caltanissetta,background,suburban,,,12.0,,2026-12-11T04:00Z
+IT0817A,37.145943,14.395552,Niscemi,Caltanissetta,background,urban,,,12.0,,2026-12-11T04:00Z
+IT0825A,41.947448,12.469563,Roma,Roma,traffic,urban,,,31.0,,2026-12-11T04:00Z
+IT0832A,43.4625,11.87667,Arezzo,Arezzo,traffic,urban,,,17.9,,2026-12-11T05:00Z
+IT0837A,45.63306,9.55639,Filago,Bergamo,background,urban,59.1,,35.0,,2026-12-11T03:00Z
+IT0839A,45.36722,9.705,Crema,Cremona,background,suburban,,,28.4,2.2,2026-12-11T04:00Z
+IT0840A,45.284722,9.864167,Soresina,Cremona,traffic,suburban,,,30.6,,2026-12-11T05:00Z
+IT0842A,45.279167,10.007222,Corte de' Cortesi con Cignone,Cremona,industrial,rural,58.9,,13.5,3.6,2026-12-11T05:00Z
+IT0846A,45.504722,10.313056,Rezzato,Brescia,industrial,suburban,77.8,,40.0,,2026-12-11T05:00Z
+IT0860A,43.78583,11.23139,Firenze,Firenze,traffic,urban,,,38.5,,2026-12-11T04:00Z
+IT0862A,43.78667,11.2875,Firenze,Firenze,background,urban,,,22.6,,2026-12-11T05:00Z
+IT0863A,42.42212,12.109196,Viterbo,Viterbo,traffic,urban,,,6.0,,2026-12-11T05:00Z
+IT0865A,41.595363,12.653293,Aprilia,Latina,background,urban,,,18.0,,2026-12-11T05:00Z
+IT0867A,42.404687,12.857794,Rieti,Rieti,background,urban,,,7.0,,2026-12-11T05:00Z
+IT0869A,41.464027,12.913043,Latina,Latina,background,urban,,,10.0,35.0,2026-12-11T05:00Z
+IT0871A,41.687898,13.265568,Ferentino,Frosinone,traffic,urban,,,12.0,,2026-12-11T04:00Z
+IT0872A,41.571594,13.338713,Ceccano,Frosinone,traffic,urban,,,24.0,,2026-12-11T04:00Z
+IT0883A,43.789167,11.323889,Firenze,Firenze,background,rural,,,3.3,31.8,2026-12-11T05:00Z
+IT0884A,42.157856,11.908954,Allumiere,Roma,background,rural,,,5.0,61.0,2026-12-11T05:00Z
+IT0885A,42.091593,11.802485,Civitavecchia,Roma,background,urban,,,0.0,58.0,2026-12-11T05:00Z
+IT0887A,41.995626,12.726623,Guidonia Montecelio,Roma,traffic,suburban,,,8.0,,2026-12-11T03:00Z
+IT0888A,41.730447,13.004056,Colleferro,Roma,industrial,suburban,,,23.0,1.0,2026-12-11T04:00Z
+IT0889A,41.725005,13.009668,Colleferro,Roma,background,suburban,,,22.0,,2026-12-11T03:00Z
+IT0892A,44.48333,11.355,Bologna,Bologna,background,urban,,,39.0,4.0,2026-12-11T04:00Z
+IT0895A,44.42861,12.18667,Ravenna,Ravenna,traffic,urban,,,25.0,,2026-12-11T04:00Z
+IT0898A,40.85419,14.25133,Napoli,Napoli,traffic,urban,35.6,23.5,22.8,,2026-12-11T04:00Z
+IT0903A,44.516111,10.733889,Castellarano,Reggio nell'Emilia,background,suburban,,,35.0,3.0,2026-12-11T04:00Z
+IT0906A,46.167222,9.870556,Sondrio,Sondrio,traffic,urban,,,41.9,,2026-12-11T01:00Z
+IT0934A,41.13146,14.78938,Benevento,Benevento,traffic,urban,44.9,35.3,10.3,,2026-12-11T04:00Z
+IT0936A,40.91417,14.78556,Avellino,Avellino,background,suburban,,,2.4,35.1,2026-12-11T04:00Z
+IT0940A,44.690833,10.664722,Reggio nell'Emilia,Reggio nell'Emilia,background,urban,,,37.0,3.0,2026-12-11T04:00Z
+IT0945A,43.87472,11.10528,Prato,Prato,traffic,urban,,,44.5,,2026-12-11T05:00Z
+IT0950A,43.46111,11.88889,Arezzo,Arezzo,background,urban,,,15.2,16.6,2026-12-11T04:00Z
+IT0952A,41.889451,12.266327,Roma,Roma,background,rural,,,54.0,54.0,2026-12-11T04:00Z
+IT0953A,41.932892,12.506947,Roma,Roma,background,urban,,,23.0,19.0,2026-12-11T04:00Z
+IT0956A,41.857716,12.568652,Roma,Roma,background,urban,,,20.0,29.0,2026-12-11T04:00Z
+IT0957A,41.929474,12.65848,Roma,Roma,background,suburban,,,13.0,42.0,2026-12-11T04:00Z
+IT0966A,46.066111,13.240556,Udine,Udine,background,urban,,,31.2,4.9,2026-12-11T05:00Z
+IT0977A,45.72917,6.97778,La Thuile,Valle d'Aosta/Vallée d'Aoste,background,rural-remote,,,1.2,81.0,2026-12-11T05:00Z
+IT0983A,45.73583,7.32417,Aosta,Valle d'Aosta/Vallée d'Aoste,background,urban,5.2,1.3,6.7,,2026-12-11T05:00Z
+IT0988A,45.5966,7.76643,Donnas,Valle d'Aosta/Vallée d'Aoste,background,rural,45.0,38.3,20.7,5.2,2026-12-11T05:00Z
+IT0989A,42.572591,12.962063,Leonessa,Rieti,background,rural,,,2.0,65.0,2026-12-11T05:00Z
+IT0991A,41.727296,13.338286,Alatri,Frosinone,background,urban,,,8.0,,2026-12-11T05:00Z
+IT0992A,41.669172,13.674326,Fontechiari,Frosinone,background,rural,,,8.0,28.0,2026-12-11T05:00Z
+IT0997A,45.695687,9.661667,Bergamo,Bergamo,traffic,urban,56.5,,42.4,,2026-12-11T05:00Z
+IT1001A,43.84389,10.51222,Lucca,Lucca,traffic,urban,,,17.3,,2026-12-11T04:00Z
+IT1010A,45.4675,8.8925,Magenta,Milano,traffic,urban,,,34.5,,2026-12-11T02:00Z
+IT1011A,42.56,12.65083,Terni,Terni,traffic,urban,,,29.2,,2026-12-11T05:00Z
+IT1016A,45.469722,9.198056,Milano,Milano,traffic,urban,,,46.2,,2026-12-11T05:00Z
+IT1029A,44.35556,11.72028,Imola,Bologna,traffic,urban,,,30.0,,2026-12-11T04:00Z
+IT1034A,45.66083,9.15694,Meda,Monza e della Brianza,traffic,urban,84.0,,40.2,,2026-12-11T04:00Z
+IT1037A,46.06293,11.1262,Trento,Trento,background,urban,34.9,27.0,38.0,3.7,2026-12-11T05:00Z
+IT1041A,40.69536,14.77751,Salerno,Salerno,background,suburban,,,12.8,0.5,2026-12-11T04:00Z
+IT1043A,44.0625,12.553333,Rimini,Rimini,background,urban,,,33.0,3.0,2026-12-11T04:00Z
+IT1044A,44.05222,12.57556,Rimini,Rimini,traffic,urban,,,40.0,,2026-12-11T04:00Z
+IT1048A,44.219167,12.048889,Forlì,Forlì-Cesena,background,urban,,,34.0,4.0,2026-12-11T04:00Z
+IT1071A,43.713056,10.771667,Santa Croce sull'Arno,Pisa,background,suburban,,,26.2,1.6,2026-12-11T05:00Z
+IT1076A,38.120539,13.302198,Palermo,Palermo,background,suburban,,,2.4,74.2,2026-12-11T05:00Z
+IT1078A,38.111034,13.350252,Palermo,Palermo,traffic,urban,,,4.4,,2026-12-11T05:00Z
+IT1079A,38.124382,13.354215,Palermo,Palermo,traffic,urban,,,12.6,,2026-12-11T04:00Z
+IT1082A,38.1517,13.331559,Palermo,Palermo,traffic,urban,,,46.2,,2026-12-11T04:00Z
+IT1090A,45.623056,13.7875,Trieste,Trieste,industrial,suburban,32.0,,,12.2,2026-12-11T05:00Z
+IT1097A,45.89865,12.53631,Brugnera,Pordenone,background,urban,,,,1.0,2026-12-11T05:00Z
+IT1104A,45.185556,9.146944,Pavia,Pavia,traffic,urban,58.7,,39.8,,2026-12-11T04:00Z
+IT1105A,44.78833,10.33667,Parma,Parma,traffic,urban,,,37.0,,2026-12-11T04:00Z
+IT1110A,43.738889,10.401667,Pisa,Pisa,background,urban,,,14.4,22.4,2026-12-11T04:00Z
+IT1112A,45.957778,12.618611,Porcia,Pordenone,background,urban,,,27.9,,2026-12-11T05:00Z
+IT1114A,45.1391,7.0501,Susa,Torino,background,suburban,,,1.0,85.0,2026-12-11T05:00Z
+IT1120A,45.0069,7.5496,Orbassano,Torino,background,suburban,,,32.0,4.0,2026-12-11T05:00Z
+IT1121A,45.1758,7.5602,Druento,Torino,background,rural,,,16.0,7.0,2026-12-11T05:00Z
+IT1125A,44.9513,7.6362,Vinovo,Torino,background,suburban,69.3,62.0,34.0,15.0,2026-12-11T05:00Z
+IT1128A,45.1546,7.658,Borgaro Torinese,Torino,background,suburban,,,24.0,4.0,2026-12-11T05:00Z
+IT1130A,45.1432,7.7782,Settimo Torinese,Torino,traffic,urban,,,35.0,,2026-12-11T05:00Z
+IT1149A,43.247778,10.881667,Pomarance,Pisa,background,suburban,,,1.6,45.1,2026-12-11T05:00Z
+IT1152A,44.79943,10.88365,Carpi,Modena,background,suburban,,,31.0,4.0,2026-12-11T04:00Z
+IT1153A,45.132778,10.016667,Cremona,Cremona,traffic,urban,,,28.0,,2026-12-11T04:00Z
+IT1159A,44.49972,11.32833,Bologna,Bologna,traffic,urban,,,43.0,,2026-12-11T04:00Z
+IT1163A,44.47222,11.41639,San Lazzaro di Savena,Bologna,traffic,urban,,,29.0,,2026-12-11T04:00Z
+IT1166A,46.401944,13.011111,Tolmezzo,Udine,background,urban,,,,14.2,2026-12-11T05:00Z
+IT1168A,45.973333,13.393333,San Giovanni al Natisone,Udine,background,suburban,45.7,,0.8,16.0,2026-12-11T05:00Z
+IT1170A,46.035,13.225278,Udine,Udine,background,suburban,,,,1.6,2026-12-11T05:00Z
+IT1174A,45.282778,8.989444,Motta Visconti,Milano,background,rural,,,27.1,3.7,2026-12-11T05:00Z
+IT1176A,41.886019,12.541618,Roma,Roma,background,urban,,,37.0,5.0,2026-12-11T05:00Z
+IT1179A,44.839722,11.961111,Jolanda di Savoia,Ferrara,background,rural,,,26.0,1.0,2026-12-11T04:00Z
+IT1180A,43.10306,12.36611,Perugia,Perugia,background,urban,,,11.2,30.6,2026-12-11T05:00Z
+IT1183A,41.48846,13.830728,Cassino,Frosinone,traffic,urban,,,23.0,,2026-12-11T04:00Z
+IT1184A,41.531405,12.9466,Latina,Latina,background,suburban,,,18.0,,2026-12-11T05:00Z
+IT1186A,43.883889,10.245,Viareggio,Lucca,background,urban,,,8.7,,2026-12-11T04:00Z
+IT1187A,43.840833,10.573889,Capannori,Lucca,background,urban,106.4,53.1,17.1,,2026-12-11T04:00Z
+IT1190A,46.13167,9.56639,Morbegno,Sondrio,background,urban,26.7,,33.1,6.5,2026-12-11T04:00Z
+IT1191A,46.08253,10.95804,Vallelaghi,Trento,background,rural,5.8,,6.9,73.6,2026-12-11T05:00Z
+IT1193A,40.9841,15.639965,Melfi,Potenza,industrial,suburban,,,0.8,87.2,2026-12-11T05:00Z
+IT1200A,41.624311,13.330917,Frosinone,Frosinone,traffic,urban,,,26.0,,2026-12-11T05:00Z
+IT1203A,45.54667,8.84861,Arconate,Milano,background,suburban,,,25.5,2.4,2026-12-11T05:00Z
+IT1204A,44.42,12.225556,Ravenna,Ravenna,background,urban,,,28.0,0.0,2026-12-11T04:00Z
+IT1243A,40.71028,8.55139,Sassari,Sassari,traffic,suburban,,,0.0,,2026-12-11T01:00Z
+IT1246A,45.569,8.1876,Cossato,Biella,background,urban,,,14.0,3.0,2026-12-11T05:00Z
+IT1247A,45.5588,8.0564,Biella,Biella,background,urban,25.8,20.8,16.0,23.0,2026-12-11T05:00Z
+IT1259A,46.220833,13.066667,Osoppo,Udine,industrial,suburban,,,20.5,,2026-12-11T05:00Z
+IT1277A,40.575,9.69444,Siniscola,Nuoro,background,urban,,,1.7,,2026-12-11T01:00Z
+IT1286A,45.305278,9.485556,Lodi,Lodi,traffic,urban,68.5,44.7,31.1,,2026-12-11T05:00Z
+IT1287A,45.158611,9.698333,Codogno,Lodi,traffic,urban,,,28.8,,2026-12-11T05:00Z
+IT1288A,45.30861,9.58611,Abbadia Cerreto,Lodi,background,rural,,,18.4,1.0,2026-12-11T05:00Z
+IT1290A,45.39528,9.28278,San Giuliano Milanese,Milano,traffic,urban,,,29.3,,2026-12-11T05:00Z
+IT1294A,45.52583,8.73667,Turbigo,Milano,background,urban,,46.4,31.9,,2026-12-11T03:00Z
+IT1309A,40.928333,9.501667,Olbia,Gallura Nord-Est Sardegna,traffic,urban,,,1.6,,2026-12-11T01:00Z
+IT1334A,46.49547,11.33997,Bolzano/Bozen,Bolzano/Bozen,traffic,urban,41.2,,42.0,,2026-12-11T04:00Z
+IT1346A,37.091295,15.285297,Siracusa,Siracusa,traffic,urban,,,9.2,,2026-12-11T04:00Z
+IT1348A,37.067768,15.285331,Siracusa,Siracusa,traffic,urban,,,10.7,,2026-12-11T04:00Z
+IT1361A,43.83972,13.01861,Fano,Pesaro e Urbino,traffic,urban,,32.9,33.1,,2026-12-11T05:00Z
+IT1365A,42.58194,12.62361,Terni,Terni,background,urban,,,15.6,40.2,2026-12-11T05:00Z
+IT1375A,39.443611,9.015278,Nuraminis,Cagliari,background,rural,,,4.6,,2026-12-11T01:00Z
+IT1388A,45.41083,10.69194,Ponti sul Mincio,Mantova,background,suburban,61.8,50.2,19.0,1.5,2026-12-11T04:00Z
+IT1409A,43.71389,10.41056,Pisa,Pisa,traffic,urban,,,24.8,,2026-12-11T05:00Z
+IT1440A,37.093973,15.208712,Siracusa,Siracusa,background,suburban,,,2.0,,2026-12-11T04:00Z
+IT1449A,38.174624,15.271443,San Filippo del Mela,Messina,background,suburban,7.4,,1.4,72.1,2026-12-11T04:00Z
+IT1451A,44.662222,11.639444,Molinella,Bologna,background,rural,,,11.0,0.0,2026-12-11T04:00Z
+IT1459A,45.5828871,8.83449244,Busto Arsizio,Varese,background,suburban,57.6,,19.0,1.2,2026-12-11T04:00Z
+IT1463A,45.6205826,9.6115435,Osio Sotto,Bergamo,background,suburban,58.2,,37.2,2.1,2026-12-11T04:00Z
+IT1464A,45.4975,9.556389,Casirate d'Adda,Bergamo,background,rural,,,22.4,0.6,2026-12-11T05:00Z
+IT1475A,45.6242076,13.78026035,Trieste,Trieste,industrial,suburban,,,19.7,,2026-12-11T05:00Z
+IT1486A,41.08444,14.34472,Caserta,Caserta,traffic,urban,27.1,21.2,10.2,10.6,2026-12-11T04:00Z
+IT1488A,41.04592,14.37809,Maddaloni,Caserta,traffic,suburban,58.6,39.5,18.4,2.1,2026-12-11T04:00Z
+IT1491A,40.85361,14.27167,Napoli,Napoli,traffic,urban,55.9,,18.9,,2026-12-11T04:00Z
+IT1493A,40.86427,14.34108,Napoli,Napoli,traffic,suburban,62.4,44.9,21.8,,2026-12-11T04:00Z
+IT1495A,40.87234,14.27547,Napoli,Napoli,traffic,urban,,,17.6,,2026-12-11T04:00Z
+IT1496A,40.84936,14.23111,Napoli,Napoli,traffic,urban,30.7,,10.5,,2026-12-11T04:00Z
+IT1497A,40.86369,14.25451,Napoli,Napoli,background,urban,19.2,14.5,5.1,32.2,2026-12-11T04:00Z
+IT1504A,40.68389,14.76972,Salerno,Salerno,traffic,urban,33.9,25.9,13.8,,2026-12-11T04:00Z
+IT1509A,45.4097,8.7861,Cerano,Novara,background,suburban,,,35.0,,2026-12-11T05:00Z
+IT1510A,45.9303,8.5655,Verbania,Verbano-Cusio-Ossola,background,urban,,,29.0,5.0,2026-12-11T05:00Z
+IT1519A,44.4122,8.1695,Saliceto,Cuneo,background,rural,,,10.0,7.0,2026-12-11T05:00Z
+IT1523A,44.9089,8.2055,Asti,Asti,background,urban,,,32.0,2.0,2026-12-11T05:00Z
+IT1524A,44.7037,8.0333,Alba,Cuneo,background,urban,,,23.0,2.0,2026-12-11T05:00Z
+IT1529A,44.3818,7.5382,Cuneo,Cuneo,background,urban,,,26.0,16.0,2026-12-11T05:00Z
+IT1532A,45.7132,8.2835,Borgosesia,Vercelli,background,urban,,,17.0,1.0,2026-12-11T05:00Z
+IT1533A,45.3284,8.4151,Vercelli,Vercelli,traffic,urban,54.8,39.1,26.0,,2026-12-11T05:00Z
+IT1551A,43.75694,11.19278,Scandicci,Firenze,background,urban,,,40.4,,2026-12-11T05:00Z
+IT1552A,38.121681,13.329306,Palermo,Palermo,traffic,urban,,,47.9,,2026-12-11T05:00Z
+IT1553A,43.91611,11.00694,Montale,Pistoia,background,rural,,,30.9,3.1,2026-12-11T04:00Z
+IT1557A,43.52,10.321667,Livorno,Livorno,background,urban,,,17.7,,2026-12-11T05:00Z
+IT1560A,43.55472,10.32972,Livorno,Livorno,traffic,urban,,,20.9,,2026-12-11T05:00Z
+IT1566A,37.075831,15.278581,Siracusa,Siracusa,traffic,urban,,,9.2,,2026-12-11T04:00Z
+IT1571A,43.94083,10.90528,Pistoia,Pistoia,background,urban,,,40.9,,2026-12-11T04:00Z
+IT1576A,39.203333,8.386111,Portoscuso,Sulcis Iglesiente,background,suburban,,,0.4,,2026-12-11T01:00Z
+IT1578A,43.89333,12.91889,Pesaro,Pesaro e Urbino,background,suburban,,28.0,17.2,17.0,2026-12-11T05:00Z
+IT1586A,40.62541,15.811729,Potenza,Potenza,industrial,suburban,,,,82.0,2026-12-11T05:00Z
+IT1588A,45.816944,8.820278,Varese,Varese,traffic,urban,,,44.7,,2026-12-11T04:00Z
+IT1592A,42.7625,11.11,Grosseto,Grosseto,traffic,urban,,,20.7,,2026-12-11T05:00Z
+IT1593A,42.77861,11.11917,Grosseto,Grosseto,background,urban,,,9.0,,2026-12-11T05:00Z
+IT1598A,41.62833,15.90944,Manfredonia,Foggia,traffic,suburban,12.6,,7.0,,2026-12-11T03:00Z
+IT1601A,41.66528,15.945,Monte Sant'Angelo,Foggia,background,rural,0.9,,5.5,68.3,2026-12-11T05:00Z
+IT1603A,41.200278,16.605,Molfetta,Bari,traffic,urban,,,7.1,,2026-12-11T04:00Z
+IT1606A,41.113611,16.888056,Bari,Bari,traffic,urban,,,5.5,,2026-12-11T05:00Z
+IT1607A,40.52611,17.17361,Statte,Taranto,traffic,suburban,,,4.6,,2026-12-11T01:00Z
+IT1608A,40.5625,17.20333,Statte,Taranto,industrial,suburban,,,8.0,,2026-12-11T05:00Z
+IT1609A,40.52111,17.2536,Taranto,Taranto,industrial,suburban,,,5.5,,2026-12-11T04:00Z
+IT1610A,40.42333,17.22528,Taranto,Taranto,background,urban,,,4.0,51.1,2026-12-11T05:00Z
+IT1611A,40.48861,17.22583,Taranto,Taranto,industrial,suburban,,,21.4,,2026-12-11T02:00Z
+IT1613A,40.4605556,17.26333,Taranto,Taranto,traffic,urban,,,10.9,,2026-12-11T05:00Z
+IT1614A,40.41194,17.28389,Taranto,Taranto,background,urban,27.4,,5.9,51.1,2026-12-11T05:00Z
+IT1617A,40.42333,17.84639,San Pancrazio Salentino,Brindisi,background,suburban,,,13.2,,2026-12-11T02:00Z
+IT1618A,40.6341667,17.94777,Brindisi,Brindisi,traffic,urban,,,8.0,,2026-12-11T04:00Z
+IT1621A,41.123333,16.873333,Bari,Bari,traffic,urban,,,5.7,,2026-12-11T05:00Z
+IT1624A,41.100556,16.859722,Bari,Bari,background,urban,18.2,,14.9,66.7,2026-12-11T05:00Z
+IT1644A,43.86889,10.45361,Lucca,Lucca,background,rural,,,15.2,24.0,2026-12-11T04:00Z
+IT1646A,45.0819919,9.71389,San Rocco al Porto,Lodi,background,suburban,,,38.8,,2026-12-11T04:00Z
+IT1648A,45.72722,9.12583,Cantù,Como,background,suburban,,,30.1,1.8,2026-12-11T05:00Z
+IT1650A,45.626944,9.024167,Saronno,Varese,background,urban,,,38.5,3.5,2026-12-11T05:00Z
+IT1654A,43.87278,11.09194,Prato,Prato,background,urban,,,43.0,,2026-12-11T04:00Z
+IT1657A,40.48556,18.00556,San Pietro Vernotico,Brindisi,industrial,suburban,,,16.1,,2026-12-11T02:00Z
+IT1658A,40.48806,18.05361,Torchiarolo,Brindisi,industrial,suburban,,,6.3,,2026-12-11T05:00Z
+IT1660A,40.49444,17.23306,Taranto,Taranto,industrial,suburban,,,17.6,,2026-12-11T02:00Z
+IT1663A,40.56556,17.80833,Mesagne,Brindisi,background,suburban,,,5.5,,2026-12-11T05:00Z
+IT1664A,40.41852,17.96447,Guagnano,Lecce,background,suburban,,,7.1,,2026-12-11T05:00Z
+IT1665A,40.45889,18.11611,Lecce,Lecce,background,rural,,,8.8,41.4,2026-12-11T05:00Z
+IT1666A,40.40444,18.02972,Campi Salentina,Lecce,background,suburban,51.9,,31.4,,2026-12-11T02:00Z
+IT1670A,44.139167,12.239167,Cesena,Forlì-Cesena,background,urban,,,37.0,,2026-12-11T04:00Z
+IT1672A,44.299722,10.430278,Villa Minozzo,Reggio nell'Emilia,background,rural,,,1.1,83.0,2026-12-11T04:00Z
+IT1674A,40.643893,15.872893,Potenza,Potenza,industrial,suburban,,,0.6,67.9,2026-12-11T05:00Z
+IT1676A,45.4403,8.6197,Novara,Novara,traffic,urban,,,39.0,,2026-12-11T05:00Z
+IT1679A,40.53778,17.42389,Grottaglie,Taranto,background,suburban,33.5,,9.6,37.5,2026-12-11T03:00Z
+IT1680A,40.70083,17.33194,Martina Franca,Taranto,traffic,urban,,,8.0,,2026-12-11T03:00Z
+IT1681A,43.66028,11.90167,Chitignano,Arezzo,background,rural,,,3.8,48.4,2026-12-11T05:00Z
+IT1687A,40.34627,18.09507,Arnesano,Lecce,background,suburban,59.0,,,6.4,2026-12-11T05:00Z
+IT1692A,45.47833,9.23583,Milano,Milano,background,urban,,,38.6,3.5,2026-12-11T05:00Z
+IT1696A,46.43483,11.34014,Laives/Leifers,Bolzano/Bozen,background,suburban,,26.3,,2.3,2026-12-11T04:00Z
+IT1701A,40.63806,17.93833,Brindisi,Brindisi,traffic,suburban,,,8.4,,2026-12-11T05:00Z
+IT1702A,40.65083,17.94361,Brindisi,Brindisi,background,suburban,,,18.0,31.9,2026-12-11T02:00Z
+IT1704A,40.62028,17.97806,Brindisi,Brindisi,industrial,suburban,,,9.8,,2026-12-11T02:00Z
+IT1718A,37.515808,15.097211,Catania,Catania,traffic,urban,,,22.8,,2026-12-11T04:00Z
+IT1728A,42.55222,12.65167,Terni,Terni,background,urban,,,13.9,,2026-12-11T05:00Z
+IT1734A,45.84083,9.34889,Valmadrera,Lecco,background,suburban,47.0,,44.8,1.5,2026-12-11T05:00Z
+IT1735A,45.000278,9.009444,Voghera,Pavia,background,urban,56.2,,39.3,6.0,2026-12-11T05:00Z
+IT1737A,45.515278,10.219444,Brescia,Brescia,background,urban,,,42.4,1.9,2026-12-11T03:00Z
+IT1739A,45.142222,10.045833,Cremona,Cremona,background,urban,,,32.0,3.1,2026-12-11T05:00Z
+IT1740A,41.067055,15.722746,Melfi,Potenza,industrial,rural,,,7.2,69.3,2026-12-11T05:00Z
+IT1741A,40.485846,16.496209,Ferrandina,Matera,industrial,rural,,,10.7,11.0,2026-12-11T05:00Z
+IT1742A,40.314068,15.90458,Viggiano,Potenza,industrial,rural,,,2.5,79.8,2026-12-11T05:00Z
+IT1743A,45.58111,9.27444,Monza,Monza e della Brianza,background,urban,,,45.2,2.4,2026-12-11T05:00Z
+IT1744A,40.686653,16.547146,Matera,Matera,industrial,suburban,,,33.5,42.2,2026-12-11T05:00Z
+IT1746A,45.114444,8.875,Ferrera Erbognone,Pavia,industrial,rural,,,36.3,6.3,2026-12-11T04:00Z
+IT1753A,41.557778,14.663333,Campobasso,Campobasso,traffic,urban,,,15.0,,2026-12-11T06:00Z
+IT1766A,39.71376,16.19397,Firmo,Cosenza,industrial,rural-nearcity,,,4.3,75.4,2026-12-11T04:00Z
+IT1771A,44.65061,10.90633,Modena,Modena,background,urban,,,34.0,0.0,2026-12-11T04:00Z
+IT1773A,43.46806,12.95222,Genga,Ancona,background,rural-regional,12.0,9.0,3.7,63.6,2026-12-11T05:00Z
+IT1788A,45.4512,7.878,Ivrea,Torino,background,suburban,,,22.0,2.0,2026-12-11T05:00Z
+IT1792A,45.528056,9.503333,Cassano d'Adda,Milano,traffic,urban,,,35.1,,2026-12-11T04:00Z
+IT1794A,38.205556,15.310064,Pace del Mela,Messina,background,urban,,,3.9,,2026-12-11T04:00Z
+IT1795A,43.285,13.42861,Macerata,Macerata,background,suburban,,,19.3,47.4,2026-12-11T04:00Z
+IT1796A,43.33556,13.67472,Civitanova Marche,Macerata,background,rural,16.0,,7.5,68.0,2026-12-11T05:00Z
+IT1798A,41.554167,14.674722,Campobasso,Campobasso,background,urban,,,23.5,44.5,2026-12-11T05:00Z
+IT1799A,41.566944,14.672778,Campobasso,Campobasso,background,urban,,,11.0,81.8,2026-12-11T06:00Z
+IT1800A,42.00111,14.99361,Termoli,Campobasso,traffic,urban,13.4,8.6,5.5,,2026-12-11T06:00Z
+IT1801A,41.998056,14.993333,Termoli,Campobasso,traffic,urban,,,9.0,73.5,2026-12-11T06:00Z
+IT1802A,41.59722,14.23361,Isernia,Isernia,traffic,urban,,,14.9,,2026-12-11T05:00Z
+IT1804A,41.48417,14.04722,Venafro,Isernia,traffic,urban,80.5,72.2,15.1,,2026-12-11T06:00Z
+IT1806A,41.418889,14.525556,Guardiaregia,Campobasso,background,rural,,,2.5,84.9,2026-12-11T05:00Z
+IT1812A,45.913056,9.496944,Moggio,Lecco,background,rural,,,1.8,69.9,2026-12-11T05:00Z
+IT1817A,40.95667,17.29028,Monopoli,Bari,traffic,suburban,,,12.7,,2026-12-10T23:00Z
+IT1818A,40.82778,16.56028,Altamura,Bari,traffic,suburban,,,9.1,52.6,2026-12-11T05:00Z
+IT1819A,44.078333,10.097222,Carrara,Massa-Carrara,background,urban,,,10.2,,2026-12-11T05:00Z
+IT1822A,41.23167,16.29167,Andria,Barletta-Andria-Trani,traffic,urban,,,6.7,,2026-12-11T05:00Z
+IT1823A,40.95333,16.91972,Casamassima,Bari,background,suburban,,,4.4,47.1,2026-12-11T05:00Z
+IT1826A,45.86375,9.39995,Lecco,Lecco,background,urban,,,50.1,1.7,2026-12-11T04:00Z
+IT1827A,43.61167,13.50861,Ancona,Ancona,background,urban,22.5,17.2,6.5,32.3,2026-12-11T05:00Z
+IT1829A,38.198256,15.552935,Messina,Messina,traffic,urban,,,38.2,,2026-12-11T05:00Z
+IT1830A,44.9203,8.6232,Alessandria,Alessandria,background,urban,62.4,54.5,37.0,0.0,2026-12-11T05:00Z
+IT1834A,41.910268,12.548854,Roma,Roma,traffic,urban,,,20.0,,2026-12-11T05:00Z
+IT1835A,41.947654,12.533667,Roma,Roma,background,urban,,,15.0,42.0,2026-12-11T05:00Z
+IT1836A,41.906356,12.447588,Roma,Roma,background,urban,,,37.0,6.0,2026-12-11T05:00Z
+IT1837A,41.863993,12.46957,Roma,Roma,traffic,urban,,,36.0,,2026-12-11T05:00Z
+IT1841A,41.797881,12.607028,Ciampino,Roma,traffic,urban,,,20.0,,2026-12-11T05:00Z
+IT1842A,42.90056,13.33667,Montemonaco,Ascoli Piceno,background,rural-regional,13.1,2.8,3.0,0.2,2026-12-11T05:00Z
+IT1843A,42.84861,13.61944,Ascoli Piceno,Ascoli Piceno,background,urban,,,24.6,13.0,2026-12-11T05:00Z
+IT1847A,45.0348,6.8359,Oulx,Torino,traffic,suburban,,,0.0,,2026-12-11T05:00Z
+IT1859A,46.10434,11.11023,Trento,Trento,traffic,urban,53.9,,41.5,,2026-12-11T05:00Z
+IT1860A,42.73972,12.73722,Spoleto,Perugia,background,urban,,,7.0,,2026-12-11T05:00Z
+IT1863A,41.759444,14.208889,Vastogirardi,Isernia,background,rural,,,0.7,80.8,2026-12-11T06:00Z
+IT1865A,44.99694,11.07083,Schivenoglia,Mantova,background,rural,,,23.3,0.7,2026-12-11T05:00Z
+IT1868A,45.160556,10.795556,Mantova,Mantova,background,urban,66.6,57.2,34.5,0.5,2026-12-11T04:00Z
+IT1869A,45.16444,10.78194,Mantova,Mantova,traffic,urban,72.2,,32.8,,2026-12-11T05:00Z
+IT1873A,45.61667,8.75,Ferno,Varese,background,urban,,,25.5,4.5,2026-12-11T05:00Z
+IT1874A,45.28111,8.75472,Parona,Pavia,background,urban,61.3,43.0,26.5,,2026-12-11T05:00Z
+IT1876A,45.683333,9.466667,Calusco d'Adda,Bergamo,background,suburban,49.6,27.8,31.4,4.2,2026-12-11T05:00Z
+IT1877A,45.0419,7.6259,Torino,Torino,background,urban,70.2,55.1,41.0,6.0,2026-12-11T05:00Z
+IT1878A,45.3189,8.4024,Vercelli,Vercelli,background,suburban,,,19.0,3.0,2026-12-11T05:00Z
+IT1888A,38.050162,13.11859,Partinico,Palermo,background,urban,,,2.8,73.3,2026-12-11T05:00Z
+IT1889A,37.977911,13.687987,Termini Imerese,Palermo,background,urban,,,1.6,75.5,2026-12-11T04:00Z
+IT1890A,37.564125,14.281463,Enna,Enna,background,urban,,,0.6,91.9,2026-12-11T04:00Z
+IT1894A,42.99222,13.78472,Ripatransone,Ascoli Piceno,background,rural-regional,,8.1,,,2026-12-11T05:00Z
+IT1897A,41.046003,15.787626,Lavello,Potenza,industrial,urban,,,1.1,81.6,2026-12-11T05:00Z
+IT1899A,37.515714,15.010788,Misterbianco,Catania,background,urban,,,33.5,19.6,2026-12-11T04:00Z
+IT1900A,42.95167,12.70778,Foligno,Perugia,traffic,urban,,,12.0,,2026-12-11T05:00Z
+IT1902A,43.06694,12.46806,Torgiano,Perugia,background,rural,,,7.2,30.4,2026-12-11T05:00Z
+IT1903A,44.8942,8.1975,Asti,Asti,traffic,urban,,,22.0,,2026-12-11T05:00Z
+IT1904A,44.7633,9.0524,Dernice,Alessandria,background,rural,,,14.0,57.0,2026-12-11T05:00Z
+IT1906A,41.893971,12.475387,Roma,Roma,background,urban,,,33.0,13.0,2026-12-11T05:00Z
+IT1908A,44.095833,12.4025,Savignano sul Rubicone,Forlì-Cesena,background,suburban,,,34.0,3.0,2026-12-11T04:00Z
+IT1910A,44.926111,10.370833,Colorno,Parma,background,suburban,,,29.0,3.0,2026-12-11T04:00Z
+IT1911A,44.6575,10.288889,Langhirano,Parma,background,rural,,,34.0,5.0,2026-12-11T04:00Z
+IT1914A,44.873056,10.663889,Guastalla,Reggio nell'Emilia,background,rural,,,23.0,4.0,2026-12-11T04:00Z
+IT1915A,43.932778,12.6275,San Clemente,Rimini,background,rural,,,4.0,71.0,2026-12-11T04:00Z
+IT1916A,44.013056,12.42,Verucchio,Rimini,background,suburban,,,18.0,34.0,2026-12-11T04:00Z
+IT1917A,44.738333,11.299722,Cento,Ferrara,background,suburban,,,30.0,1.0,2026-12-11T04:00Z
+IT1918A,44.825,11.649722,Ferrara,Ferrara,background,urban,,,30.0,3.0,2026-12-11T04:00Z
+IT1919A,44.741667,11.942222,Ostellato,Ferrara,background,rural,,,32.0,2.0,2026-12-11T04:00Z
+IT1920A,44.54121,10.8189,Fiorano Modenese,Modena,traffic,urban,,,40.0,,2026-12-11T04:00Z
+IT1921A,44.92784,11.17795,Mirandola,Modena,background,rural,,,29.0,0.0,2026-12-11T04:00Z
+IT1923A,45.04889,9.69333,Piacenza,Piacenza,traffic,urban,,,39.0,,2026-12-11T04:00Z
+IT1924A,44.989444,10.019167,Besenzone,Piacenza,background,rural,,,37.0,1.0,2026-12-11T04:00Z
+IT1927A,44.526485,11.981381,Alfonsine,Ravenna,background,rural,,,18.0,2.0,2026-12-11T04:00Z
+IT1928A,44.283889,12.332222,Cervia,Ravenna,background,suburban,,,20.0,0.0,2026-12-11T04:00Z
+IT1930A,46.19684,11.11343,Mezzolombardo,Trento,background,rural,,,,4.2,2026-12-11T05:00Z
+IT1932A,40.36444,18.17306,Lecce,Lecce,traffic,urban,,27.4,14.9,,2026-12-11T03:00Z
+IT1938A,39.3134,16.24517,Cosenza,Cosenza,background,urban,,,6.6,58.8,2026-12-11T05:00Z
+IT1940A,38.22976,16.25518,Locri,Reggio Calabria,background,urban,,,2.7,67.2,2026-12-11T05:00Z
+IT1942A,42.67056,11.09417,Grosseto,Grosseto,background,rural,,,3.0,62.7,2026-12-11T04:00Z
+IT1947A,39.066667,9.008889,Sarroch,Cagliari,background,urban,,,0.5,,2026-12-11T01:00Z
+IT1948A,44.808,8.3103,Vinchio,Asti,background,rural,,,36.0,2.0,2026-12-11T05:00Z
+IT1953A,40.16805,18.17361,Galatina,Lecce,industrial,suburban,,,16.4,22.7,2026-12-11T03:00Z
+IT1961A,46.3148,8.2559,Baceno,Verbano-Cusio-Ossola,background,rural,,,1.0,84.0,2026-12-11T05:00Z
+IT1962A,41.478889,14.033333,Venafro,Isernia,background,urban,,,32.0,2.7,2026-12-11T06:00Z
+IT1963A,45.4302,7.2454,Ceresole Reale,Torino,background,rural,,,1.0,85.0,2026-12-11T05:00Z
+IT1964A,45.235,9.66694,Bertonico,Lodi,background,rural,53.7,,26.8,2.0,2026-12-11T04:00Z
+IT1965A,45.3027868,9.49528589,Lodi,Lodi,background,urban,,,32.7,1.7,2026-12-11T05:00Z
+IT1967A,46.16861,9.88028,Sondrio,Sondrio,background,urban,,,26.2,1.2,2026-12-11T05:00Z
+IT1975A,45.038333,9.669167,Piacenza,Piacenza,background,urban,,,34.0,2.0,2026-12-11T04:00Z
+IT1989A,38.10591,15.64524,Reggio di Calabria,Reggio Calabria,traffic,urban,,,27.0,,2026-12-11T04:00Z
+IT1993A,39.260556,9.136389,Monserrato,Cagliari,background,urban,,,2.4,28.0,2026-12-11T01:00Z
+IT1996A,40.256389,8.773056,Macomer,Nuoro,background,rural-nearcity,,,0.1,,2026-12-11T01:00Z
+IT1997A,38.190608,15.249112,Milazzo,Messina,background,suburban,,,6.0,58.2,2026-12-11T04:00Z
+IT2001A,44.7061,7.8431,Bra,Cuneo,traffic,urban,55.1,40.9,27.0,,2026-12-11T05:00Z
+IT2003A,41.31667,16.28611,Barletta,Barletta-Andria-Trani,background,urban,,,12.6,41.1,2026-12-11T05:00Z
+IT2004A,43.10444,12.37472,Perugia,Perugia,traffic,urban,,,9.5,,2026-12-11T05:00Z
+IT2005A,40.9275,9.491667,Olbia,Gallura Nord-Est Sardegna,background,suburban,,,,49.8,2026-12-11T01:00Z
+IT2008A,39.885278,8.605278,Santa Giusta,Oristano,background,urban,,,1.2,,2026-12-11T01:00Z
+IT2009A,40.72444,8.57611,Sassari,Sassari,background,urban,,,2.6,,2026-12-11T01:00Z
+IT2010A,40.831389,8.405278,Porto Torres,Sassari,background,urban,,,1.0,,2026-12-11T01:00Z
+IT2011A,39.8425,9.216389,Seulo,Nuoro,background,rural-remote,,,,48.8,2026-12-11T01:00Z
+IT2012A,41.874783,12.34559,Roma,Roma,background,suburban,,,41.0,2.0,2026-12-11T02:00Z
+IT2013A,41.639609,13.348977,Frosinone,Frosinone,background,urban,,,25.0,18.0,2026-12-11T05:00Z
+IT2014A,46.015833,9.286111,Perledo,Lecco,background,rural,,,47.3,13.3,2026-12-11T05:00Z
+IT2018A,40.5275,17.5875,Francavilla Fontana,Brindisi,traffic,suburban,56.6,,48.2,,2026-12-11T00:00Z
+IT2019A,41.45389,15.54778,Foggia,Foggia,background,urban,,,9.8,,2026-12-11T05:00Z
+IT2021A,40.59194,17.11583,Massafra,Taranto,traffic,urban,,,11.7,,2026-12-11T05:00Z
+IT2023A,42.736572,11.87643,Acquapendente,Viterbo,background,rural,,,4.0,43.0,2026-12-11T05:00Z
+IT2026A,38.39986,16.07022,Polistena,Reggio Calabria,industrial,suburban,,,27.5,15.3,2026-12-10T23:00Z
+IT2027A,43.9275,12.224722,Sogliano al Rubicone,Forlì-Cesena,background,rural,,,1.0,72.0,2026-12-11T04:00Z
+IT2028A,38.10495,15.63879,Reggio di Calabria,Reggio Calabria,background,urban,,,4.2,48.2,2026-12-11T03:00Z
+IT2030A,37.055867,14.297144,Gela,Caltanissetta,background,suburban,,,5.4,,2026-12-11T04:00Z
+IT2031A,39.06808,17.11417,Crotone,Crotone,background,urban,,,15.7,27.0,2026-12-11T05:00Z
+IT2032A,43.47278,11.14194,Poggibonsi,Siena,background,urban,,,13.1,,2026-12-11T05:00Z
+IT2033A,36.917119,14.734022,Ragusa,Ragusa,background,suburban,,,7.6,70.3,2026-12-11T04:00Z
+IT2036A,36.926331,14.714509,Ragusa,Ragusa,background,urban,,,6.4,,2026-12-11T04:00Z
+IT2040A,39.232778,9.188056,Quartu Sant'Elena,Cagliari,background,urban,,,5.9,40.7,2026-12-11T01:00Z
+IT2044A,40.35194,18.17667,Lecce,Lecce,traffic,urban,,,23.9,,2026-12-11T05:00Z
+IT2049A,39.286389,9.011389,Assemini,Cagliari,background,urban,,,22.7,,2026-12-11T01:00Z
+IT2051A,41.076944,16.865833,Bari,Bari,background,suburban,,,0.3,,2026-12-11T05:00Z
+IT2052A,37.529257,15.081122,Catania,Catania,background,urban,,,7.5,54.6,2026-12-11T04:00Z
+IT2056A,39.235833,9.115,Cagliari,Cagliari,traffic,urban,,,14.3,37.0,2026-12-11T01:00Z
+IT2058A,41.1347,16.84526,Bari,Bari,background,suburban,,,8.9,52.3,2026-12-11T05:00Z
+IT2059A,40.553333,8.324722,Alghero,Sassari,background,urban,,,,50.8,2026-12-11T01:00Z
+IT2061A,43.73056,12.63639,Urbino,Pesaro e Urbino,background,suburban,12.6,,4.9,70.0,2026-12-11T05:00Z
+IT2062A,45.64389,9.61472,Dalmine,Bergamo,background,urban,,,41.8,,2026-12-11T05:00Z
+IT2063A,45.148333,9.940278,Spinadesco,Cremona,industrial,rural,,,34.8,2.5,2026-12-11T05:00Z
+IT2064A,43.273889,12.611667,Gubbio,Perugia,industrial,suburban,,,8.6,,2026-12-11T05:00Z
+IT2066A,43.358333,12.557222,Gubbio,Perugia,industrial,suburban,,,5.5,,2026-12-11T05:00Z
+IT2067A,43.317778,12.618611,Gubbio,Perugia,industrial,suburban,,,2.6,,2026-12-11T05:00Z
+IT2073A,44.53944,10.79139,Sassuolo,Modena,background,urban,,,29.0,1.0,2026-12-11T04:00Z
+IT2075A,44.5,11.286111,Bologna,Bologna,background,suburban,,,34.0,4.0,2026-12-11T04:00Z
+IT2078A,38.8705,16.66921,Simeri Crichi,Catanzaro,industrial,rural-nearcity,,,3.1,60.6,2026-12-11T04:00Z
+IT2079A,45.304444,8.845833,Vigevano,Pavia,background,urban,47.0,,25.6,,2026-12-11T05:00Z
+IT2086A,39.33893,16.24334,Rende,Cosenza,traffic,urban,,,7.5,,2026-12-11T04:00Z
+IT2087A,38.95955,16.29517,Lamezia Terme,Catanzaro,background,suburban,,,2.3,42.1,2026-12-11T05:00Z
+IT2088A,39.07973,17.12285,Crotone,Crotone,traffic,urban,,,85.8,,2026-12-10T20:00Z
+IT2089A,38.918288,16.57925,Catanzaro,Catanzaro,background,urban,,,1.5,67.1,2026-12-11T05:00Z
+IT2091A,38.86898,16.60832,Catanzaro,Catanzaro,traffic,urban,,,17.5,,2026-12-11T03:00Z
+IT2092A,38.6758,16.09825,Vibo Valentia,Vibo Valentia,traffic,urban,,,57.3,,2026-12-10T22:00Z
+IT2093A,38.66458,16.08024,Vibo Valentia,Vibo Valentia,background,urban,,,1.8,74.4,2026-12-11T05:00Z
+IT2094A,38.39092,16.23452,Mammola,Reggio Calabria,background,rural-regional,,,1.1,66.3,2026-12-11T05:00Z
+IT2096A,46.49917,11.34197,Bolzano/Bozen,Bolzano/Bozen,background,urban,,,42.0,0.8,2026-12-11T04:00Z
+IT2097A,44.15,10.926111,Alto Reno Terme,Bologna,background,rural,,,3.0,62.0,2026-12-11T04:00Z
+IT2098A,45.60222,9.27611,Monza,Monza e della Brianza,background,suburban,,,34.7,3.4,2026-12-11T05:00Z
+IT2100A,43.133056,12.205833,Magione,Perugia,background,suburban,,,8.4,40.0,2026-12-11T05:00Z
+IT2101A,45.0028,7.8375,Chieri,Torino,background,suburban,,,26.0,9.0,2026-12-11T05:00Z
+IT2102A,45.8988,8.4157,Omegna,Verbano-Cusio-Ossola,traffic,urban,41.7,34.7,32.0,,2026-12-11T05:00Z
+IT2104A,45.6642,8.1598,Valdilana,Biella,background,suburban,,,12.0,40.0,2026-12-11T05:00Z
+IT2105A,43.456944,12.245833,Città di Castello,Perugia,background,urban,,,10.7,,2026-12-11T05:00Z
+IT2109A,42.551944,12.419722,Amelia,Terni,background,urban,,,6.8,,2026-12-11T05:00Z
+IT2110A,39.48963,16.3868,Acri,Cosenza,background,urban,,,8.2,36.8,2026-12-11T05:00Z
+IT2111A,39.07497,16.23145,Martirano Lombardo,Catanzaro,traffic,urban,,,22.0,,2026-12-11T05:00Z
+IT2112A,39.18752,17.01034,Rocca di Neto,Crotone,background,suburban,,,5.1,23.3,2026-12-11T05:00Z
+IT2113A,42.737222,12.136667,Orvieto,Terni,background,suburban,,,5.9,46.4,2026-12-11T05:00Z
+IT2114A,43.3675,12.546944,Gubbio,Perugia,industrial,suburban,,,43.0,,2026-12-11T05:00Z
+IT2115A,45.85693,12.9259,Morsano al Tagliamento,Pordenone,background,suburban,47.9,,,1.2,2026-12-11T05:00Z
+IT2116A,45.2948,8.0434,Cigliano,Vercelli,traffic,rural,54.9,40.8,24.0,,2026-12-11T05:00Z
+IT2117A,45.1763,7.7116,Leini,Torino,background,suburban,,,28.0,1.0,2026-12-11T05:00Z
+IT2118A,44.4018,7.8146,Mondovì,Cuneo,traffic,urban,,,25.0,,2026-12-11T05:00Z
+IT2121A,45.6894,8.4584,Borgomanero,Novara,traffic,urban,57.3,52.6,29.0,,2026-12-11T05:00Z
+IT2128A,46.1276,8.2921,Domodossola,Verbano-Cusio-Ossola,background,suburban,,,32.0,2.0,2026-12-11T05:00Z
+IT2129A,45.80518,13.52205,Monfalcone,Gorizia,background,urban,,,23.1,15.7,2026-12-11T05:00Z
+IT2130A,45.84299,13.54308,Doberdò del Lago-Doberdob,Gorizia,background,rural,31.8,,13.4,36.1,2026-12-11T05:00Z
+IT2131A,45.73162,13.48636,Grado,Gorizia,background,rural,,,18.6,6.3,2026-12-11T05:00Z
+IT2132A,45.83643,13.50112,Ronchi dei Legionari,Gorizia,background,rural,44.0,,29.8,3.1,2026-12-11T05:00Z
+IT2133A,45.79944,13.42333,Fiumicello Villa Vicentina,Udine,background,rural,42.6,,18.0,3.8,2026-12-11T05:00Z
+IT2134A,42.53417,12.52194,Narni,Terni,background,suburban,,,8.2,2.4,2026-12-11T05:00Z
+IT2137A,40.63139,17.95472,Brindisi,Brindisi,background,suburban,,,5.4,,2026-12-11T04:00Z
+IT2139A,40.64583,17.96055,Brindisi,Brindisi,industrial,suburban,,,27.9,51.7,2026-12-11T05:00Z
+IT2140A,46.07083,13.22972,Udine,Udine,traffic,urban,42.2,36.4,27.6,,2026-12-11T05:00Z
+IT2141A,41.63083,15.38667,San Severo,Foggia,background,rural,,,15.3,46.5,2026-12-11T05:00Z
+IT2142A,41.54666,15.44083,Lucera,Foggia,background,rural,,,5.0,69.6,2026-12-11T05:00Z
+IT2143A,40.96139,17.28417,Monopoli,Bari,traffic,suburban,,,10.6,,2026-12-11T05:00Z
+IT2144A,41.107778,16.766111,Modugno,Bari,industrial,suburban,22.6,17.6,13.4,56.2,2026-12-11T05:00Z
+IT2145A,41.08722,16.78167,Modugno,Bari,industrial,urban,20.7,,5.2,,2026-12-11T05:00Z
+IT2146A,41.11444,16.78778,Modugno,Bari,industrial,suburban,30.2,,64.6,,2026-12-11T05:00Z
+IT2148A,40.64917,17.5125,Ceglie Messapica,Brindisi,background,suburban,,15.8,4.5,,2026-12-11T04:00Z
+IT2149A,40.74278,17.41583,Cisternino,Brindisi,background,rural,,,4.4,49.8,2026-12-11T05:00Z
+IT2150A,40.40333,18.125,Surbo,Lecce,background,rural,,,27.4,,2026-12-10T23:00Z
+IT2151A,40.48944,18.04722,Torchiarolo,Brindisi,background,suburban,,16.2,8.4,,2026-12-11T05:00Z
+IT2152A,45.82199,13.2714,Torviscosa,Udine,background,suburban,,,28.7,,2026-12-11T05:00Z
+IT2153A,43.79306,11.09778,Signa,Firenze,background,urban,,,30.4,1.7,2026-12-11T05:00Z
+IT2154A,42.93194,10.52417,Piombino,Livorno,background,urban,,,9.6,,2026-12-11T05:00Z
+IT2156A,44.700278,10.622778,Reggio nell'Emilia,Reggio nell'Emilia,traffic,urban,,,34.0,,2026-12-11T04:00Z
+IT2158A,43.908056,12.401667,San Leo,Rimini,background,rural,,,1.0,76.0,2026-12-11T04:00Z
+IT2168A,45.0249,7.6491,Torino,Torino,background,urban,,,43.0,2.0,2026-12-11T05:00Z
+IT2169A,45.84208,13.30197,Bagnaria Arsa,Udine,background,rural,,,,3.6,2026-12-11T05:00Z
+IT2170A,45.81083,13.26222,Torviscosa,Udine,background,rural,,,21.0,0.9,2026-12-11T05:00Z
+IT2171A,42.094128,11.795408,Civitavecchia,Roma,traffic,urban,,,1.0,,2026-12-11T05:00Z
+IT2172A,42.099296,11.79834,Civitavecchia,Roma,traffic,urban,,,19.0,,2026-12-11T03:00Z
+IT2173A,41.223084,13.57049,Gaeta,Latina,background,urban,,,32.0,33.0,2026-12-11T05:00Z
+IT2174A,41.451131,12.891731,Latina,Latina,traffic,urban,,,23.0,,2026-12-11T05:00Z
+IT2175A,42.301812,12.413195,Civita Castellana,Viterbo,background,urban,,,10.0,,2026-12-11T05:00Z
+IT2177A,42.94444,13.87944,San Benedetto del Tronto,Ascoli Piceno,traffic,urban,,,14.9,,2026-12-11T05:00Z
+IT2182A,46.51005,13.47479,Malborghetto Valbruna,Udine,background,suburban,,,14.4,33.8,2026-12-11T05:00Z
+IT2183A,43.5689,10.3327,Livorno,Livorno,background,urban,,,26.2,,2026-12-11T03:00Z
+IT2184A,43.3378,11.325,Siena,Siena,traffic,urban,,,15.5,,2026-12-11T05:00Z
+IT2202A,40.288391,15.89143,Grumento Nova,Potenza,industrial,suburban,,,2.1,83.3,2026-12-11T05:00Z
+IT2203A,40.334862,15.900698,Viggiano,Potenza,industrial,rural,,,1.7,84.7,2026-12-11T05:00Z
+IT2204A,40.324234,15.867364,Viggiano,Potenza,industrial,rural,,,10.8,82.2,2026-12-11T05:00Z
+IT2205A,40.315619,15.9548,Viggiano,Potenza,industrial,rural,,,2.5,82.4,2026-12-11T05:00Z
+IT2206A,37.022486,14.344965,Gela,Caltanissetta,background,rural-nearcity,,,5.2,24.0,2026-12-11T04:00Z
+IT2207A,37.075693,14.223844,Gela,Caltanissetta,background,urban,,,4.9,45.7,2026-12-11T04:00Z
+IT2210A,40.83555,14.82459,Solofra,Avellino,industrial,suburban,43.9,37.9,5.5,,2026-12-11T04:00Z
+IT2211A,40.97971,14.401,Acerra,Napoli,industrial,suburban,,,10.4,,2026-12-11T04:00Z
+IT2212A,40.92431,14.48133,San Vitaliano,Napoli,background,urban,78.1,64.0,32.7,1.6,2026-12-11T04:00Z
+IT2213A,40.71099,14.70244,Cava de' Tirreni,Salerno,background,suburban,43.0,35.7,6.7,16.4,2026-12-11T04:00Z
+IT2214A,40.7404,14.64345,Nocera Inferiore,Salerno,traffic,urban,68.5,61.2,18.2,,2026-12-11T04:00Z
+IT2215A,41.14691,14.83614,Benevento,Benevento,background,suburban,30.4,,7.8,3.6,2026-12-11T04:00Z
+IT2216A,40.91463,14.29866,Casoria,Napoli,background,suburban,120.7,102.7,22.9,1.1,2026-12-11T04:00Z
+IT2217A,40.7606,14.43815,Torre Annunziata,Napoli,background,suburban,,,11.5,17.6,2026-12-11T04:00Z
+IT2218A,40.99052,14.42397,San Felice a Cancello,Caserta,traffic,suburban,53.7,39.4,9.5,7.5,2026-12-11T04:00Z
+IT2219A,40.94108,14.36981,Acerra,Napoli,background,urban,99.0,68.2,19.1,,2026-12-11T04:00Z
+IT2221A,40.84495,14.20567,Napoli,Napoli,industrial,urban,30.3,21.7,12.6,,2026-12-11T04:00Z
+IT2223A,40.8864,14.34998,Volla,Napoli,industrial,suburban,79.8,64.3,13.3,,2026-12-11T04:00Z
+IT2224A,40.99096,14.20275,Teverola,Caserta,industrial,suburban,97.6,,21.7,0.0,2026-12-11T04:00Z
+IT2225A,40.99513,14.28704,Orta di Atella,Caserta,industrial,suburban,65.6,,11.0,0.9,2026-12-11T04:00Z
+IT2226A,40.92087,14.38946,Pomigliano d'Arco,Napoli,industrial,suburban,66.8,54.2,10.1,,2026-12-11T04:00Z
+IT2227A,40.91882,14.78553,Avellino,Avellino,traffic,urban,21.9,15.0,1.3,,2026-12-11T04:00Z
+IT2228A,41.11575,14.77998,Benevento,Benevento,background,urban,61.8,52.9,8.8,0.9,2026-12-11T04:00Z
+IT2230A,44.92467,10.5172,Viadana,Mantova,background,urban,71.0,,35.3,3.9,2026-12-11T05:00Z
+IT2232A,45.5476,9.16698,Cormano,Milano,background,urban,,,33.3,4.9,2026-12-11T04:00Z
+IT2233A,45.73444,7.30433,Aosta,Valle d'Aosta/Vallée d'Aoste,background,urban,,,5.9,55.0,2026-12-11T05:00Z
+IT2239A,44.00555,10.55988,Bagni di Lucca,Lucca,background,urban,,,14.8,,2026-12-11T04:00Z
+IT2240A,43.83281,10.50048,Lucca,Lucca,background,urban,,,22.8,,2026-12-11T04:00Z
+IT2241A,44.0311,10.13276,Massa,Massa-Carrara,traffic,urban,,,12.2,,2026-12-11T05:00Z
+IT2242A,43.62303,11.46694,Figline e Incisa Valdarno,Firenze,background,urban,,,8.7,,2026-12-11T04:00Z
+IT2246A,41.774844,12.223404,Fiumicino,Roma,industrial,suburban,,,10.0,,2026-12-11T05:00Z
+IT2247A,41.768234,12.237041,Fiumicino,Roma,background,urban,,,11.0,53.0,2026-12-11T04:00Z
+IT2248A,42.137309,11.793172,Civitavecchia,Roma,background,rural,,,1.0,,2026-12-11T05:00Z
+IT2249A,42.159983,11.742706,Civitavecchia,Roma,background,rural,,,4.0,73.0,2026-12-11T05:00Z
+IT2251A,42.098837,11.817652,Civitavecchia,Roma,background,urban,,,2.0,,2026-12-11T05:00Z
+IT2252A,42.081792,11.809369,Civitavecchia,Roma,background,urban,,,0.0,,2026-12-11T05:00Z
+IT2253A,42.073612,11.815903,Civitavecchia,Roma,background,urban,,,1.0,,2026-12-11T05:00Z
+IT2254A,42.160966,11.900004,Allumiere,Roma,background,rural,,,5.0,65.0,2026-12-11T05:00Z
+IT2257A,42.268585,11.894315,Monte Romano,Viterbo,background,suburban,,,10.0,,2026-12-11T03:00Z
+IT2260A,45.64731,13.85497,Trieste,Trieste,background,rural-nearcity,21.8,,,30.0,2026-12-11T05:00Z
+IT2261A,45.65439,13.78895,Trieste,Trieste,traffic,urban,30.5,,16.1,,2026-12-11T05:00Z
+IT2262A,45.64232,13.75605,Trieste,Trieste,background,urban,,,19.3,,2026-12-11T05:00Z
+IT2264A,42.096873,11.788283,Civitavecchia,Roma,industrial,urban,,,3.0,,2026-12-11T05:00Z
+IT2265A,42.086777,11.806455,Civitavecchia,Roma,traffic,urban,,,9.0,75.0,2026-12-11T05:00Z
+IT2268A,40.61107,14.97584,Battipaglia,Salerno,background,urban,,,6.5,12.2,2026-12-11T04:00Z
+IT2270A,40.81588,14.34927,Portici,Napoli,background,urban,18.8,13.0,1.2,40.4,2026-12-11T04:00Z
+IT2271A,40.97548,14.2114,Aversa,Caserta,traffic,urban,,,25.8,,2026-12-11T04:00Z
+IT2272A,40.82291,14.12254,Pozzuoli,Napoli,background,urban,16.3,11.5,2.7,36.8,2026-12-11T04:00Z
+IT2273A,40.48701,15.52825,Polla,Salerno,industrial,suburban,17.4,15.5,18.1,,2026-12-11T04:00Z
+IT2275A,38.174341,15.546512,Messina,Messina,background,urban,,,19.0,23.7,2026-12-11T04:00Z
+IT2276A,41.15604,15.09675,Ariano Irpino,Avellino,background,urban,,,2.1,35.2,2026-12-11T04:00Z
+IT2277A,40.79889,14.17941,Napoli,Napoli,background,suburban,,,0.7,39.6,2026-12-11T04:00Z
+IT2279A,46.68756,11.63331,Bressanone/Brixen,Bolzano/Bozen,traffic,suburban,,,42.2,,2026-12-11T04:00Z
+IT2280A,45.64049,13.76608,Trieste,Trieste,background,urban,,,20.3,,2026-12-11T05:00Z
+IT2281A,37.307047,13.593963,Agrigento,Agrigento,background,suburban,,,0.9,63.7,2026-12-11T05:00Z
+IT2282A,45.4397,8.6204,Novara,Novara,background,urban,62.6,54.0,38.0,2.0,2026-12-11T05:00Z
+IT2283A,40.47059,15.29873,Ottati,Salerno,background,rural-regional,,,0.8,34.6,2026-12-11T04:00Z
+IT2284A,45.7324,7.32189,Aosta,Valle d'Aosta/Vallée d'Aoste,industrial,suburban,5.7,1.2,4.8,,2026-12-11T05:00Z
+IT2285A,46.26406,11.22324,Cortina sulla strada del vino/Kurtinig an der Weinstraße,Bolzano/Bozen,background,suburban,,,,1.7,2026-12-11T04:00Z
+IT2288A,38.231469,15.247567,Milazzo,Messina,background,urban,10.9,,3.3,64.1,2026-12-11T04:00Z
+IT2289A,43.605898,13.4923,Ancona,Ancona,industrial,urban,20.1,15.5,8.2,,2026-12-11T05:00Z
+IT2293A,45.80296,13.5445,Monfalcone,Gorizia,background,urban,,,30.0,,2026-12-11T05:00Z
+IT2297A,38.105096,13.34653,Palermo,Palermo,background,urban,,,3.7,65.7,2026-12-11T04:00Z
+IT2301A,45.50867,10.25637,Brescia,Brescia,background,urban,,55.4,36.7,,2026-12-11T01:00Z
+IT2305A,42.152861,11.9235,Tolfa,Roma,background,rural,,,5.0,,2026-12-11T05:00Z
+IT2306A,37.306413,13.589904,Agrigento,Agrigento,background,urban,,,0.8,74.7,2026-12-11T04:00Z
+IT2307A,37.29924,13.551601,Agrigento,Agrigento,background,suburban,,,1.9,50.1,2026-12-11T04:00Z
+IT2308A,38.086111,13.504103,Bagheria,Palermo,background,urban,,,3.2,,2026-12-11T04:00Z
+IT2309A,38.16029,15.231209,Barcellona Pozzo di Gotto,Messina,background,suburban,,,3.0,58.3,2026-12-11T04:00Z
+IT2310A,37.489848,14.05111,Caltanissetta,Caltanissetta,traffic,urban,,,25.5,,2026-12-11T05:00Z
+IT2311A,37.511594,15.075233,Catania,Catania,traffic,urban,,,17.7,,2026-12-11T04:00Z
+IT2312A,37.065105,14.261254,Gela,Caltanissetta,background,urban,,,3.8,28.3,2026-12-11T05:00Z
+IT2313A,35.502802,12.597921,Lampedusa e Linosa,Agrigento,background,rural-remote,,,1.2,79.8,2026-12-11T04:00Z
+IT2314A,36.729474,14.838651,Pozzallo,Ragusa,background,urban,,,3.6,55.2,2026-12-11T04:00Z
+IT2315A,37.578669,15.101062,San Giovanni la Punta,Catania,background,suburban,,,3.0,56.9,2026-12-11T04:00Z
+IT2316A,37.096276,15.131752,Solarino,Siracusa,background,suburban,,,0.6,61.0,2026-12-11T04:00Z
+IT2317A,37.085751,15.268014,Siracusa,Siracusa,background,suburban,,,3.3,,2026-12-11T03:00Z
+IT2318A,37.882476,12.71802,Trapani,Trapani,background,rural-regional,,,0.3,47.4,2026-12-11T04:00Z
+IT2324A,45.936478,13.616127,Gorizia,Gorizia,background,urban,,,32.1,1.8,2026-12-11T05:00Z

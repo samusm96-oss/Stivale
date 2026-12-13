@@ -1,4 +1,7 @@
 t,lat,lon,depth,mag,mt,luogo
+2026-12-13T11:20Z,38.687,16.364,37.8,3.1,ML,4 km N Torre di Ruggiero (CZ)
+2026-12-13T07:18Z,41.786,14.319,16.1,2.2,ML,5 km SW Agnone (IS)
+2026-12-13T04:33Z,43.217,10.944,8.2,2.2,ML,3 km E Castelnuovo di Val di Cecina (PI)
 2026-12-12T15:06Z,38.717,15.174,258.0,2.9,ML,Isole Eolie (Messina)
 2026-12-12T07:41Z,38.736,14.130,8.6,2.3,ML,Tirreno Meridionale [Mare]
 2026-12-12T07:40Z,38.721,14.172,19.5,2.0,ML,Tirreno Meridionale [Mare]
@@ -180,8 +183,3 @@ t,lat,lon,depth,mag,mt,luogo
 2026-11-13T23:35Z,38.371,15.245,117.2,2.7,ML,Costa Siciliana nord-orientale (Messina)
 2026-11-13T20:31Z,38.821,14.173,7.2,2.3,ML,Tirreno Meridionale [Mare]
 2026-11-13T20:27Z,44.099,12.552,41.6,2.1,ML,"Costa Romagnola meridionale (Rimini, Forli-Cesena)"
-2026-11-13T11:21Z,39.432,16.246,14.1,2.0,ML,4 km W Luzzi (CS)
-2026-11-13T11:05Z,38.738,14.166,9.0,2.4,ML,Tirreno Meridionale [Mare]
-2026-11-13T07:34Z,38.244,15.069,12.2,2.0,ML,Costa Siciliana nord-orientale (Messina)
-2026-11-13T07:22Z,40.835,14.148,3.0,2.6,Md,Campi Flegrei
-2026-11-13T07:13Z,36.600,14.456,8.7,2.1,ML,Costa Ragusana (Ragusa)

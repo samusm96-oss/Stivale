@@ -1,4 +1,23 @@
 t,lat,lon,depth,mag,mt,luogo
+2026-12-14T21:59Z,41.187,15.053,19.9,2.3,ML,2 km SE Montecalvo Irpino (AV)
+2026-12-14T13:00Z,39.519,16.394,12.9,2.5,ML,3 km N Acri (CS)
+2026-12-14T10:31Z,37.610,14.872,4.8,2.1,ML,2 km SW Santa Maria di Licodia (CT)
+2026-12-14T09:12Z,39.532,16.397,12.3,3.4,ML,5 km N Acri (CS)
+2026-12-14T08:51Z,38.569,14.535,9.0,2.0,ML,Isole Eolie (Messina)
+2026-12-14T07:51Z,39.525,16.398,13.0,2.7,ML,4 km NE Acri (CS)
+2026-12-14T07:32Z,37.851,12.838,8.3,2.6,ML,3 km SE Vita (TP)
+2026-12-14T07:20Z,39.530,16.402,12.8,2.4,ML,5 km NE Acri (CS)
+2026-12-14T04:49Z,39.530,16.386,12.3,2.4,ML,5 km N Acri (CS)
+2026-12-14T04:45Z,39.529,16.395,12.6,2.1,ML,5 km N Acri (CS)
+2026-12-14T04:35Z,39.522,16.391,12.4,4.1,Mw,4 km N Acri (CS)
+2026-12-14T00:17Z,44.884,9.932,2.4,2.3,ML,3 km W Alseno (PC)
+2026-12-13T23:46Z,44.781,9.981,6.0,2.5,ML,4 km S Salsomaggiore Terme (PR)
+2026-12-13T23:43Z,44.800,9.976,5.9,2.7,ML,2 km S Salsomaggiore Terme (PR)
+2026-12-13T20:46Z,43.442,10.366,5.6,2.1,ML,Costa Toscana livornese (Livorno)
+2026-12-13T20:02Z,45.358,10.085,49.5,2.2,ML,3 km N Verolanuova (BS)
+2026-12-13T18:31Z,38.092,14.288,4.3,2.3,ML,Costa Siciliana nord-orientale (Messina)
+2026-12-13T14:17Z,38.418,14.523,9.1,2.1,ML,Isole Eolie (Messina)
+2026-12-13T13:27Z,38.715,14.719,326.1,4.8,ML,Tirreno Meridionale [Mare]
 2026-12-13T11:20Z,38.687,16.364,37.8,3.1,ML,4 km N Torre di Ruggiero (CZ)
 2026-12-13T07:18Z,41.786,14.319,16.1,2.2,ML,5 km SW Agnone (IS)
 2026-12-13T04:33Z,43.217,10.944,8.2,2.2,ML,3 km E Castelnuovo di Val di Cecina (PI)
@@ -174,12 +193,3 @@ t,lat,lon,depth,mag,mt,luogo
 2026-11-15T16:34Z,39.652,17.004,8.3,2.0,ML,Costa Ionica Cosentina (Cosenza)
 2026-11-15T15:16Z,38.990,16.029,13.0,2.2,ML,"Costa Calabra sud-occidentale (Catanzaro, Vibo Valentia, Reggio di Calabria)"
 2026-11-14T23:25Z,38.820,14.207,10.0,2.3,ML,Tirreno Meridionale [Mare]
-2026-11-14T22:08Z,46.677,12.976,8.9,2.3,ML,Confine Italia-Austria (AUSTRIA)
-2026-11-14T18:39Z,38.720,14.229,28.5,2.3,ML,Tirreno Meridionale [Mare]
-2026-11-14T10:34Z,40.593,10.030,10.0,2.4,ML,Costa Sarda Nuorese (Nuoro)
-2026-11-14T08:32Z,42.602,16.562,10.0,2.7,ML,Adriatico Centrale [Mare]
-2026-11-14T08:06Z,38.714,14.153,9.4,2.2,ML,Tirreno Meridionale [Mare]
-2026-11-14T04:38Z,43.261,10.812,9.4,2.3,ML,7 km SW Pomarance (PI)
-2026-11-13T23:35Z,38.371,15.245,117.2,2.7,ML,Costa Siciliana nord-orientale (Messina)
-2026-11-13T20:31Z,38.821,14.173,7.2,2.3,ML,Tirreno Meridionale [Mare]
-2026-11-13T20:27Z,44.099,12.552,41.6,2.1,ML,"Costa Romagnola meridionale (Rimini, Forli-Cesena)"

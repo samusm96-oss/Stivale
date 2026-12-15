@@ -1,4 +1,8 @@
 t,lat,lon,depth,mag,mt,luogo
+2026-12-15T08:27Z,38.825,15.925,52.5,2.3,ML,"Costa Calabra sud-occidentale (Catanzaro, Vibo Valentia, Reggio di Calabria)"
+2026-12-15T06:57Z,41.943,14.019,11.8,2.2,ML,3 km E Rocca Pia (AQ)
+2026-12-15T05:33Z,38.688,16.363,37.8,2.1,ML,4 km N Torre di Ruggiero (CZ)
+2026-12-15T02:08Z,42.089,13.493,13.5,2.4,ML,5 km W Celano (AQ)
 2026-12-14T21:59Z,41.187,15.053,19.9,2.3,ML,2 km SE Montecalvo Irpino (AV)
 2026-12-14T13:00Z,39.519,16.394,12.9,2.5,ML,3 km N Acri (CS)
 2026-12-14T10:31Z,37.610,14.872,4.8,2.1,ML,2 km SW Santa Maria di Licodia (CT)
@@ -190,6 +194,3 @@ t,lat,lon,depth,mag,mt,luogo
 2026-11-15T23:26Z,42.453,13.310,10.5,3.2,ML,2 km NE Pizzoli (AQ)
 2026-11-15T18:21Z,44.466,10.079,20.2,2.3,ML,2 km SW Corniglio (PR)
 2026-11-15T17:44Z,44.484,10.107,19.6,2.1,ML,2 km NE Corniglio (PR)
-2026-11-15T16:34Z,39.652,17.004,8.3,2.0,ML,Costa Ionica Cosentina (Cosenza)
-2026-11-15T15:16Z,38.990,16.029,13.0,2.2,ML,"Costa Calabra sud-occidentale (Catanzaro, Vibo Valentia, Reggio di Calabria)"
-2026-11-14T23:25Z,38.820,14.207,10.0,2.3,ML,Tirreno Meridionale [Mare]

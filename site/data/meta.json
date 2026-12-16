@@ -40,12 +40,12 @@
   "stazioni": 539
  },
  "treni": {
-  "giorno": "2026-12-09",
-  "treni": 6433,
-  "stazioni": 1771,
-  "orario": "2026-11-30T09:23:53Z",
+  "giorno": "2026-12-23",
+  "treni": 6340,
+  "stazioni": 1777,
+  "orario": "2026-12-10T16:49:13Z",
   "validita": [
-   "20261128",
+   "20261213",
    "20270612"
   ]
  },
@@ -68,15 +68,15 @@
   "comuni": 7896
  },
  "farmacie": {
-  "estrazione": "2026-12-04",
+  "estrazione": "2026-12-15",
   "attive": 20782,
-  "in_mappa": 18941,
-  "senza_coordinate": 1841,
+  "in_mappa": 18940,
+  "senza_coordinate": 1842,
   "tipi": {
-   "Ordinaria": 18132,
+   "Ordinaria": 18130,
    "-": 107,
    "Dispensario": 548,
-   "Succursale": 85,
+   "Succursale": 86,
    "Dispensario Stagionale": 33,
    "Dispensario stagionale": 36
   }
@@ -189,7 +189,7 @@
   "senza_primaria": 1657
  },
  "camera": {
-  "letto": "2026-12-08",
+  "letto": "2026-12-16",
   "deputati": 399,
   "gruppi": {},
   "gruppi_disponibili": false

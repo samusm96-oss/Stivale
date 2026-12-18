@@ -1,4 +1,11 @@
 t,lat,lon,depth,mag,mt,luogo
+2026-12-18T10:19Z,42.059,13.419,10.9,2.0,ML,3 km N Avezzano (AQ)
+2026-12-18T05:16Z,38.016,14.971,11.5,2.0,ML,4 km W Montalbano Elicona (ME)
+2026-12-18T03:55Z,43.836,8.331,6.7,2.2,ML,Costa Ligure centro-occidentale (Savona)
+2026-12-17T22:49Z,37.735,14.889,18.8,2.4,ML,8 km SE Bronte (CT)
+2026-12-17T20:45Z,38.749,14.131,11.3,2.1,ML,Tirreno Meridionale [Mare]
+2026-12-17T20:21Z,39.528,16.403,10.4,2.0,ML,5 km NE Acri (CS)
+2026-12-17T14:37Z,44.855,9.972,8.1,2.1,ML,4 km N Salsomaggiore Terme (PR)
 2026-12-17T12:48Z,38.705,14.208,31.2,2.1,ML,Tirreno Meridionale [Mare]
 2026-12-17T10:39Z,44.700,11.978,10.0,2.4,ML,6 km SE Ostellato (FE)
 2026-12-16T16:05Z,37.863,14.503,9.6,2.3,ML,3 km NE Capizzi (ME)
@@ -164,17 +171,3 @@ t,lat,lon,depth,mag,mt,luogo
 2026-11-18T23:17Z,38.760,14.155,29.0,2.9,ML,Tirreno Meridionale [Mare]
 2026-11-18T20:29Z,40.826,14.424,2.7,2.1,Md,Vesuvio
 2026-11-18T19:54Z,40.758,15.311,10.7,2.0,ML,3 km S Laviano (SA)
-2026-11-18T16:08Z,44.246,10.739,17.2,2.2,ML,1 km E Montecreto (MO)
-2026-11-18T16:07Z,44.245,10.712,22.1,2.2,ML,1 km SW Montecreto (MO)
-2026-11-18T15:52Z,38.751,14.182,30.4,3.0,ML,Tirreno Meridionale [Mare]
-2026-11-18T15:39Z,38.780,14.135,10.0,2.4,Md,Tirreno Meridionale [Mare]
-2026-11-18T09:58Z,43.107,13.415,23.7,2.2,ML,2 km E Sant'Angelo in Pontano (MC)
-2026-11-18T09:02Z,38.536,15.541,147.6,2.3,ML,Tirreno Meridionale [Mare]
-2026-11-18T07:08Z,38.777,14.211,20.8,2.4,ML,Tirreno Meridionale [Mare]
-2026-11-18T06:41Z,42.655,13.395,21.8,2.5,ML,9 km E Amatrice (RI)
-2026-11-18T06:36Z,42.640,13.399,22.8,2.0,ML,9 km E Amatrice (RI)
-2026-11-18T04:45Z,43.881,11.980,10.8,2.1,ML,2 km N Bagno di Romagna (FC)
-2026-11-18T03:59Z,38.722,14.211,27.0,2.4,ML,Tirreno Meridionale [Mare]
-2026-11-18T01:11Z,35.131,13.136,20.1,3.0,ML,Tunisia [Sea]
-2026-11-17T23:01Z,38.785,14.087,10.0,2.3,ML,Tirreno Meridionale [Mare]
-2026-11-17T22:44Z,38.403,15.380,111.7,2.7,ML,Tirreno Meridionale [Mare]

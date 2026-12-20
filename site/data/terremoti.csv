@@ -1,4 +1,7 @@
 t,lat,lon,depth,mag,mt,luogo
+2026-12-19T19:22Z,41.637,14.712,25.5,2.1,ML,3 km N Matrice (CB)
+2026-12-19T17:07Z,39.526,16.398,12.5,2.6,ML,4 km NE Acri (CS)
+2026-12-19T14:43Z,38.376,15.393,120.9,2.1,ML,Costa Siciliana nord-orientale (Messina)
 2026-12-19T05:50Z,38.051,15.023,8.5,2.0,ML,3 km N Montalbano Elicona (ME)
 2026-12-19T04:47Z,42.062,13.428,10.9,2.0,ML,3 km N Avezzano (AQ)
 2026-12-19T00:09Z,38.525,14.539,8.0,2.3,ML,Isole Eolie (Messina)
@@ -164,10 +167,3 @@ t,lat,lon,depth,mag,mt,luogo
 2026-11-21T20:17Z,38.683,16.357,39.3,2.1,ML,4 km NW Torre di Ruggiero (CZ)
 2026-11-21T08:46Z,46.268,13.784,4.7,2.7,ML,Confine Italia-Slovenia (SLOVENIA)
 2026-11-21T01:10Z,38.692,14.135,27.9,2.4,ML,Tirreno Meridionale [Mare]
-2026-11-20T08:13Z,37.796,14.788,25.5,2.4,ML,4 km W Bronte (CT)
-2026-11-20T04:33Z,42.964,13.022,12.4,2.0,ML,4 km SE Monte Cavallo (MC)
-2026-11-20T00:18Z,45.974,12.212,10.8,2.3,ML,2 km W Tarzo (TV)
-2026-11-19T12:14Z,38.429,14.443,203.8,3.5,ML,Isole Eolie (Messina)
-2026-11-19T11:45Z,42.536,13.315,15.9,2.4,ML,2 km NE Capitignano (AQ)
-2026-11-19T10:49Z,42.919,13.172,13.7,2.1,ML,3 km NE Castelsantangelo sul Nera (MC)
-2026-11-19T07:49Z,39.420,16.251,11.7,2.3,ML,4 km SW Luzzi (CS)

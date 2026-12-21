@@ -1,4 +1,10 @@
 t,lat,lon,depth,mag,mt,luogo
+2026-12-21T03:35Z,41.854,13.279,10.1,2.5,ML,3 km E Trevi nel Lazio (FR)
+2026-12-21T00:46Z,38.512,14.500,8.3,2.1,ML,Isole Eolie (Messina)
+2026-12-20T16:56Z,43.118,13.461,20.7,2.0,ML,1 km NW Falerone (FM)
+2026-12-20T16:27Z,39.537,16.395,12.5,2.4,ML,4 km SE San Demetrio Corone (CS)
+2026-12-20T13:46Z,41.939,15.493,4.9,2.8,ML,Costa Garganica (Foggia)
+2026-12-20T13:16Z,43.488,12.293,10.1,2.2,ML,5 km NE Città di Castello (PG)
 2026-12-19T19:22Z,41.637,14.712,25.5,2.1,ML,3 km N Matrice (CB)
 2026-12-19T17:07Z,39.526,16.398,12.5,2.6,ML,4 km NE Acri (CS)
 2026-12-19T14:43Z,38.376,15.393,120.9,2.1,ML,Costa Siciliana nord-orientale (Messina)
@@ -166,4 +172,3 @@ t,lat,lon,depth,mag,mt,luogo
 2026-11-21T21:58Z,38.695,16.334,32.6,4.0,Mw,4 km E Capistrano (VV)
 2026-11-21T20:17Z,38.683,16.357,39.3,2.1,ML,4 km NW Torre di Ruggiero (CZ)
 2026-11-21T08:46Z,46.268,13.784,4.7,2.7,ML,Confine Italia-Slovenia (SLOVENIA)
-2026-11-21T01:10Z,38.692,14.135,27.9,2.4,ML,Tirreno Meridionale [Mare]

@@ -3,6 +3,47 @@
 File aggiornato dal controllo settimanale programmato. Ogni controllo aggiunge una sezione in cima
 con le novità di spainos.com e lo stato di Stivale.
 
+## Controllo del 21/12/2026
+
+**Novità di SpainOS:** non verificabili per la terza settimana di fila. La lettura di spainos.com è stata di nuovo
+rifiutata (autorizzazione per il dominio non concessa), la rete del controllo blocca il sito e la ricerca web non dà
+risultati sul sito. La fotografia di riferimento del 5/12 resta invariata. Per sbloccare i prossimi controlli bisogna
+consentire spainos.com, italiadomani.gov.it, goatcounter.com e github.io nelle impostazioni di rete di Claude.
+
+**Stato di Stivale:**
+- "Aggiorna i dati e pubblica il sito" (oraria): dal 14/12 sono partite 27 esecuzioni (circa 4 al giorno invece di 24:
+  GitHub continua a saltare la pianificazione, ma va meglio delle 2 al giorno della settimana scorsa). 25 riuscite,
+  2 fallite (16/12 07:58 e 17/12 19:40 UTC), entrambe nel solito errore transitorio di `actions/deploy-pages`
+  ("No artifacts named github-pages"); le esecuzioni successive hanno pubblicato. Ultima esecuzione 21/12 08:44 UTC.
+- "Dati periodici (ISTAT, Salute, OpenStreetMap, orario Trenitalia)": eseguito il 16/12 alle 02:28 UTC, riuscito.
+- "Qualità dell'aria (EEA)": regolare, ultima il 21/12 alle 10:56 UTC.
+- meta.json (generato il 21/12 alle 08:45 UTC): carburanti estratti il 20/12 (20.793 impianti), quindi freschi (1 giorno).
+  Rinnovabili presenti (21/10, 7.896 comuni), popolazione presente (1/1/2026, 58.942.828 residenti). Farmacie
+  aggiornate il 15/12, orario treni valido dal 13/12/2026 al 12/6/2027.
+- Sito pubblicato: github.io non raggiungibile dalla rete del controllo; l'ultimo deployment github-pages (21/12 08:44 UTC)
+  è stato creato dall'esecuzione riuscita.
+- PNRR: `pnrr.estrazione` = 2026-06-13. Il catalogo di ItaliaDomani non era leggibile (accesso rifiutato). Sono passati
+  più di 6 mesi: controllare a mano la data di osservazione di "Progetti del PNRR" e, se è cambiata, rilanciare
+  `scripts/pnrr.py`.
+
+**Visite della settimana:** dati non disponibili. Il workflow "Visite settimanali (GoatCounter)" ora parte, ma è fallito
+sia il 14/12 (22:49 UTC) sia il 21/12 (13:06 UTC) con lo stesso errore: "GoatCounter ha risposto 404 a
+https://stivaleit.goatcounter.com/api/v0/stats/total: {"error":"not found"}". Il 9/12 lo stesso indirizzo funzionava.
+Un 404 "not found" (e non un 401) indica che GoatCounter non trova più il sito "stivaleit": va verificato accedendo a
+goatcounter.com che il sito esista ancora con quel codice (non cancellato o rinominato) e che il token
+GOATCOUNTER_TOKEN appartenga a quell'account; se serve, creare un nuovo token con il permesso di lettura delle
+statistiche e aggiornare il segreto, poi avviare il workflow a mano. docs/visite.csv contiene ancora solo la
+settimana 2–8/12 (0 visite).
+
+**Avanzamento sui prossimi livelli:** nessun commit sul sito o sui livelli dal 14/12, solo aggiornamenti automatici
+dei dati. Restano aperti: acque di balneazione, allerte GDACS, autovelox, flusso ufficiale dei treni (NAP non verificato).
+
+**Prossimo livello suggerito:** resta l'acqua di balneazione (vista Agua di SpainOS), dal Portale Acque del Ministero
+della Salute (punti di prelievo con coordinate, classificazione e divieti per comune). In alternativa, se si vuole un
+livello di rischio "in diretta", le allerte meteo-idrogeologiche della Protezione Civile (bollettino di criticità
+giornaliero per zona di allerta, pubblicato come open data sul GitHub del Dipartimento), che si aggiungerebbero a
+terremoti, incendi e rischio frane.
+
 ## Controllo del 14/12/2026
 
 **Novità di SpainOS:** non verificabili per la seconda settimana di fila. La lettura di spainos.com è stata

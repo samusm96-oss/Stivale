@@ -1,4 +1,8 @@
 t,lat,lon,depth,mag,mt,luogo
+2026-12-21T23:24Z,44.285,11.479,19.0,2.5,ML,7 km W Fontanelice (BO)
+2026-12-21T20:09Z,38.896,14.946,315.4,3.4,ML,Tirreno Meridionale [Mare]
+2026-12-21T17:49Z,42.964,13.270,27.0,2.0,ML,5 km SE Bolognola (MC)
+2026-12-21T16:16Z,42.606,12.948,11.4,2.0,ML,5 km N Leonessa (RI)
 2026-12-21T03:35Z,41.854,13.279,10.1,2.5,ML,3 km E Trevi nel Lazio (FR)
 2026-12-21T00:46Z,38.512,14.500,8.3,2.1,ML,Isole Eolie (Messina)
 2026-12-20T16:56Z,43.118,13.461,20.7,2.0,ML,1 km NW Falerone (FM)
@@ -167,8 +171,3 @@ t,lat,lon,depth,mag,mt,luogo
 2026-11-22T18:09Z,38.707,14.121,33.0,2.6,ML,Tirreno Meridionale [Mare]
 2026-11-22T10:48Z,38.708,16.366,36.6,2.0,ML,4 km W San Vito sullo Ionio (CZ)
 2026-11-22T08:46Z,45.625,6.952,9.3,2.0,ML,Confine Italia-Francia (FRANCIA)
-2026-11-22T05:35Z,38.690,16.351,37.1,2.7,ML,4 km NW Torre di Ruggiero (CZ)
-2026-11-22T03:34Z,38.755,14.126,8.8,3.2,ML,Tirreno Meridionale [Mare]
-2026-11-21T21:58Z,38.695,16.334,32.6,4.0,Mw,4 km E Capistrano (VV)
-2026-11-21T20:17Z,38.683,16.357,39.3,2.1,ML,4 km NW Torre di Ruggiero (CZ)
-2026-11-21T08:46Z,46.268,13.784,4.7,2.7,ML,Confine Italia-Slovenia (SLOVENIA)

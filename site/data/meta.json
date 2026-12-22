@@ -22,7 +22,7 @@
   "al": "2026-01-01",
   "confronto": "2019-01-01",
   "comuni": 7896,
-  "residenti": 58942828
+  "residenti": 58907354
  },
  "incendi": {
   "a": "2026-12-22T08:44:44Z",
@@ -41,11 +41,11 @@
  },
  "treni": {
   "giorno": "2026-12-23",
-  "treni": 6340,
-  "stazioni": 1777,
-  "orario": "2026-12-10T16:49:13Z",
+  "treni": 6266,
+  "stazioni": 1769,
+  "orario": "2026-12-18T10:54:16Z",
   "validita": [
-   "20261213",
+   "20261219",
    "20270612"
   ]
  },
@@ -68,14 +68,14 @@
   "comuni": 7896
  },
  "farmacie": {
-  "estrazione": "2026-12-15",
-  "attive": 20782,
+  "estrazione": "2026-12-22",
+  "attive": 20783,
   "in_mappa": 18940,
-  "senza_coordinate": 1842,
+  "senza_coordinate": 1843,
   "tipi": {
-   "Ordinaria": 18130,
+   "Ordinaria": 18129,
    "-": 107,
-   "Dispensario": 548,
+   "Dispensario": 549,
    "Succursale": 86,
    "Dispensario Stagionale": 33,
    "Dispensario stagionale": 36
@@ -165,17 +165,17 @@
   "comuni": 7895
  },
  "senato": {
-  "letto": "2026-12-08",
+  "letto": "2026-12-22",
   "senatori": 205,
   "gruppi": {
-   "MoVimento 5 Stelle": 25,
-   "Partito Democratico - Italia Democratica e Progressista": 35,
-   "Lega Salvini Premier - Partito Sardo d'Azione": 30,
-   "Misto": 11,
    "Fratelli d'Italia": 63,
-   "Forza Italia - Berlusconi Presidente - PPE": 18,
-   "Civici d'Italia - UDC - Noi Moderati (Noi con l'Italia, Coraggio Italia, Italia al Centro) - MAIE - Centro Popolare - Sud chiama Nord": 8,
    "Per le Autonomie (SVP-PATT, Campobase)": 7,
+   "Misto": 11,
+   "Civici d'Italia - UDC - Noi Moderati (Noi con l'Italia, Coraggio Italia, Italia al Centro) - MAIE - Centro Popolare - Sud chiama Nord": 8,
+   "Forza Italia - Berlusconi Presidente - PPE": 18,
+   "Partito Democratico - Italia Democratica e Progressista": 35,
+   "MoVimento 5 Stelle": 25,
+   "Lega Salvini Premier - Partito Sardo d'Azione": 30,
    "Italia Viva - Casa Riformista": 8
   }
  },
@@ -189,7 +189,7 @@
   "senza_primaria": 1657
  },
  "camera": {
-  "letto": "2026-12-16",
+  "letto": "2026-12-22",
   "deputati": 399,
   "gruppi": {},
   "gruppi_disponibili": false

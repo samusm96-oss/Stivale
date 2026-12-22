@@ -815,7 +815,7 @@ lat,lon,nome,comune,prov,tipo
 45.44690,8.61114,Fanchiotti S.N.C. Del Dott. Fanchiotti Franco,Novara,NO,o
 45.44557,8.61979,Fanello,Novara,NO,o
 45.64438,8.51074,Sant'Agabio,Novara,NO,o
-45.40063,8.46819,Marafante,Casalvolone,NO,o
+45.40063,8.46819,Farmacia Pagani Dr.Ssa Antonella,Casalvolone,NO,d
 45.44681,8.61950,Invernizzi,Novara,NO,o
 45.13552,8.45620,Vescovile Snc Dr.Ssa Nava Giovanna & C.,Novara,NO,o
 45.45420,8.53747,Farmacia Sguazzini Di Rosso & Sguazzini S.N.C.,San Pietro Mosezzo,NO,o
@@ -987,9 +987,9 @@ lat,lon,nome,comune,prov,tipo
 44.37422,7.53205,Farmacia San Rocco Dei Dott. Marino Mauro E Umberto S.N.C,Cuneo,CN,o
 44.38956,7.54787,Bertoletti S.A.S.,Cuneo,CN,o
 44.32960,7.61380,S. Giuseppe Snc,Cuneo,CN,o
-44.48912,7.59370,Roveda Giovanna,Centallo,CN,o
+44.48912,7.59370,Farmacia Roveda Snc,Centallo,CN,o
 44.32271,7.48043,Beato Angelo Snc Di Vivalda Silvia E C.,Cuneo,CN,o
-44.36437,7.64656,Farmacia Civalleri Di Civalleri Claudio E C. Snc,Beinette,CN,-
+44.36437,7.64656,Farmacia Civalleri S.R.L,Beinette,CN,-
 44.32271,7.48043,Salus Snc,Cuneo,CN,o
 44.43234,7.63669,Tocchio Snc,Castelletto Stura,CN,o
 44.51523,7.47540,Abrate Enrico,Busca,CN,o
@@ -2147,7 +2147,7 @@ lat,lon,nome,comune,prov,tipo
 45.28515,9.71032,Barbati Dr.Ssa Teresa Caterina,Montodine,CR,o
 45.38591,9.75006,Farmacia Centrale Sas Della Dottoressa Raffaella Fornaroli E C.,Offanengo,CR,o
 45.22622,10.25907,Clerici Bagozzi Anna Maria,Ostiano,CR,o
-45.33511,9.69282,Farmacia Dr. Vecchia Sas. Di Granatasellaservice Srl E C.,Ripalta Cremasca,CR,o
+45.33511,9.69282,Farmacia Vecchia Srl,Ripalta Cremasca,CR,o
 45.12191,10.38608,Farmacia Dott.Ssa Priori Luigia & C. S.N.C.,Piadena Drizzona,CR,-
 45.19238,9.80631,Ferrari Mario E C. Snc,Pizzighettone,CR,o
 45.03713,10.47101,Farmacia Ghisellini Di Fontana Dott.Ssa Annamaria E C. S.N.C.,Rivarolo Del Re Ed Uniti,CR,o
@@ -2601,7 +2601,7 @@ lat,lon,nome,comune,prov,tipo
 45.46662,9.19062,La Sapienza,Milano,MI,o
 45.46191,9.23743,Ventrini Snc Dr.I Bado' Bruno & C.,Milano,MI,o
 44.27633,12.35233,Toschi,Milano,MI,o
-45.53482,9.33271,Tonale,Milano,MI,o
+45.53482,9.33271,Farmacia Tonale Del Dottor Roberto Ciattini S.A.S.,Milano,MI,o
 45.48748,9.19860,Humanitas Di Toselli Giampiero & C. Snc,Milano,MI,o
 45.47828,9.14704,Tripharma S.A.S. Di Manelli Maria Luisa & C.,Milano,MI,o
 45.46662,9.19062,Farmacia Caneva Srl,Milano,MI,o
@@ -3749,7 +3749,7 @@ lat,lon,nome,comune,prov,tipo
 45.62339,8.89821,Farmacia Di Gorla Minore S.R.L.,Gorla Minore,VA,o
 45.63470,8.99031,Farmacia Parco Degli Aironi Srl,Gerenzano,VA,o
 45.62339,8.89821,Farmacia Lodoletti Dott. Alberto,Marnate,VA,o
-45.67366,8.74482,Bossi Emily,Casorate Sempione,VA,o
+45.67366,8.74482,Lafarmacia.Bossi Srl,Casorate Sempione,VA,o
 45.69677,8.66613,Marassi  Dr. Mario Delle Dr.Sse Cristina Ed Elena Marassi Snc,Golasecca,VA,o
 45.86659,8.68086,Di Gemonio Sas Di Bianchi Dr.Ssa Maria Elena,Gemonio,VA,o
 45.81059,8.85407,Farmacia Belforte Di  Dori Adriano E Giorgio Snc,Varese,VA,o
@@ -3811,7 +3811,7 @@ lat,lon,nome,comune,prov,tipo
 45.61222,8.84282,Farmacia S.Anna Dei Dottori Refraschini Chiara E Riccardo S.A.S.,Busto Arsizio,VA,o
 45.78791,8.85071,S.Maria,Varese,VA,o
 45.61640,8.90451,Crespi Delle Dr.Sse Mirta M. E Arianna C. Crespi Snc,Castellanza,VA,o
-45.83048,8.77619,Farmacia Internazionale Di Casciago Del Dott. Massimo De Bernardi & C.,Casciago,VA,o
+45.83048,8.77619,Lafarmacia.Casciago Srl,Casciago,VA,o
 45.81056,8.67388,Gagliardelli Del Dr. Roberto Sartori E C. Snc,Varese,VA,o
 45.80157,8.83408,Europa,Varese,VA,o
 45.89707,8.73252,Farmacia Di Cuvio Della Dott.Ssa Maria Pia Cantu' & C. S.A.S.,Cuvio,VA,o
@@ -3988,7 +3988,7 @@ lat,lon,nome,comune,prov,tipo
 46.23964,11.21117,Farmacia Salorno Srl,Salorno,BZ,o
 46.64147,11.35559,Sarentino Di Regensberger Dr. Gernot,Sarentino,BZ,o
 46.53004,11.24947,Weinreich Karl,Terlano,BZ,o
-46.49414,11.48540,Runggaldier Eva,Fie' Allo Sciliar,BZ,o
+46.49414,11.48540,Marienapotheke Der Dr. Eva Runggaldier Kg,Fie' Allo Sciliar,BZ,o
 46.49648,11.35855,Aquila Nera Di Bertolini Paolo E C. Sas,Bolzano,BZ,o
 46.49648,11.35855,Ferrari,Bolzano,BZ,o
 46.54171,11.23384,San Giorgio,Merano,BZ,o
@@ -4313,7 +4313,7 @@ lat,lon,nome,comune,prov,tipo
 45.71444,11.35862,Farmacia Sella Delle Dott.Sse  Alberta E Matilde Sella Snc,Schio,VI,o
 45.72616,11.34933,Kalidea Sas,Schio,VI,o
 45.69080,11.48431,Alla Madonna Di Cinzano Dr. Pierantonio,Thiene,VI,o
-45.70385,11.47916,Farmacia Alle Due Sirene Di Termini Sara E C. S.A.S.,Thiene,VI,o
+45.70385,11.47916,Farmacia  Al Castello  Srl,Thiene,VI,o
 45.69080,11.48431,Pretto Marina,Thiene,VI,o
 45.70692,11.48194,Al Redentore Sas Del Dr. Zanini Piero & C.,Thiene,VI,o
 45.85609,11.33154,Farmacia Vincenzo Tarallo,Tonezza Del Cimone,VI,o
@@ -4395,7 +4395,7 @@ lat,lon,nome,comune,prov,tipo
 45.62929,11.44247,Madonna Dell'Aiuto Snc,Isola Vicentina,VI,o
 45.62070,11.45245,S. Stefano Snc Di Brazzale Giobatta & Figli,Isola Vicentina,VI,o
 45.49149,11.59454,Farmacia All'Angelo S.R.L.,Longare,VI,o
-45.46095,11.66430,Farmacia Pietrogrande Sas,Montegalda,VI,o
+45.46095,11.66430,Farmacia Montegalda S.A.S. Del Dott. Enrico Agostini & C.,Montegalda,VI,o
 45.56157,11.47091,Rigoni Sas Di Rigoni Daniela,Monteviale,VI,o
 45.61036,11.56651,Farmacia Zentile Srl,Monticello Conte Otto,VI,o
 45.41067,11.58460,Cagnoni Enrico,Mossano,VI,o
@@ -4410,7 +4410,7 @@ lat,lon,nome,comune,prov,tipo
 45.35658,11.50600,Cogo Di Cogo Maria Teresa E Cogo Alberto Snc,Sossano,VI,o
 45.52422,11.44243,Farmacia De Antoni Sas Dei Dottori Filippo E Francesca De Antoni,Sovizzo,VI,o
 45.51355,11.62528,Farmacia Stella Al Carro Rosso S.A.S. Del Dr. Davide Stella E C.,Torri Di Quartesolo,VI,o
-45.54765,11.54568,Farmacia Degli Angeli S.N.C. Del Dott. Luca Sandri,Vicenza,VI,o
+45.54765,11.54568,Farmacia Degli Angeli Di Sandri S.R.L.,Vicenza,VI,o
 45.54621,11.56362,Corso Padova Snc Del Dr. Paolo Frigo & C.,Vicenza,VI,o
 45.54548,11.53542,Farmacia Florean Snc Delle Dr.Ssa Angela E Anna Maria Florean,Vicenza,VI,o
 45.54765,11.54568,Farmacia Alla Fortuna S.R.L.,Vicenza,VI,o
@@ -4568,7 +4568,7 @@ lat,lon,nome,comune,prov,tipo
 45.77691,12.60946,Alla Provvidenza,Motta Di Livenza,TV,o
 45.72628,12.39901,Farmacia Trevisan,Oderzo,TV,o
 45.78035,12.49256,Hippo 13 Farma Srl,Oderzo,TV,o
-45.77318,12.49953,Farmacia Life S.A.S.,Oderzo,TV,o
+45.77318,12.49953,Farmacia Life S.R.L.,Oderzo,TV,o
 45.77902,12.42276,Molin Mario,Ormelle,TV,o
 45.69523,12.14959,"Farmacia Burlini S.A.S. Dei Dr. Burlini Antonio, Caterina E Ilaria",Paese,TV,o
 45.71609,12.46126,Eredi Dott. Moretto Snc,Ponte Di Piave,TV,o
@@ -4685,7 +4685,7 @@ lat,lon,nome,comune,prov,tipo
 45.64639,12.54771,Farmacia Quintavalle Srl,San Dona' Di Piave,VE,o
 45.44085,12.31552,Farmacia Alla Salute Srl,Venezia,VE,o
 45.49232,12.24464,Delle Barche S.N.C.,Venezia,VE,o
-45.44537,12.32192,Le Due Colonne E S. Maria Dei Miracoli,Venezia,VE,o
+45.44537,12.32192,Farmacia Alle Due Colonne S.A.S. Del Dott. Brasi Roberto & C.,Venezia,VE,o
 45.50640,12.45737,Farmacia S. Lucia Di Buccetti Mauro & C. S.A.S.,Venezia,VE,o
 45.50640,12.45737,Farmacia Al Basilisco Srl,Venezia,VE,o
 45.44103,12.32425,Farmacia Internazionale Sas Della Dott.Ssa Marangoni Caterina,Venezia,VE,o
@@ -5438,7 +5438,7 @@ lat,lon,nome,comune,prov,tipo
 45.71632,13.38241,Comunale Grado,Grado,GO,o
 45.91086,13.59050,Comunale N.1,Gorizia,GO,o
 45.86003,13.43810,Farmacia San Rocco Dr. Labagnara Simonetta,Villesse,GO,o
-45.90854,13.52835,Farmacia Foti Del Dott. Salvatore Foti S.A.S,Farra D'Isonzo,GO,o
+45.90854,13.52835,Farmacia Farra S.R.L.,Farra D'Isonzo,GO,o
 45.84464,13.54017,Al Lago Delle Dr.Sse Paola Antonaz & Annalisa Vescovi,Doberdo' Del Lago,GO,o
 45.90966,13.57987,Farmacia Dott. Marco Rojec & C. S.N.C.,Savogna D'Isonzo,GO,o
 45.97264,13.45610,S. Antonio Di Faro Di Leghissa & Giuffrida R. Snc,Cormons,GO,o
@@ -5513,7 +5513,7 @@ lat,lon,nome,comune,prov,tipo
 46.11946,13.29760,Farmacia Grillo Del Dr. Grillo Alberto & C. Sas,Povoletto,UD,o
 45.97392,13.39993,Farmacia Dr.Ssa Stella Erika,San Giovanni Al Natisone,UD,o
 45.93271,13.10786,Palma,Talmassons,UD,o
-46.15963,13.21268,Farmacia Eredi Giorgio Giordani Gestione Provvisoria,Tricesimo,UD,o
+46.15963,13.21268,Farmacia All'Annunziata Di Laura Cozzi &C. Sas,Tricesimo,UD,o
 46.06779,13.24132,Ariis Luigi E Aris Mario Snc,Udine,UD,o
 46.08450,13.20287,Alla Fenice Risorta Di Asquini Alessandra & C. Sas,Udine,UD,o
 46.06421,13.24556,Farmacia Beltrame,Udine,UD,o
@@ -5818,7 +5818,7 @@ lat,lon,nome,comune,prov,tipo
 44.06444,8.18571,San Michele Di Panizza F. E C. Snc,Albenga,SV,o
 44.33322,8.49307,Della Concordia Snc,Albisola Marina,SV,o
 44.33102,8.51272,Stella Maris S.A.S,Albisola Superiore,SV,o
-44.32533,8.33463,Farmacia Fumagalli Del Dr.Alberto Fumagalli & C. Snc,Altare,SV,o
+44.32533,8.33463,Farmacia Galleano Srl,Altare,SV,o
 43.95173,8.14792,Borgarello Sas Dr. Marzio Borgarello & C.,Andora,SV,o
 44.11638,8.23080,Franchi Della Dr.Ssa Giovanna Franchi Sas,Borghetto Santo Spirito,SV,o
 44.15981,8.30626,Di Borgio,Borgio Verezzi,SV,o
@@ -6113,7 +6113,7 @@ lat,lon,nome,comune,prov,tipo
 44.56237,8.66980,Farmacia Giacobbe,Rossiglione,GE,o
 44.54636,9.30360,Bruzzone Maurizio,Rovegno,GE,o
 44.49056,8.96764,Ligabue Del Dottor Sandro Ligabue,Sant'Olcese,GE,o
-44.55787,8.99032,Farmacia Savignone S.N.C. Del Dott. Allegri Federico & C.,Savignone,GE,o
+44.55787,8.99032,Farmacia Savignone,Savignone,GE,o
 44.50772,8.93548,Farmacia Serra Della Dr.Ssa Silvia Laini & C. Snc,Serra Ricco',GE,o
 44.39313,9.11452,Sori Del Dr. Paolo Reffo & C. Snc,Sori,GE,o
 44.51715,9.15333,Di Torriglia Di Ceda Giovanni E C. Sas,Torriglia,GE,o
@@ -6176,7 +6176,7 @@ lat,lon,nome,comune,prov,tipo
 44.40405,9.24637,Casassa,Cicagna,GE,o
 44.40405,9.24637,De Ferrari,Cicagna,GE,o
 44.30881,9.34650,Farmacia Santo Stefanosocieta' Aresponsabilita' Limitatao In F Orma Ab,Lavagna,GE,o
-44.30647,9.37431,Frezzato,Lavagna,GE,o
+44.30647,9.37431,Farmacia Frezzato Di Oliveri Grazia & C S.N.C.,Lavagna,GE,o
 44.30647,9.37431,Rossi Snc Di Rossi Alessandro & C.,Lavagna,GE,o
 44.44559,9.21741,Boitano,Moconesi,GE,o
 44.44559,9.21741,Cabano,Moconesi,GE,o
@@ -6210,7 +6210,7 @@ lat,lon,nome,comune,prov,tipo
 44.27037,9.42035,Farmacia Porta Saverio S.N.C. Dei Dottori Porta Alessandro E Porta Ele,Sestri Levante,GE,o
 44.46746,9.19117,Farmacia Neirone S.R.L.,Neirone,GE,o
 44.33507,9.20288,San Siro Internazionale Di Internazionale Dei Dr.I Turrin Snc,Santa Margherita Ligure,GE,o
-44.31473,9.33379,Succursale Frezzato,Lavagna,GE,s
+44.31473,9.33379,Frezzato Succursale,Lavagna,GE,s
 44.11142,9.95699,Farmacia Accorsi Srl,Sarzana,SP,o
 44.11085,9.82201,Alleanza Farmaceutica Di Cougn Enrico & C. Snc,La Spezia,SP,o
 44.15390,9.93074,Farmacia Salvan Di Satta Silvia & C Sas,Santo Stefano Di Magra,SP,o
@@ -6261,7 +6261,7 @@ lat,lon,nome,comune,prov,tipo
 44.10579,9.81961,Bonaschi,La Spezia,SP,o
 44.24045,9.55199,S. Antonio Snc,Deiva Marina,SP,o
 44.11852,9.83697,Farmacia Migliarina Sas,La Spezia,SP,o
-44.17299,9.83870,Farmacia Saccomani,Follo,SP,o
+44.17299,9.83870,Farmacia Saccomani Sas,Follo,SP,o
 44.10914,9.81209,Farmacia Schiaffino Srl,La Spezia,SP,o
 44.22318,9.72032,San Carlo Della Societa' Simu Di Simonini Davide & C. Snc,Borghetto Di Vara,SP,o
 44.10914,9.81209,Farmacia Tapparo S.N.C.,La Spezia,SP,o
@@ -8050,7 +8050,7 @@ lat,lon,nome,comune,prov,tipo
 43.77041,11.25504,Farmacia Ss. Annunziata Del Dr. L. Pizzati & C. Sas,Firenze,FI,o
 43.77041,11.25504,Antica Di San Marco,Firenze,FI,o
 43.77041,11.25504,S.Ambrogio Pucci Elisa,Firenze,FI,o
-43.79033,11.24496,Del Romito Del Dr. Enrico Romanelli E C. Sas,Firenze,FI,o
+43.79033,11.24496,Felia Tanucci,Firenze,FI,o
 43.77041,11.25504,Farmacia Moderna S.R.L.,Firenze,FI,o
 43.77863,11.25240,Torrini,Firenze,FI,o
 43.77444,11.29382,Rossini E Ponte Rosso Snc,Firenze,FI,o
@@ -8509,7 +8509,7 @@ lat,lon,nome,comune,prov,tipo
 43.63435,12.33323,Farmacia Silvestrini Sas Di Mirella Silvestrini & C,Mercatello Sul Metauro,PU,o
 43.87014,12.49168,Farmacia Palazzi Dr Ivana,Mercatino Conca,PU,o
 43.84384,12.43875,Farmacia Remedium Srl,Monte Cerignone,PU,o
-43.80875,12.64163,Farmacia Corbucci Della Dr.Ssa Corbucci Claudia &Amp; C. S.A.S.,Montecalvo In Foglia,PU,o
+43.80875,12.64163,Farmacia Borgo Massano S.R.L.,Montecalvo In Foglia,PU,o
 43.80875,12.64163,Farmacia Venerucci Dr. Paolo,Montecalvo In Foglia,PU,o
 43.83996,12.36474,Vampa,Montecopiolo,PU,o
 43.86564,12.47310,Farmacia Ottaviani Graziella,Montegrimano,PU,o
@@ -8983,7 +8983,7 @@ lat,lon,nome,comune,prov,tipo
 41.92368,12.57115,Istria,Roma,RM,o
 42.14263,12.60513,Quirinale  Dr.Ssa Nisi Maria Cristina,Roma,RM,o
 41.94648,12.55419,Farmacia Muzi Sas Di Fabrizio Muzi,Roma,RM,o
-41.72039,12.71308,Comunale Ponte Vittorio,Roma,RM,o
+41.72039,12.71308,Farmacia Hermanos 1 S.R.L - Sforza Cesarini,Roma,RM,o
 41.92368,12.57115,Farmacia Leopardi Sas,Roma,RM,o
 41.92368,12.57115,Farmacia Durazzano Srl,Roma,RM,o
 41.89994,12.47773,Orlandi Giovanna,Roma,RM,o
@@ -11009,7 +11009,7 @@ lat,lon,nome,comune,prov,tipo
 40.96282,14.81064,Flamma Ciriaco,Montefredane,AV,o
 41.03426,14.86076,Madonna Del Carmine Scala Giuseppina,Montefusco,AV,o
 40.91641,14.99700,Farmacie Novellino Sasdi Rosanna Biondi E C.,Montemarano,AV,o
-41.00414,14.90571,Farmacia Linfa Montemiletto S.R.L.,Montemiletto,AV,o
+41.00414,14.90571,Farmacia Della Leonessa Srl,Montemiletto,AV,o
 40.82669,14.76455,Farmacia Del Caprio - Forte S.N.C .,Montoro Inferiore,AV,o
 40.82669,14.76455,Farmacia Vietri Del Dr. Vietri Nicola S.A.S.,Montoro,AV,o
 40.82078,14.78565,"Farmacia ""Del Gallo"" S.A.S. Dei Dottori De Felice Alfonso E De Felice ",Montoro,AV,o
@@ -11031,7 +11031,7 @@ lat,lon,nome,comune,prov,tipo
 40.87432,14.87836,Rutoli Sonia,Santa Lucia Di Serino,AV,o
 40.95812,14.97274,Di Stasi Francesco,San Mango Sul Calore,AV,o
 41.02355,14.66277,Lizza Fiorella,San Martino Valle Caudina,AV,o
-41.02612,14.67183,Itaste Medical Group S.R.L.,San Martino Valle Caudina,AV,o
+41.02612,14.67183,Farmacia Sant'Anna S.R.L.,San Martino Valle Caudina,AV,o
 40.87562,14.85464,Siniscalco S.A.S. Del Dott. Siniscalco Michele,San Michele Di Serino,AV,o
 41.01607,14.85193,Farmacia Recce,Santa Paolina,AV,o
 40.93128,14.88570,De Caro Alfonso,San Potito Ultra,AV,o
@@ -11085,7 +11085,7 @@ lat,lon,nome,comune,prov,tipo
 41.03678,14.54866,Crisci Angelina,Arpaia,BN,o
 41.06171,14.55762,Iglio Michele,Airola,BN,o
 41.06902,14.65202,Izzo Snc Del Dr. Izzo Claudio Maria,Montesarchio,BN,o
-41.08968,14.50423,Mauro Della Dr.Ssa Paola Maria Mele,Moiano,BN,o
+41.08968,14.50423,Moiano Pharma,Moiano,BN,o
 41.06198,14.64139,Eredi Dr. Papa Carmine,Montesarchio,BN,o
 41.00367,14.69540,Simonetti Bice Eva,Pannarano,BN,o
 41.06470,14.63968,Testa Snc,Montesarchio,BN,o
@@ -11989,7 +11989,7 @@ lat,lon,nome,comune,prov,tipo
 40.63771,14.53884,Mascolo Snc Dei Dottori Antonio E Simone Mascolo,Agerola,NA,o
 40.68666,14.53647,Dello Ioio D.Ssa Anna Paola Pizza,Gragnano,NA,o
 40.63771,14.53884,Farmacia Dott.Ssa Adele Pappalardo S.R.L.,Agerola,NA,o
-40.69401,14.50367,S. Anna Snc Della Dott.Ssa Lea E Alma Miranda,Gragnano,NA,o
+40.69401,14.50367,S. Anna Srl,Gragnano,NA,o
 40.75435,14.63897,Farmacia Palescandolo Erede Giovanni Srl,Nocera Inferiore,SA,o
 40.75435,14.63897,Farmacia San Raffaele Della Marzia Srl,Nocera Inferiore,SA,o
 40.75435,14.63897,Farmacia De Angelis S.A.S Del Dr. De Angelis Giuseppe  & C.,Nocera Inferiore,SA,o
@@ -12284,7 +12284,7 @@ lat,lon,nome,comune,prov,tipo
 41.22191,16.30333,Cecca,Andria,BT,o
 41.25478,16.28820,Inchingolo Aldo,Andria,BT,o
 41.22335,16.29287,Farmacia Scattaglia Del Dott. Lopetuso Giuseppe,Andria,BT,o
-41.22846,16.30041,Memeo Riccardo,Andria,BT,o
+41.22846,16.30041,Farmacia Dott. Riccardo Memeo S.R.L.,Andria,BT,o
 41.23472,16.31334,Diella Annamaria & Valente Luca Snc,Andria,BT,o
 41.25478,16.28820,Farmacia Ridolfi S.R.L.,Andria,BT,o
 41.25478,16.28820,Suriano Snc,Andria,BT,o
@@ -12309,7 +12309,7 @@ lat,lon,nome,comune,prov,tipo
 41.09734,16.36884,Farmacia Mascoli Snc,Corato,BA,o
 41.15179,16.41248,Musci Gianpaolo,Corato,BA,o
 41.08567,16.07963,Farmacia Sperone Di Merafino Maria Cristina & C. Sas,Minervino Murge,BT,o
-41.08720,16.07956,Farmacia Mazzilli Dott.Vincenzo,Minervino Murge,BT,o
+41.08720,16.07956,Farmacia San Lorenzo Snc Dei Dott.Ri Saltarella Teresa E Cafagna Savin,Minervino Murge,BT,o
 41.08853,16.07929,Malerba Dr.Ssa Valente Vincenza,Minervino Murge,BT,o
 41.08555,16.07839,Farmacia Savino Srl,Minervino Murge,BT,o
 41.04142,16.42711,D'Aprile Enrico,Ruvo Di Puglia,BA,o
@@ -12633,7 +12633,7 @@ lat,lon,nome,comune,prov,tipo
 40.89901,17.27819,Farmacia Noya Dr. Attilio Srl,Monopoli,BA,o
 40.89901,17.27819,Farmacia Eredi Dr.Ssa Rosaria Brunetti,Monopoli,BA,o
 40.77855,16.91317,Del Portico Di Dell'Orco E Bia,Gioia Del Colle,BA,o
-40.89901,17.27819,Licciulli Snc Dei Dr.I Paolo E Rosa Ilaria Licciuilli,Monopoli,BA,o
+40.89901,17.27819,Farmacia Licciulli Dei Dottori Paolo E Rosa Ilaria Licciulli Societa' ,Monopoli,BA,o
 40.99346,17.22474,Farmacia De Laurentis Della Dott.Ssa  Beccia Nicoletta Sas,Polignano A Mare,BA,o
 40.79830,17.11841,Gasparro Snc Dr.Sse Anna Rita E Antonella Gasparro & C.,Noci,BA,o
 40.94359,17.15856,Farmacia Dott.  Silvio Tropepe Di Segreto Elisabetta,Polignano A Mare,BA,o
@@ -15026,7 +15026,7 @@ lat,lon,nome,comune,prov,tipo
 38.00011,14.02433,Farmacia Vacanti Di Sergio E Fabio Vacanti S.N.C.,Cefalu',PA,o
 37.94003,13.18208,Piazza Vito Martino,San Cipirello,PA,o
 38.10306,13.33034,Farmacia Maymone & C. S.R.L.,Palermo,PA,o
-37.74432,13.61307,Fratelli Di Carlo Snc,Lercara Friddi,PA,o
+37.74432,13.61307,Farmacia Mongiovã¬ Lercara Friddi Di Panzica Gianfranco E C. Snc,Lercara Friddi,PA,o
 38.15228,13.37066,Tortorici Margherita,Palermo,PA,o
 38.01764,13.43801,Taravella Cruciano,Misilmeri,PA,o
 38.12351,13.35467,Tamburello Rosaria,Palermo,PA,o
@@ -15101,7 +15101,7 @@ lat,lon,nome,comune,prov,tipo
 38.13842,13.36455,Farmacia Madonnina Srl,Palermo,PA,o
 38.70523,13.17536,Zattoni Maria Enrichetta,Ustica,PA,o
 38.01978,14.16423,Farmacia Dott.Ssa Cuva Francesca,Pollina,PA,o
-38.13037,13.33637,Farmacia Da Vinci Della Dott.Ssa Francesca Di Mino S.A.S.,Palermo,PA,o
+38.13037,13.33637,Liggio D.Ssa Rossella,Palermo,PA,o
 38.13022,13.33095,Torina Luigia,Palermo,PA,o
 38.12791,13.34140,Farmacia Nuova Di Dott Gullo Roberta,Palermo,PA,o
 37.91306,13.46520,Cefala' Diana Srl,Cefala' Diana,PA,o
@@ -15217,7 +15217,7 @@ lat,lon,nome,comune,prov,tipo
 38.09050,13.46451,Morsicato Rosa Marinella,Ficarazzi,PA,o
 38.08618,13.53755,Valerio Caterina,Palermo,PA,o
 38.13022,13.33095,Farmacia Cannata,Palermo,PA,o
-38.13037,13.33637,Virga Anna Maria,Palermo,PA,o
+38.13037,13.33637,Farmacia Da Vinci Della Dott.Ssa Francesca Di Mino S.A.S.,Palermo,PA,o
 37.82209,13.89026,Fatta Della Dr.Ssa Luisa Cirrito,Caltavuturo,PA,o
 38.10306,13.33034,Orecchio Maria Teresa,Palermo,PA,o
 38.14005,13.34388,Farmacia Giardina Sas Della Dr.Ssa Anna Giardina & C.,Palermo,PA,o
@@ -15236,7 +15236,7 @@ lat,lon,nome,comune,prov,tipo
 38.03858,14.02202,Cirincione Snc,Cefalu',PA,o
 38.13022,13.33095,La Nuova Farmacia Snc,Palermo,PA,o
 37.86392,13.47525,Farmacia Vanguard Mezzojuso,Mezzojuso,PA,o
-37.72214,13.42825,Gristina Snc,Prizzi,PA,o
+37.72214,13.42825,Farmacia Mongiovã¬ Di Mongiovã¬ Anna E C. Snc,Prizzi,PA,o
 38.14109,13.33192,Farmacia Linfa S.R.L.,Palermo,PA,o
 37.98420,13.69866,Collurafici & La Duca Snc,Termini Imerese,PA,o
 38.12517,13.30859,Ruffino Snc,Palermo,PA,o
@@ -15693,7 +15693,7 @@ lat,lon,nome,comune,prov,tipo
 40.93555,9.17508,Farmacia Tramoni Del Dott. Marco Tramoni & C. Sas,Luras,OT,o
 40.57072,8.44630,Pisanu Giovanna,Putifigari,SS,o
 40.37519,8.71811,Masu Rosalba,Semestene,SS,o
-41.13782,9.42890,Farmacia F.Lli Cogoni Snc,Arzachena,OT,o
+41.13782,9.42890,Farmacia Fratelli Cogoni S.R.L.,Arzachena,OT,o
 40.87424,9.35485,Poddighe Salvatore,Telti,OT,o
 40.48366,8.70958,Arru Stefanina,Cheremule,SS,o
 40.72280,9.51104,Becciu Maria Assunta,Padru,OT,o
@@ -16171,7 +16171,7 @@ lat,lon,nome,comune,prov,tipo
 45.67551,13.11523,Azienda Speciale Farmaceutica Di Lignano Sabbiadoro,Lignano Sabbiadoro,UD,o
 41.87806,14.29545,Valiante Carlo Maria,Pescopennataro,IS,o
 38.11987,13.34120,Sacro Cuore Snc,Palermo,PA,o
-44.88566,7.31335,Reggio Maria Cristina,Porte,TO,o
+44.88566,7.31335,Farmacia Reggio,Porte,TO,o
 45.68168,12.11848,Farmacia Padernello Trento,Paese,TV,o
 42.78276,11.11300,Farmacia La Cittadella Di Montenigro Filomena & C. S.A.S.,Grosseto,GR,o
 43.73241,11.15005,Del Ponte Dr. Biancalani Aldo,Scandicci,FI,o
@@ -17653,7 +17653,7 @@ lat,lon,nome,comune,prov,tipo
 45.23101,8.68689,Castello D'Agogna Snc Di Pastomerlo Anna E Felicioni Giuseppe,Castello D'Agogna,PV,o
 43.76666,11.11936,Comunale Di Lastra A Signa,Lastra A Signa,FI,o
 42.51964,14.09438,Angolana Di Aspera 2018 Srl,Citta' Sant'Angelo,PE,o
-42.47543,12.87657,Farmacap Messi D'Oro,Roma,RM,o
+42.47543,12.87657,Farmacia Hermanos 1 S.R.L. - Messi D'Oro,Roma,RM,o
 46.75305,11.69388,Zelger Paul,Naz-Sciaves,BZ,o
 46.15859,9.38605,Del Lago Del Dr. Daniele Perego,Gera Lario,CO,o
 37.48436,15.05463,Farmacia Viale Librino 15 Delle Dott.Sse Marturana Gemma E Valentina &,Catania,CT,o
@@ -18399,7 +18399,7 @@ lat,lon,nome,comune,prov,tipo
 45.68733,9.54060,Comunale - Dr.Ssa Agosti,Terno D'Isola,BG,o
 42.06400,13.58430,Dispensario Dr. Rossi Terigio,Aielli,AQ,d
 46.14599,10.01355,Farmacia Castello Dell'Acqua Di Rossi Dott. Cecilia,Castello Dell'Acqua,SO,o
-39.23997,9.18810,Mura Brunella Maria,Quartu Sant'Elena,CA,o
+39.23997,9.18810,Farmakriya S.R.L.,Quartu Sant'Elena,CA,o
 45.43841,12.31856,"Comunale N.16 ""All'Angelo""",Venezia,VE,o
 41.81672,12.93379,Graziani Franca,Cave,RM,o
 40.83956,14.20240,Farmacia S. Anna S.R.L.,Napoli,NA,o
@@ -18883,7 +18883,7 @@ lat,lon,nome,comune,prov,tipo
 45.66166,12.28864,"Farmacia Del Sile Delle Dr.Sse Sabrina Alessandra Lopresto, Rita Maria",Silea,TV,o
 41.89359,12.58566,"Farmacia Federico S.N.C. Dei Dottori Rodolfo, Stefano E Daniele Federi",Roma,RM,o
 43.20863,12.07171,Dispensario Stagionale Farmacia Baldassarri Snc,Tuoro Sul Trasimeno,PG,d
-41.86716,12.42306,Farmacia Forte Bravetta Delle Dott.Sse Ticca E Manganiello S.N.C .,Roma,RM,o
+41.86716,12.42306,Farmacia Forte Bravetta Delle Dott.Sse Ticca E Manganiello S.R.L.,Roma,RM,o
 45.41062,11.82135,Farmacia S. Prosdocimo S.N.C. Dei Dottori Dino Scarin E Carlo Tiengo,Rubano,PD,o
 43.45206,11.89495,Farmacia Santa Fiora S.N.C. Di Bragagni Marco E Moroni Miranda,Sansepolcro,AR,o
 43.77291,11.21022,Farmacia Rive Etrusche Snc,Piombino,LI,o
@@ -18904,7 +18904,7 @@ lat,lon,nome,comune,prov,tipo
 43.34764,11.30881,Farmacia Chiantigiana Snc Di Bisconti E Sansoni,Monteriggioni,SI,o
 41.93388,12.33088,Farmacia Valle Santa S.N.C. Dei Dottori Casarella Vincenzo E Grimaldi ,Roma,RM,o
 41.97531,12.53828,"Farmacia Porta Di Roma Snc Dei Dottori Ma Riapia Leggiero, Antonio Bel",Roma,RM,o
-41.74130,12.36115,"Farmacia Infernetto Sas Delle Dottoresse Simona Goretti, A. Pizzuti E ",Roma,RM,o
+41.74130,12.36115,Farmacia Infernetto Srl,Roma,RM,o
 44.82983,7.71142,Farmacia Della Bossola S.N.C. Di Dr.Ssa Pellarin Sara E Dr.Ssa Rovatti,Carmagnola,TO,o
 45.45082,11.90598,Lafarmacia.Cadoneghe,Cadoneghe,PD,o
 40.30057,18.16403,Farmacia Bianco Delle Dottoresse Bianco Tatiana E Stefania & C. S,San Cesario Di Lecce,LE,o

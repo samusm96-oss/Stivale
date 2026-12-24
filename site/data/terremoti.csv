@@ -1,4 +1,7 @@
 t,lat,lon,depth,mag,mt,luogo
+2026-12-23T22:49Z,38.027,14.350,10.9,2.3,ML,Costa Siciliana nord-orientale (Messina)
+2026-12-23T15:20Z,38.431,16.664,34.9,3.0,ML,Costa Ionica Catanzarese (Catanzaro)
+2026-12-23T13:33Z,38.689,16.358,36.9,2.1,ML,4 km NW Torre di Ruggiero (CZ)
 2026-12-23T07:28Z,38.001,15.968,8.2,2.0,ML,3 km E Bova (RC)
 2026-12-23T07:27Z,40.826,14.136,2.1,3.1,Md,Campi Flegrei
 2026-12-23T07:22Z,40.826,14.135,0.8,4.0,Md,Campi Flegrei
@@ -166,10 +169,3 @@ t,lat,lon,depth,mag,mt,luogo
 2026-11-24T23:42Z,41.642,14.722,23.9,2.1,ML,3 km N Matrice (CB)
 2026-11-24T15:34Z,38.685,16.360,37.6,2.2,ML,4 km NW Torre di Ruggiero (CZ)
 2026-11-24T14:36Z,38.671,16.334,36.5,2.2,ML,4 km NW Torre di Ruggiero (CZ)
-2026-11-24T06:13Z,37.733,15.803,40.6,2.6,ML,Costa Calabra sud-orientale (Reggio di Calabria)
-2026-11-24T06:10Z,43.978,11.847,26.5,2.8,ML,6 km E Premilcuore (FC)
-2026-11-24T04:26Z,38.783,14.162,29.3,2.8,ML,Tirreno Meridionale [Mare]
-2026-11-24T02:02Z,41.860,15.952,28.2,2.4,ML,4 km S Vico del Gargano (FG)
-2026-11-24T01:30Z,43.079,11.528,9.0,2.2,ML,4 km NE Montalcino (SI)
-2026-11-23T21:18Z,38.125,15.113,9.0,2.2,ML,2 km NW Furnari (ME)
-2026-11-23T10:38Z,39.022,16.882,28.6,2.0,ML,4 km E Marcedusa (CZ)

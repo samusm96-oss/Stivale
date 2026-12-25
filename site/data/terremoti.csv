@@ -1,4 +1,7 @@
 t,lat,lon,depth,mag,mt,luogo
+2026-12-25T10:41Z,38.778,14.174,23.1,2.4,ML,Tirreno Meridionale [Mare]
+2026-12-25T04:48Z,39.334,16.264,17.6,2.3,ML,3 km SW Castiglione Cosentino (CS)
+2026-12-25T01:32Z,38.934,15.490,190.1,2.6,ML,Tirreno Meridionale [Mare]
 2026-12-23T22:49Z,38.027,14.350,10.9,2.3,ML,Costa Siciliana nord-orientale (Messina)
 2026-12-23T15:20Z,38.431,16.664,34.9,3.0,ML,Costa Ionica Catanzarese (Catanzaro)
 2026-12-23T13:33Z,38.689,16.358,36.9,2.1,ML,4 km NW Torre di Ruggiero (CZ)
@@ -164,8 +167,3 @@ t,lat,lon,depth,mag,mt,luogo
 2026-11-25T21:57Z,38.848,13.997,9.9,2.5,ML,Tirreno Meridionale [Mare]
 2026-11-25T21:53Z,38.721,14.192,9.1,2.4,ML,Tirreno Meridionale [Mare]
 2026-11-25T13:58Z,38.697,16.355,36.1,2.2,ML,5 km W San Vito sullo Ionio (CZ)
-2026-11-25T13:11Z,38.692,16.349,39.6,2.1,ML,5 km NW Torre di Ruggiero (CZ)
-2026-11-25T13:02Z,38.678,16.362,36.8,2.6,ML,3 km NW Torre di Ruggiero (CZ)
-2026-11-24T23:42Z,41.642,14.722,23.9,2.1,ML,3 km N Matrice (CB)
-2026-11-24T15:34Z,38.685,16.360,37.6,2.2,ML,4 km NW Torre di Ruggiero (CZ)
-2026-11-24T14:36Z,38.671,16.334,36.5,2.2,ML,4 km NW Torre di Ruggiero (CZ)

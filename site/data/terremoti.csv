@@ -1,4 +1,7 @@
 t,lat,lon,depth,mag,mt,luogo
+2026-12-26T11:55Z,38.681,16.363,36.6,2.6,ML,3 km N Torre di Ruggiero (CZ)
+2026-12-26T11:08Z,38.359,14.855,11.8,3.0,ML,Isole Eolie (Messina)
+2026-12-26T09:08Z,38.362,14.838,8.7,2.5,ML,Isole Eolie (Messina)
 2026-12-25T10:41Z,38.778,14.174,23.1,2.4,ML,Tirreno Meridionale [Mare]
 2026-12-25T04:48Z,39.334,16.264,17.6,2.3,ML,3 km SW Castiglione Cosentino (CS)
 2026-12-25T01:32Z,38.934,15.490,190.1,2.6,ML,Tirreno Meridionale [Mare]
@@ -160,10 +163,3 @@ t,lat,lon,depth,mag,mt,luogo
 2026-11-26T21:05Z,46.281,13.059,10.6,2.3,ML,1 km W Trasaghis (UD)
 2026-11-26T20:18Z,38.698,16.371,39.2,2.0,ML,4 km W San Vito sullo Ionio (CZ)
 2026-11-26T16:44Z,46.141,12.364,12.3,2.4,ML,3 km SE Alpago (BL)
-2026-11-26T11:11Z,38.817,14.238,4.4,2.8,ML,Tirreno Meridionale [Mare]
-2026-11-26T04:26Z,41.354,14.242,6.2,2.3,ML,2 km SW Sant'Angelo d'Alife (CE)
-2026-11-26T03:16Z,40.797,14.143,3.7,2.3,Md,Campi Flegrei
-2026-11-26T01:24Z,38.786,14.117,10.0,2.4,ML,Tirreno Meridionale [Mare]
-2026-11-25T21:57Z,38.848,13.997,9.9,2.5,ML,Tirreno Meridionale [Mare]
-2026-11-25T21:53Z,38.721,14.192,9.1,2.4,ML,Tirreno Meridionale [Mare]
-2026-11-25T13:58Z,38.697,16.355,36.1,2.2,ML,5 km W San Vito sullo Ionio (CZ)

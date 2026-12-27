@@ -1,4 +1,8 @@
 t,lat,lon,depth,mag,mt,luogo
+2026-12-27T03:26Z,37.769,14.293,28.0,2.0,ML,5 km W Sperlinga (EN)
+2026-12-27T03:08Z,37.900,14.258,26.1,2.6,ML,5 km W Castel di Lucio (ME)
+2026-12-27T01:12Z,38.181,15.840,48.4,2.8,ML,5 km E Santo Stefano in Aspromonte (RC)
+2026-12-26T20:39Z,39.475,15.219,302.7,3.2,ML,Tirreno Meridionale [Mare]
 2026-12-26T11:55Z,38.681,16.363,36.6,2.6,ML,3 km N Torre di Ruggiero (CZ)
 2026-12-26T11:08Z,38.359,14.855,11.8,3.0,ML,Isole Eolie (Messina)
 2026-12-26T09:08Z,38.362,14.838,8.7,2.5,ML,Isole Eolie (Messina)
@@ -158,8 +162,3 @@ t,lat,lon,depth,mag,mt,luogo
 2026-11-27T13:45Z,42.025,15.384,5.7,2.7,ML,Costa Garganica (Foggia)
 2026-11-27T12:03Z,41.973,14.026,16.3,2.0,ML,4 km SE Cansano (AQ)
 2026-11-27T10:04Z,42.955,13.687,28.3,2.0,ML,2 km N Offida (AP)
-2026-11-27T07:48Z,38.538,12.206,10.0,2.6,ML,Tirreno Meridionale [Mare]
-2026-11-26T21:46Z,42.441,13.373,10.8,2.2,ML,6 km E Pizzoli (AQ)
-2026-11-26T21:05Z,46.281,13.059,10.6,2.3,ML,1 km W Trasaghis (UD)
-2026-11-26T20:18Z,38.698,16.371,39.2,2.0,ML,4 km W San Vito sullo Ionio (CZ)
-2026-11-26T16:44Z,46.141,12.364,12.3,2.4,ML,3 km SE Alpago (BL)

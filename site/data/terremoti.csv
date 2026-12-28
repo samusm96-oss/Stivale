@@ -1,4 +1,9 @@
 t,lat,lon,depth,mag,mt,luogo
+2026-12-28T00:35Z,42.764,13.450,17.7,2.2,ML,3 km E Acquasanta Terme (AP)
+2026-12-27T18:11Z,38.507,14.183,9.2,2.7,ML,Tirreno Meridionale [Mare]
+2026-12-27T18:10Z,45.596,11.761,16.8,2.8,ML,2 km E Grantorto (PD)
+2026-12-27T14:05Z,37.540,14.927,11.1,2.2,ML,5 km SE Paternò (CT)
+2026-12-27T12:14Z,42.252,15.807,10.0,2.1,ML,Adriatico Centrale [Mare]
 2026-12-27T03:26Z,37.769,14.293,28.0,2.0,ML,5 km W Sperlinga (EN)
 2026-12-27T03:08Z,37.900,14.258,26.1,2.6,ML,5 km W Castel di Lucio (ME)
 2026-12-27T01:12Z,38.181,15.840,48.4,2.8,ML,5 km E Santo Stefano in Aspromonte (RC)
@@ -158,7 +163,3 @@ t,lat,lon,depth,mag,mt,luogo
 2026-11-28T18:39Z,37.881,12.847,12.0,2.0,ML,3 km E Vita (TP)
 2026-11-28T17:22Z,45.969,12.207,10.7,2.0,ML,2 km W Tarzo (TV)
 2026-11-28T11:25Z,38.680,16.342,38.0,2.1,ML,4 km NW Torre di Ruggiero (CZ)
-2026-11-28T01:34Z,39.500,16.467,10.9,2.4,ML,7 km E Acri (CS)
-2026-11-27T13:45Z,42.025,15.384,5.7,2.7,ML,Costa Garganica (Foggia)
-2026-11-27T12:03Z,41.973,14.026,16.3,2.0,ML,4 km SE Cansano (AQ)
-2026-11-27T10:04Z,42.955,13.687,28.3,2.0,ML,2 km N Offida (AP)

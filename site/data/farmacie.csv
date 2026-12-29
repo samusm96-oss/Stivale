@@ -1254,7 +1254,7 @@ lat,lon,nome,comune,prov,tipo
 44.78690,8.28665,Farmacia Di Castelnuovo Calcea Di Ugonia D.Ssa Benedetta,Castelnuovo Calcea,AT,o
 44.72196,8.28292,Farmagora' Canelli Srl,Canelli,AT,o
 45.05064,8.27153,Ardizzone Susanna,Moncalvo,AT,o
-45.05064,8.27153,Farmacia Tardito Di Dr. Tardito Giuseppe & C. - S.N.C.,Moncalvo,AT,o
+45.05064,8.27153,Farmacia Tardito S.R.L.,Moncalvo,AT,o
 45.05064,8.27153,Ottone Oscar,Moncalvo,AT,o
 44.91146,8.61272,Farmacia Danovi S.R.L.,Alessandria,AL,o
 44.90571,8.62034,Della Pista,Alessandria,AL,o
@@ -2105,7 +2105,7 @@ lat,lon,nome,comune,prov,tipo
 45.69719,9.17851,Castelli,Mariano Comense,CO,o
 45.83748,9.22711,Consonni Snc Di Consonni  Maria Sabrina E Colomo David,Caslino D'Erba,CO,o
 45.81043,9.08562,Farmacia Di Lora S.R.L.,Como,CO,o
-45.71558,8.98307,Mambretti Luciano E Figli Snc,Veniano,CO,o
+45.71558,8.98307,Farmacia S.Agata S.R.L.,Veniano,CO,o
 45.77242,9.05688,Di Grandate Snc,Grandate,CO,o
 46.05213,9.15810,S. Giacomo,Carlazzo,CO,o
 45.81230,9.01901,Lafarmacia.Colverde,Colverde,CO,o
@@ -7810,7 +7810,7 @@ lat,lon,nome,comune,prov,tipo
 43.73220,11.85023,Farmacia Casentinese Sas Della Dr.Ssa Mariarita Porrozzi,Bibbiena,AR,o
 43.41170,11.59979,Beni Sas Del Dott. Paolo Beni,Bucine,AR,o
 43.42424,11.60446,Di Bucine Vittori Snc,Bucine,AR,o
-43.42424,11.60446,Bonci Annalisa,Bucine,AR,o
+43.42424,11.60446,Farmacia Bonci Resti Srl,Bucine,AR,o
 43.57795,11.87208,Capolona,Capolona,AR,o
 43.64329,11.98578,Comunale Di Caprese Michelangelo,Caprese Michelangelo,AR,o
 43.64257,11.78425,Franceschini Del Dr. Franceschini Antonio E C. Snc,Castel Focognano,AR,o
@@ -15241,7 +15241,7 @@ lat,lon,nome,comune,prov,tipo
 37.98420,13.69866,Collurafici & La Duca Snc,Termini Imerese,PA,o
 38.12517,13.30859,Ruffino Snc,Palermo,PA,o
 37.80746,14.09281,Abbate Sas,Petralia Sottana,PA,o
-38.16374,13.31963,Strasburgo Snc,Palermo,PA,o
+38.16374,13.31963,Salfradim,Palermo,PA,o
 38.13022,13.33095,Farmacia Guarisco Giuseppina E C S.N.C.,Palermo,PA,o
 37.67047,13.23808,Farmacia Giuseppe Buscaglia Della Dott.Ssa Alessia Maria Buscaglia & C,Giuliana,PA,o
 38.13022,13.33095,Farmacia San Micheles.N.C. Dei Dott.Alessandra Pipi Ed'Alessandro Davi,Palermo,PA,o
@@ -15597,7 +15597,7 @@ lat,lon,nome,comune,prov,tipo
 40.66891,8.56654,Farmacia Corda Di Masia Maria Grazia & C Sas,Tissi,SS,o
 40.73194,8.98451,Bogliolo Maria Elisa Di Renata Losengo &C. S.A.S.,Tula,SS,o
 40.52706,8.98718,Pisanu Francesca,Nughedu Di San Nicolo',SS,o
-40.46290,9.19086,Gfarma Srl,Nule,SS,o
+40.46290,9.19086,Farmacia San Pietro Della D.Ssa Pigana Claudia,Nule,SS,o
 40.77866,8.80812,Farmacia Digitalis Sas Della Dott.Ssa Schirru Rosanna E C.,Martis,SS,o
 40.65726,8.67982,Farmacie Tan-Dem Di Demontis Vittoria & C. S.A.S.,Codrongianos,SS,o
 40.83021,8.39897,Tanda Saturnina,Sassari,SS,o
@@ -17902,7 +17902,7 @@ lat,lon,nome,comune,prov,tipo
 37.99227,14.30704,Giunta Pietra,Motta D'Affermo,ME,o
 43.60382,13.27426,"Dispensario Cianca Snc Di Gabriele, Rinaldo E Barbara Cianca",Monte San Vito,AN,d
 42.76780,11.09085,San Lorenzo Snc Del Dr. Poggioni Moreno,Grosseto,GR,o
-40.52206,9.23209,Gfarma Srl,Osidda,NU,d
+40.52206,9.23209,Farmacia San Pietro Della D.Ssa Pigana Claudia,Osidda,NU,d
 45.29301,9.98667,Fornari Yari,Bordolano,CR,o
 45.79119,9.78384,Farmacia Ghirardi Del Dr. Ghirardi Mario E C. Sas,Aviatico,BG,o
 44.90236,10.34338,San Biagio - Pharma Green Srl,Torrile,PR,o
@@ -18486,7 +18486,7 @@ lat,lon,nome,comune,prov,tipo
 45.46622,8.61091,Novara Di Rastellino Maura E Rigazio Sara Snc,Novara,NO,o
 44.39305,7.58220,Comunale 4 - Auchan,Cuneo,CN,o
 45.72043,8.60136,Maggiore Snc Sarasso Dott. Marco & C.,Castelletto Sopra Ticino,NO,o
-44.89267,7.38646,Riva Snc Dei Dr.I Gioia Nicola Rosario E Zorzi Anna Maria,Pinerolo,TO,o
+44.89267,7.38646,Riva S.A.S Di Zorzi Anna Maria E C,Pinerolo,TO,o
 45.01905,7.81252,Cento Torri Delle Dr.Sse Patrizia Morelli E Monica Picca Snc,Chieri,TO,o
 44.38284,7.53684,Farmacia De Cesare Srl,Cuneo,CN,o
 43.73029,10.93154,Farmacia Pietramarina Snc Dei Dottori Picardi Rosa E Melillo Fabio,Vinci,FI,o

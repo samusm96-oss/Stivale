@@ -40,9 +40,9 @@
   "stazioni": 543
  },
  "treni": {
-  "giorno": "2026-12-23",
-  "treni": 6266,
-  "stazioni": 1769,
+  "giorno": "2026-12-30",
+  "treni": 6177,
+  "stazioni": 1770,
   "orario": "2026-12-18T10:54:16Z",
   "validita": [
    "20261219",
@@ -68,7 +68,7 @@
   "comuni": 7896
  },
  "farmacie": {
-  "estrazione": "2026-12-22",
+  "estrazione": "2026-12-29",
   "attive": 20783,
   "in_mappa": 18940,
   "senza_coordinate": 1843,
@@ -165,17 +165,17 @@
   "comuni": 7895
  },
  "senato": {
-  "letto": "2026-12-22",
+  "letto": "2026-12-29",
   "senatori": 205,
   "gruppi": {
-   "Fratelli d'Italia": 63,
-   "Per le Autonomie (SVP-PATT, Campobase)": 7,
-   "Misto": 11,
-   "Civici d'Italia - UDC - Noi Moderati (Noi con l'Italia, Coraggio Italia, Italia al Centro) - MAIE - Centro Popolare - Sud chiama Nord": 8,
-   "Forza Italia - Berlusconi Presidente - PPE": 18,
-   "Partito Democratico - Italia Democratica e Progressista": 35,
    "MoVimento 5 Stelle": 25,
+   "Partito Democratico - Italia Democratica e Progressista": 35,
    "Lega Salvini Premier - Partito Sardo d'Azione": 30,
+   "Misto": 11,
+   "Fratelli d'Italia": 63,
+   "Forza Italia - Berlusconi Presidente - PPE": 18,
+   "Civici d'Italia - UDC - Noi Moderati (Noi con l'Italia, Coraggio Italia, Italia al Centro) - MAIE - Centro Popolare - Sud chiama Nord": 8,
+   "Per le Autonomie (SVP-PATT, Campobase)": 7,
    "Italia Viva - Casa Riformista": 8
   }
  },
@@ -189,7 +189,7 @@
   "senza_primaria": 1657
  },
  "camera": {
-  "letto": "2026-12-22",
+  "letto": "2026-12-29",
   "deputati": 399,
   "gruppi": {},
   "gruppi_disponibili": false

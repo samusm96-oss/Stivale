@@ -1,4 +1,14 @@
 t,lat,lon,depth,mag,mt,luogo
+2027-01-01T20:20Z,41.953,12.779,15.2,2.2,ML,2 km SW Tivoli (RM)
+2027-01-01T17:28Z,44.253,11.063,18.9,2.6,ML,5 km SW Vergato (BO)
+2027-01-01T08:46Z,39.385,18.085,10.0,2.5,ML,Mar Ionio Settentrionale [Mare]
+2027-01-01T06:23Z,41.944,12.793,10.9,2.8,ML,2 km S Tivoli (RM)
+2027-01-01T05:22Z,41.946,12.802,10.9,2.2,ML,2 km S Tivoli (RM)
+2027-01-01T04:04Z,41.946,12.806,11.1,2.6,ML,2 km S Tivoli (RM)
+2026-12-31T22:41Z,45.837,10.805,9.3,2.4,ML,3 km NE Limone sul Garda (BS)
+2026-12-31T18:37Z,43.954,11.594,9.8,2.3,ML,4 km NW San Godenzo (FI)
+2026-12-31T18:20Z,40.012,15.678,8.8,2.1,ML,4 km W Maratea (PZ)
+2026-12-31T10:37Z,38.743,14.154,8.8,2.3,ML,Tirreno Meridionale [Mare]
 2026-12-31T10:22Z,38.705,14.156,10.3,2.1,ML,Tirreno Meridionale [Mare]
 2026-12-31T09:48Z,38.718,14.160,32.6,2.3,ML,Tirreno Meridionale [Mare]
 2026-12-31T09:27Z,43.818,11.937,10.3,2.5,ML,6 km SW Bagno di Romagna (FC)
@@ -160,14 +170,3 @@ t,lat,lon,depth,mag,mt,luogo
 2026-12-03T16:13Z,43.778,16.501,10.0,2.9,ML,Croatia [Land]
 2026-12-03T16:10Z,38.680,16.388,35.8,2.2,ML,2 km W Chiaravalle Centrale (CZ)
 2026-12-03T16:07Z,38.696,16.359,39.2,2.1,ML,5 km W San Vito sullo Ionio (CZ)
-2026-12-03T05:03Z,40.442,16.126,10.3,2.0,ML,5 km N Gorgoglione (MT)
-2026-12-03T03:51Z,46.255,7.362,10.5,2.3,ML,Confine Italia-Svizzera (SVIZZERA)
-2026-12-02T22:43Z,38.689,13.818,32.1,2.0,ML,Tirreno Meridionale [Mare]
-2026-12-02T21:16Z,38.768,14.227,9.4,2.4,ML,Tirreno Meridionale [Mare]
-2026-12-02T18:44Z,38.770,14.089,32.9,2.9,ML,Tirreno Meridionale [Mare]
-2026-12-02T11:22Z,44.450,9.740,2.2,2.5,ML,3 km E Albareto (PR)
-2026-12-02T02:07Z,40.824,14.429,0.1,2.6,Md,Vesuvio
-2026-12-02T00:55Z,40.834,14.086,2.9,2.1,Md,Campi Flegrei
-2026-12-01T23:51Z,38.810,14.165,28.5,2.2,ML,Tirreno Meridionale [Mare]
-2026-12-01T23:41Z,38.687,16.356,35.5,2.2,ML,4 km NW Torre di Ruggiero (CZ)
-2026-12-01T15:11Z,38.749,14.142,8.5,2.0,ML,Tirreno Meridionale [Mare]
